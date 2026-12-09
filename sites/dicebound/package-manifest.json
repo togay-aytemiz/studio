@@ -1,6 +1,6 @@
 {
-  "domain": "https://dicebound.agens.studio",
-  "contact": "hello@agens.studio",
+  "domain": "https://dicebound.agensstudio.com",
+  "contact": "hello@agensstudio.com",
   "publishDirectory": "public",
   "deploymentPerformed": false,
   "runtimeChanged": false,
@@ -28,8 +28,8 @@
     },
     {
       "path": "public/404.html",
-      "bytes": 603,
-      "sha256": "c737cbd9f33ae34c95437cf5874beb43edaee3eefe20b9e6aed217b55d9de50b"
+      "bytes": 609,
+      "sha256": "43994bf972e6d20645ed9ebd0aa34fc2f3ad4e081c3c13be61bbbbb24236655d"
     },
     {
       "path": "public/_headers",
@@ -143,53 +143,53 @@
     },
     {
       "path": "public/contact.html",
-      "bytes": 2583,
-      "sha256": "7117b0c1f42ccb86583eec4318a5717ce42945209b6dcf610537070fdc78c00d"
+      "bytes": 2601,
+      "sha256": "047310f1f658da9732f0f4d8aa4fa283f674d17d553be2ae556f76930bc88a6a"
     },
     {
       "path": "public/index.html",
-      "bytes": 5140,
-      "sha256": "83e6ee19d1c5ba1ac83d77d09d2929a7c5367f6a219c43bc20716944fe7427a0"
+      "bytes": 5152,
+      "sha256": "c4d8db0120a03de343cd03e77a129113c7e5df5831f0be86a5b8c199b75a9081"
     },
     {
       "path": "public/privacy.html",
-      "bytes": 5784,
-      "sha256": "05a39699c69468318240246fdf239037730d2d2446986e4f1b940ebc2b6e572c"
+      "bytes": 5805,
+      "sha256": "f8e0ac6ce8c028c62f07b96e5433d6a9cce3244a4f548cec629f3cea8ca22d78"
     },
     {
       "path": "public/robots.txt",
-      "bytes": 76,
-      "sha256": "17b00196cb8e6040072021df5e561cb3aba44472e3058c10e9fbbb038ce9fb43"
+      "bytes": 79,
+      "sha256": "c164d807699c068e1054f6727b0c388772507ac18cae093630a7015633102152"
     },
     {
       "path": "public/sitemap.xml",
-      "bytes": 617,
-      "sha256": "0e0092846e7099c4e4627a07739019145767992a297ffacf60d6c9aa648cfde0"
+      "bytes": 641,
+      "sha256": "d4a0d00bd41e832e86d15eb11531efbc6a6fb3516b1ee50414339e4f12e0769d"
     },
     {
       "path": "public/support.html",
-      "bytes": 3770,
-      "sha256": "adba45741434cec65d0c9df60fecdad46789102779504bc589860ba4833ae51f"
+      "bytes": 3788,
+      "sha256": "4190b84eafc93e981b9daad62e013e5bd4c6dbec7db62885578b76be6ab369fa"
     },
     {
       "path": "public/tr/contact.html",
-      "bytes": 2706,
-      "sha256": "95c9b517a6eab0e154a5bdaae84ea949d541f6da14cb032c428e77f26cba1d06"
+      "bytes": 2724,
+      "sha256": "d631f75da015af525dd8bade18f3b0de9e92d98f89fe6e54a637636e1e5a5e4c"
     },
     {
       "path": "public/tr/index.html",
-      "bytes": 5364,
-      "sha256": "4d42d0d43c86c6ee5e07b3f1d7aea4d39eed51e34c273a816ecfb8041cf05e0e"
+      "bytes": 5376,
+      "sha256": "337ee94ee707dc14ff84ca9e0839efd8bfaa34843a86528729bcee17e9acdacb"
     },
     {
       "path": "public/tr/privacy.html",
-      "bytes": 6187,
-      "sha256": "9fed30104bc3f84223e85a37ea7448a7bb8e38ce33dd3088827fa10d62381448"
+      "bytes": 6208,
+      "sha256": "2d3b04cd008060d3195146edafb8908a38a935b35f622795823e098e7eba20bb"
     },
     {
       "path": "public/tr/support.html",
-      "bytes": 3807,
-      "sha256": "2b8b108f1b67c4a344681c247ec6da48102fdb793cc5e897bf5ec404917b499a"
+      "bytes": 3825,
+      "sha256": "89ff6290fc52a7c67273e1ff1063534c778c1a8eca56b4512fa10c4204483518"
     },
     {
       "path": "tools/export-art.cjs",
@@ -247,5 +247,5 @@
       "sha256": "1edb6fc4950a0a7557a8833545e0f000ca0b004da991f842023cab87130823f1"
     }
   ],
-  "revision": "header-v04"
+  "revision": "domain-agensstudio-com"
 }

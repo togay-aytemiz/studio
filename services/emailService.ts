@@ -1,3 +1,5 @@
+import { CONTACT_EMAIL, SITE_URL } from '../shared/site.mjs';
+
 interface EmailDispatchPayload {
     customerEmail?: string;
     customerSubject?: string;
@@ -78,7 +80,7 @@ export const sendEmail = async (payload: ContactFormData | EmailDispatchPayload)
                     <div style="background:${pageBg};padding:32px 16px;font-family:Arial,Helvetica,sans-serif;color:${textSecondary};">
                       <div style="max-width:560px;margin:0 auto;background:${cardBg};border:1px solid ${borderColor};border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(15,23,42,0.18);">
                         <div style="padding:24px 24px 20px;border-bottom:1px solid ${borderColor};">
-                          <img src="https://agens.studio/email-logo.png" alt="Agens Studio" width="222" height="64" style="display:block;" />
+                          <img src="${SITE_URL}/email-logo.png" alt="Agens Studio" width="222" height="64" style="display:block;" />
                         </div>
                         <div style="padding:28px;">
                           <p style="margin:0 0 12px;font-size:18px;font-weight:700;color:${textPrimary};">Merhaba ${customerName},</p>
@@ -143,8 +145,8 @@ export const sendEmail = async (payload: ContactFormData | EmailDispatchPayload)
                     '',
                     'AGENS Studio'
                 ].filter(Boolean).join('\n'),
-                customerReplyTo: 'agens.studio@gmail.com',
-                adminTo: 'agens.studio@gmail.com',
+                customerReplyTo: CONTACT_EMAIL,
+                adminTo: CONTACT_EMAIL,
                 adminSubject: `[ANALIZ TALEBI] ${payload.name} - ${payload.email}`,
                 adminHtml: `
                     <h2>Yeni Analiz Talebi</h2>
@@ -233,7 +235,7 @@ export const sendEmail = async (payload: ContactFormData | EmailDispatchPayload)
                     <div style="background:${pageBg};padding:32px 16px;font-family:Arial,Helvetica,sans-serif;color:${textSecondary};">
                       <div style="max-width:560px;margin:0 auto;background:${cardBg};border:1px solid ${borderColor};border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(15,23,42,0.18);">
                         <div style="padding:24px 24px 20px;border-bottom:1px solid ${borderColor};">
-                          <img src="https://agens.studio/email-logo.png" alt="Agens Studio" width="222" height="64" style="display:block;" />
+                          <img src="${SITE_URL}/email-logo.png" alt="Agens Studio" width="222" height="64" style="display:block;" />
                         </div>
                         <div style="padding:28px;">
                           <p style="margin:0 0 12px;font-size:18px;font-weight:700;color:${textPrimary};">Merhaba ${customerName},</p>
@@ -271,8 +273,8 @@ export const sendEmail = async (payload: ContactFormData | EmailDispatchPayload)
                     '',
                     'AGENS Studio'
                 ].join('\n'),
-                customerReplyTo: 'agens.studio@gmail.com',
-                adminTo: 'agens.studio@gmail.com',
+                customerReplyTo: CONTACT_EMAIL,
+                adminTo: CONTACT_EMAIL,
                 adminSubject: `[ILETISIM TALEBI] ${payload.name}`,
                 adminHtml: `
                     <h2>Yeni Iletisim Mesaji</h2>

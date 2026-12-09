@@ -1,3 +1,5 @@
+import { SITE_DOMAIN } from '../shared/site.mjs';
+
 const LOCAL_HOSTNAMES = new Set(['localhost', '127.0.0.1']);
 const RESERVED_SUBDOMAINS = new Set(['www', 'validate']);
 
@@ -7,12 +9,12 @@ export const getDemoSlugFromHost = (hostname: string): string | null => {
     return null;
   }
 
-  const parts = normalized.split('.').filter(Boolean);
-  if (parts.length < 3) {
+  if (!normalized.endsWith(`.${SITE_DOMAIN}`)) {
     return null;
   }
 
-  const subdomain = parts[0];
+  const subdomain = normalized.slice(0, -(SITE_DOMAIN.length + 1));
+  if (subdomain.includes('.')) return null;
   if (RESERVED_SUBDOMAINS.has(subdomain)) {
     return null;
   }

@@ -1,3 +1,4 @@
+import { SITE_URL } from '../shared/site.mjs';
 import http from 'http';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -8,10 +9,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '..', 'dist');
 
 const routes = [
-  { path: '/', canonical: 'https://www.agens.studio' },
-  { path: '/validate', canonical: 'https://www.agens.studio/validate' },
-  { path: '/en', canonical: 'https://www.agens.studio/en' },
-  { path: '/en/validate', canonical: 'https://www.agens.studio/en/validate' }
+  { path: '/', canonical: SITE_URL },
+  { path: '/validate', canonical: `${SITE_URL}/validate` },
+  { path: '/en', canonical: `${SITE_URL}/en` },
+  { path: '/en/validate', canonical: `${SITE_URL}/en/validate` }
 ];
 
 const mimeTypes = {

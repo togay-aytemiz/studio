@@ -9,7 +9,7 @@ import manifest from '../sites/dicebound/package-manifest.json' with { type: 'js
 
 const root = new URL('../public/_sites/dicebound/', import.meta.url);
 const mime = { html: 'text/html', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', webp: 'image/webp', png: 'image/png', ttf: 'font/ttf', txt: 'text/plain', xml: 'application/xml' };
-const agencyHTML = '<html lang="tr"><head><link rel="canonical" href="https://www.agens.studio"/></head><body>Agency / TryOn</body></html>';
+const agencyHTML = '<html lang="tr"><head><link rel="canonical" href="https://www.agensstudio.com"/></head><body>Agency / TryOn</body></html>';
 let staticReads = 0;
 async function invoke(url, method = 'GET') {
   const request = new Request(url, { method });
@@ -23,7 +23,7 @@ async function invoke(url, method = 'GET') {
 }
 const realFetch = globalThis.fetch;
 globalThis.fetch = async (url) => {
-  assert.equal(new URL(url).hostname, 'dicebound.agens.studio');
+  assert.equal(new URL(url).hostname, 'dicebound.agensstudio.com');
   assert.match(new URL(url).pathname, /^\/_sites\/dicebound\//);
   return invoke(url);
 };
@@ -33,48 +33,48 @@ try {
     const relative = file.path.slice(7);
     const payload = await readFile(new URL(relative, root));
     assert.equal(createHash('sha256').update(payload).digest('hex'), file.sha256, relative);
-    const response = await invoke(`https://dicebound.agens.studio/${relative}`);
+    const response = await invoke(`https://dicebound.agensstudio.com/${relative}`);
     assert.equal(response.status, relative === '404.html' ? 404 : 200, relative);
     assert.deepEqual(Buffer.from(await response.arrayBuffer()), payload, relative);
     assert.doesNotMatch(response.headers.get('cache-control'), /immutable/);
   }
   for (const [path, lang] of [['/', 'en'], ['/tr/', 'tr'], ['/privacy.html', 'en'], ['/tr/privacy.html', 'tr']]) {
-    const response = await invoke(`https://dicebound.agens.studio${path}`);
+    const response = await invoke(`https://dicebound.agensstudio.com${path}`);
     const html = await response.text();
     assert.match(html, new RegExp(`<html lang="${lang}"`));
-    assert.match(html, /rel="canonical" href="https:\/\/dicebound\.agens\.studio/);
+    assert.match(html, /rel="canonical" href="https:\/\/dicebound\.agensstudio\.com/);
     assert.equal(response.headers.get('x-robots-tag'), null);
     assert.match(response.headers.get('content-security-policy'), /script-src 'none'/);
   }
-  const policy = await invoke('https://dicebound.agens.studio/config/ios.json?fresh=1');
+  const policy = await invoke('https://dicebound.agensstudio.com/config/ios.json?fresh=1');
   assert.equal(policy.headers.get('cache-control'), 'no-store');
   assert.equal(policy.headers.get('netlify-cdn-cache-control'), 'no-store');
   assert.equal(policy.headers.get('x-robots-tag'), 'noindex');
   assert.match(policy.headers.get('content-type'), /application\/json/);
   assert.equal((await policy.json()).applicationId, '');
   for (const path of ['/missing', '/assets/missing.js', '/config/missing.json', '/validate', '/_sites/dicebound/missing']) {
-    assert.equal((await invoke(`https://dicebound.agens.studio${path}`)).status, 404, path);
+    assert.equal((await invoke(`https://dicebound.agensstudio.com${path}`)).status, 404, path);
   }
-  const redirect = await invoke('https://dicebound.agens.studio/tr?x=1');
+  const redirect = await invoke('https://dicebound.agensstudio.com/tr?x=1');
   assert.equal(redirect.status, 308);
-  assert.equal(redirect.headers.get('location'), 'https://dicebound.agens.studio/tr/?x=1');
-  const head = await invoke('https://dicebound.agens.studio/', 'HEAD');
+  assert.equal(redirect.headers.get('location'), 'https://dicebound.agensstudio.com/tr/?x=1');
+  const head = await invoke('https://dicebound.agensstudio.com/', 'HEAD');
   assert.equal(head.status, 200);
   assert.equal(await head.text(), '');
-  assert.equal((await invoke('https://dicebound.agens.studio/', 'POST')).status, 405);
-  for (const host of ['agens.studio', 'www.agens.studio', 'tryon.agens.studio', 'vto.agens.studio', 'unrelated.example']) {
+  assert.equal((await invoke('https://dicebound.agensstudio.com/', 'POST')).status, 405);
+  for (const host of ['agensstudio.com', 'www.agensstudio.com', 'tryon.agensstudio.com', 'vto.agensstudio.com', 'unrelated.example']) {
     const before = staticReads;
     assert.match(await (await invoke(`https://${host}/en/validate`)).text(), /Agency \/ TryOn/);
     assert.equal(staticReads, before, host);
   }
   // Production Pretty URLs must not send navigation into the private storage tree.
   globalThis.fetch = async () => new Response(`<a href='/_sites/dicebound/tr/'>TR</a><a href="/_sites/dicebound/privacy#data">Privacy</a><a href='/_sites/dicebound/tr/support?from=menu'>Support</a><a href="https://example.com/">External</a>`, { headers: { 'content-type': 'text/html' } });
-  assert.equal(await (await invoke('https://dicebound.agens.studio/')).text(), `<a href='/tr/'>TR</a><a href="/privacy.html#data">Privacy</a><a href='/tr/support.html?from=menu'>Support</a><a href="https://example.com/">External</a>`);
+  assert.equal(await (await invoke('https://dicebound.agensstudio.com/')).text(), `<a href='/tr/'>TR</a><a href="/privacy.html#data">Privacy</a><a href='/tr/support.html?from=menu'>Support</a><a href="https://example.com/">External</a>`);
   // Verify that a broken/missing deployment cannot masquerade as a successful policy/page.
   globalThis.fetch = async () => new Response('missing', { status: 404 });
-  assert.equal((await invoke('https://dicebound.agens.studio/config/ios.json')).status, 503);
+  assert.equal((await invoke('https://dicebound.agensstudio.com/config/ios.json')).status, 503);
   globalThis.fetch = async () => new Response(agencyHTML, { headers: { 'content-type': 'text/html' } });
-  assert.equal((await invoke('https://dicebound.agens.studio/config/ios.json')).status, 503);
+  assert.equal((await invoke('https://dicebound.agensstudio.com/config/ios.json')).status, 503);
   console.log(`PASS: ${files.length} imported files hash-identical; host isolation, EN/TR canonicals, 404, HEAD, policy no-store, inactive rule, unavailable origin.`);
 } finally { globalThis.fetch = realFetch; }
 
@@ -82,7 +82,7 @@ try {
 if (process.argv[2]) {
   const origin = new URL(process.argv[2]);
   // Node fetch rewrites Host; use the HTTP client to test real virtual-host routing.
-  const hostFetch = (path, options = {}, host = 'dicebound.agens.studio') => new Promise((resolve, reject) => {
+  const hostFetch = (path, options = {}, host = 'dicebound.agensstudio.com') => new Promise((resolve, reject) => {
     const client = origin.protocol === 'https:' ? https : http;
     const req = client.request(new URL(path, origin), { ...options, headers: { Host: host } }, res => {
       const chunks = [];
@@ -117,7 +117,7 @@ if (process.argv[2]) {
   assert.equal((await hostFetch('/tr')).status, 308);
   assert.equal(await (await hostFetch('/', { method: 'HEAD' })).text(), '');
   assert.equal((await hostFetch('/', { method: 'POST' })).status, 405);
-  for (const host of ['www.agens.studio', 'tryon.agens.studio', 'vto.agens.studio']) {
+  for (const host of ['www.agensstudio.com', 'tryon.agensstudio.com', 'vto.agensstudio.com']) {
     const response = await hostFetch('/', {}, host);
     assert.equal(response.status, 200);
     assert.doesNotMatch(await response.text(), /class="hero hero-scene"/);

@@ -2,7 +2,7 @@ import type { Context } from "@netlify/edge-functions";
 
 import { serveDicebound } from './lib/dicebound.ts';
 
-const BASE_URL = "https://www.agens.studio";
+import { SITE_URL } from '../../shared/site.mjs';
 
 export default async function handler(request: Request, context: Context) {
     const dicebound = await serveDicebound(request, context);
@@ -35,7 +35,7 @@ export default async function handler(request: Request, context: Context) {
 
     // Determine canonical URL (normalize trailing slashes)
     const normalizedPath = pathname === "/" ? "" : pathname.replace(/\/$/, "");
-    const canonicalUrl = `${BASE_URL}${normalizedPath}`;
+    const canonicalUrl = `${SITE_URL}${normalizedPath}`;
 
     // Determine language
     const isEnglish = pathname.startsWith("/en");
