@@ -1,12 +1,58 @@
-import React from 'react';
+import React, { useEffect, useId, useRef, useState } from 'react';
 import { PROJECTS } from '../constants';
 import ScrollReveal from './ScrollReveal';
-import { motion } from 'framer-motion';
-import { ArrowUpRight, ExternalLink } from 'lucide-react';
+import { motion, useReducedMotion } from 'framer-motion';
+import { ArrowLeft, ArrowRight, ArrowUpRight, ExternalLink } from 'lucide-react';
 import { useTranslation, Trans } from 'react-i18next';
 
 const Work: React.FC = () => {
   const { t } = useTranslation();
+  const railRef = useRef<HTMLDivElement>(null);
+  const railId = useId();
+  const hintId = useId();
+  const reduceMotion = useReducedMotion();
+  const [canScroll, setCanScroll] = useState({ previous: false, next: false });
+
+  useEffect(() => {
+    const rail = railRef.current;
+    if (!rail) return;
+
+    const updateControls = () => {
+      const end = rail.scrollWidth - rail.clientWidth;
+      setCanScroll({ previous: rail.scrollLeft > 2, next: rail.scrollLeft < end - 2 });
+    };
+    updateControls();
+    rail.addEventListener('scroll', updateControls, { passive: true });
+    const observer = new ResizeObserver(updateControls);
+    observer.observe(rail);
+    for (const card of rail.children) observer.observe(card);
+    return () => {
+      rail.removeEventListener('scroll', updateControls);
+      observer.disconnect();
+    };
+  }, []);
+
+  const scrollProjects = (direction: 'previous' | 'next') => {
+    const rail = railRef.current;
+    if (!rail) return;
+    const positions = Array.from(rail.children, card => (card as HTMLElement).offsetLeft);
+    const target = direction === 'next'
+      ? positions.find(position => position > rail.scrollLeft + 2) ?? rail.scrollWidth
+      : positions.reverse().find(position => position < rail.scrollLeft - 2) ?? 0;
+    rail.scrollTo({ left: target, behavior: reduceMotion ? 'auto' : 'smooth' });
+  };
+
+  const handleRailKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
+    if (event.target !== event.currentTarget) return;
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      scrollProjects(event.key === 'ArrowLeft' ? 'previous' : 'next');
+    } else if (event.key === 'Home' || event.key === 'End') {
+      event.preventDefault();
+      const rail = railRef.current;
+      rail?.scrollTo({ left: event.key === 'Home' ? 0 : rail.scrollWidth, behavior: reduceMotion ? 'auto' : 'smooth' });
+    }
+  };
 
   return (
     <section id="work" className="cv-auto py-8 md:py-40 bg-slate-950 scroll-mt-24">
@@ -33,15 +79,52 @@ const Work: React.FC = () => {
           </div>
         </ScrollReveal>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="mb-3 flex items-center justify-between gap-4">
+          <p id={hintId} className="text-sm leading-relaxed text-slate-400">
+            {t('work.scrollHint')}
+          </p>
+          <div className="flex shrink-0 gap-2">
+            <button
+              type="button"
+              aria-label={t('work.previousProject')}
+              aria-controls={railId}
+              disabled={!canScroll.previous}
+              onClick={() => scrollProjects('previous')}
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:border-indigo-400 hover:bg-indigo-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-white/15 disabled:hover:bg-transparent motion-reduce:transition-none"
+            >
+              <ArrowLeft size={20} aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              aria-label={t('work.nextProject')}
+              aria-controls={railId}
+              disabled={!canScroll.next}
+              onClick={() => scrollProjects('next')}
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:border-indigo-400 hover:bg-indigo-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-white/15 disabled:hover:bg-transparent motion-reduce:transition-none"
+            >
+              <ArrowRight size={20} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+        <div
+          ref={railRef}
+          id={railId}
+          role="region"
+          aria-label={t('work.projectsLabel')}
+          aria-describedby={hintId}
+          tabIndex={0}
+          onKeyDown={handleRailKeyDown}
+          className="relative flex items-stretch gap-6 overflow-x-auto overscroll-x-contain snap-x snap-mandatory py-3 pb-6 md:gap-8 rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 [scrollbar-width:thin]"
+        >
           {PROJECTS.map((project, index) => (
-            <motion.div
+            <motion.article
               key={project.id}
-              initial={{ opacity: 0, y: 30 }}
+              aria-labelledby={`project-${project.id}-title`}
+              initial={reduceMotion ? false : { opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group flex flex-col bg-[#080c16] border border-white/5 rounded-3xl overflow-hidden hover:border-indigo-500/30 transition-all duration-500 hover:shadow-2xl hover:shadow-indigo-500/10 hover:-translate-y-2 h-full"
+              transition={{ duration: reduceMotion ? 0 : 0.5, delay: reduceMotion ? 0 : index * 0.1 }}
+              className="group flex shrink-0 basis-[85%] snap-start flex-col bg-[#080c16] border border-white/5 rounded-3xl overflow-hidden hover:border-indigo-500/30 transition-all duration-500 hover:shadow-2xl hover:shadow-indigo-500/10 hover:-translate-y-2 md:basis-[calc((100%_-_2rem)/2)] lg:basis-[calc((100%_-_4rem)/3)] motion-reduce:transition-none motion-reduce:transform-none"
             >
               {/* Image Section */}
               <div className="relative aspect-[16/9] overflow-hidden bg-slate-900">
@@ -49,7 +132,7 @@ const Work: React.FC = () => {
                   src={project.imageUrl}
                   alt={project.title}
                   decoding="async"
-                  className={`object-cover w-full h-full group-hover:scale-105 transition-all duration-700 ${project.inProgress ? 'opacity-40' : 'opacity-90 group-hover:opacity-100'}`}
+                  className={`object-cover object-top w-full h-full group-hover:scale-105 transition-all duration-700 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${project.inProgress ? 'opacity-40' : 'opacity-90 group-hover:opacity-100'}`}
                   loading="lazy"
                 />
 
@@ -59,7 +142,7 @@ const Work: React.FC = () => {
                     <div className="px-4 py-2 bg-gradient-to-r from-indigo-600/90 to-purple-600/90 backdrop-blur-sm rounded-full border border-white/20 shadow-lg">
                       <div className="flex items-center gap-2">
                         <span className="relative flex h-2 w-2">
-                          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+                          <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
                           <span className="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
                         </span>
                         <span className="text-xs font-semibold text-white tracking-wide">{t('work.inProgressLabel')}</span>
@@ -69,7 +152,7 @@ const Work: React.FC = () => {
                 )}
 
                 {/* Top Right Arrow */}
-                <div className="absolute top-4 right-4 w-10 h-10 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0">
+                <div className="absolute top-4 right-4 w-10 h-10 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0 motion-reduce:transform-none motion-reduce:transition-none">
                   <ArrowUpRight size={20} />
                 </div>
               </div>
@@ -81,7 +164,7 @@ const Work: React.FC = () => {
                   <span className="text-[10px] font-bold tracking-widest text-indigo-400 uppercase mb-2 md:mb-3 block border border-indigo-500/20 bg-indigo-500/5 w-fit px-2 py-0.5 rounded">
                     {t(`work.projects.${project.id}.category`)}
                   </span>
-                  <h3 className="text-base md:text-lg font-bold text-white group-hover:text-indigo-200 transition-colors">
+                  <h3 id={`project-${project.id}-title`} className="text-base md:text-lg font-bold text-white group-hover:text-indigo-200 transition-colors">
                     {t(`work.projects.${project.id}.title`)}
                   </h3>
                 </div>
@@ -144,7 +227,7 @@ const Work: React.FC = () => {
                       className="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-700/50 text-slate-400 text-sm font-medium rounded-full cursor-not-allowed border border-white/5"
                     >
                       <span className="relative flex h-2 w-2">
-                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-slate-400 opacity-75"></span>
+                        <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-full bg-slate-400 opacity-75"></span>
                         <span className="relative inline-flex rounded-full h-2 w-2 bg-slate-400"></span>
                       </span>
                       <span>{t('work.inProgressButton')}</span>
@@ -152,7 +235,7 @@ const Work: React.FC = () => {
                   </div>
                 )}
               </div>
-            </motion.div>
+            </motion.article>
           ))}
         </div>
       </div>

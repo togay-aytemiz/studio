@@ -371,8 +371,32 @@
         "title": "Neler Yaptık? <br /> <span>Gerçek Sonuçlar.</span>",
         "subtitle": "İş ortaklarımızla birlikte hayata geçirdiğimiz projeler.",
         "impact": "Sonuç",
-        "explore": "{{title}}'i İncele",
+        "explore": "{{title}} sitesini incele",
         "projects": {
+            "biriko": {
+                "category": "Birlikte Yaşam Uygulaması",
+                "title": "Biriko",
+                "solution": "Çiftlerin ev işlerini ve ortak planlarını birlikte yönettiği iPhone uygulaması. Paylaşılan sorumlulukları görünür kılar; tamamlanan görevleri puanlara ve birlikte seçilen küçük ödüllere dönüştürür.",
+                "bullets": [
+                    "Ortak görev listeleri ve dönüşümlü, tekrarlayan planlar",
+                    "Tamamlanan işler için puanlar ve kişisel ödüller",
+                    "Paylaşılan takvim, etkinlikler ve katkı geçmişi",
+                    "Katkı istatistikleri ve kişiselleştirilebilir hatırlatmalar",
+                    "Türkçe ve İngilizce kullanım deneyimi"
+                ]
+            },
+            "askqualy": {
+                "category": "AI Müşteri İletişim Platformu",
+                "title": "AskQualy",
+                "solution": "WhatsApp, Instagram, Messenger ve Telegram mesajlarını tek panelde birleştiren AI destekli müşteri iletişim platformu. İşletmenin bilgilerine göre yanıt verir, eksik bilgileri toplar ve konuşmaları müşteri niyetine göre önceliklendirir.",
+                "bullets": [
+                    "Dört mesajlaşma kanalı için ortak gelen kutusu",
+                    "Bilgi bankası ve hazır yanıtlarla eğitilen AI asistanı",
+                    "Müşteri skoru, ihtiyaç analizi ve otomatik takip soruları",
+                    "Konuşmayı tek tıkla ekip üyesine devretme",
+                    "Resmî Meta yetkilendirme akışıyla kanal bağlantısı"
+                ]
+            },
             "lumiso-crm": {
                 "category": "B2B SaaS Platformu",
                 "title": "Lumiso CRM",
@@ -410,7 +434,11 @@
             }
         },
         "inProgressLabel": "Aktif geliştirme aşamasında",
-        "inProgressButton": "Devam Ediyor"
+        "inProgressButton": "Devam Ediyor",
+        "scrollHint": "Diğer projeleri görmek için kaydırın veya okları kullanın.",
+        "previousProject": "Önceki projeler",
+        "nextProject": "Sonraki projeler",
+        "projectsLabel": "Proje vitrini"
     },
     "founder": {
         "badge": "KURUCUDAN",

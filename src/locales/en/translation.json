@@ -373,6 +373,30 @@
         "impact": "Impact",
         "explore": "Explore {{title}}",
         "projects": {
+            "biriko": {
+                "category": "Shared Household App",
+                "title": "Biriko",
+                "solution": "An iPhone app that helps couples manage household tasks and shared plans together. It makes contributions visible and turns completed chores into points and small rewards chosen together.",
+                "bullets": [
+                    "Shared task lists with rotating, recurring schedules",
+                    "Points for completed chores and custom rewards",
+                    "A shared calendar, events, and contribution history",
+                    "Contribution statistics and customizable reminders",
+                    "Turkish and English user experience"
+                ]
+            },
+            "askqualy": {
+                "category": "AI Customer Communication Platform",
+                "title": "AskQualy",
+                "solution": "An AI-powered platform that brings WhatsApp, Instagram, Messenger, and Telegram conversations into one inbox. It answers using business knowledge, collects missing details, and prioritizes conversations by customer intent.",
+                "bullets": [
+                    "One inbox for four messaging channels",
+                    "AI trained with a knowledge base and saved responses",
+                    "Customer scoring, needs analysis, and automatic follow-up questions",
+                    "One-click handover to a team member",
+                    "Channel connections through the official Meta authorization flow"
+                ]
+            },
             "lumiso-crm": {
                 "category": "B2B SaaS Platform",
                 "title": "Lumiso CRM",
@@ -410,7 +434,11 @@
             }
         },
         "inProgressLabel": "Active development",
-        "inProgressButton": "In Progress"
+        "inProgressButton": "In Progress",
+        "scrollHint": "Scroll or use the arrows to see more projects.",
+        "previousProject": "Previous projects",
+        "nextProject": "Next projects",
+        "projectsLabel": "Project showcase"
     },
     "founder": {
         "badge": "A Note from the Founder",
