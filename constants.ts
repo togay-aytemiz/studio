@@ -60,6 +60,30 @@ export const PROCESS_STEPS: ProcessStep[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: 'biriko',
+    title: 'Biriko',
+    category: 'Birlikte Yaşam Uygulaması',
+    outcome: '',
+    imageUrl: '/Biriko.webp',
+    projectUrl: 'https://birikoapp.com/',
+    stack: ['iOS'],
+    challenge: '',
+    solution: '',
+    keyMetrics: []
+  },
+  {
+    id: 'askqualy',
+    title: 'AskQualy',
+    category: 'AI Müşteri İletişim Platformu',
+    outcome: '',
+    imageUrl: '/AskQualy.webp',
+    projectUrl: 'https://www.askqualy.com/',
+    stack: ['Next.js', 'React', 'TypeScript', 'Supabase', 'OpenAI'],
+    challenge: '',
+    solution: '',
+    keyMetrics: []
+  },
+  {
     id: 'lumiso-crm',
     title: 'Lumiso CRM',
     category: 'B2B SaaS Platformu',
