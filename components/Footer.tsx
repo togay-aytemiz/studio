@@ -76,7 +76,7 @@ const Footer: React.FC = () => {
           <div className="lg:col-span-5 flex flex-col gap-4 md:gap-6">
             <div className="flex items-center gap-2 md:gap-3 mb-1 md:mb-2">
               <div className="w-6 h-6 md:w-8 md:h-8 flex items-center justify-center">
-                <img src="/A.svg" alt="Agens Logo" className="w-full h-full" />
+                <img src="/A.svg" alt="Agens Logo" className="w-full h-full invert" />
               </div>
               <span className="text-xl md:text-2xl font-semibold tracking-[0.4em] text-white font-brand">AGENS</span>
             </div>
