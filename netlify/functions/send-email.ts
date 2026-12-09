@@ -1,6 +1,5 @@
-import { Resend } from 'resend';
-
-const resend = new Resend(process.env.RESEND_API_KEY);
+import { sendStudioEmail } from '../lib/email';
+import { CONTACT_EMAIL } from '../../shared/site.mjs';
 
 export const handler = async (event: any) => {
     // CORS headers
@@ -33,12 +32,9 @@ export const handler = async (event: any) => {
             customerSubject,
             customerHtml,
             customerText,
-            customerReplyTo,
-            adminTo,
             adminSubject,
             adminHtml,
-            adminText,
-            replyTo
+            adminText
         } = JSON.parse(event.body);
 
         if (!adminSubject || !adminHtml) {
@@ -51,21 +47,17 @@ export const handler = async (event: any) => {
 
         // 1. Send email to Customer (optional)
         if (customerEmail && customerSubject && customerHtml) {
-            await resend.emails.send({
-                from: 'Agens Studio <hello@mail.agens.studio>',
+            await sendStudioEmail({
                 to: [customerEmail],
                 subject: customerSubject,
                 html: customerHtml,
                 text: customerText,
-                replyTo: 'agens.studio@gmail.com'
             });
         }
 
         // 2. Send notification to You (Admin)
-        await resend.emails.send({
-            from: 'Agens Studio <hello@mail.agens.studio>',
-            to: [adminTo || 'agens.studio@gmail.com'],
-            replyTo: 'agens.studio@gmail.com',
+        await sendStudioEmail({
+            to: [CONTACT_EMAIL],
             subject: adminSubject,
             html: adminHtml,
             text: adminText

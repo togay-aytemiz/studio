@@ -488,6 +488,7 @@
             "responseDesc": "<span className=\"text-white font-medium\">24 saat</span> içinde dönüş yapıyoruz."
         },
         "alerts": {
+            "error": "Mesajınız gönderilemedi. Lütfen tekrar deneyin veya {{email}} adresine yazın.",
             "shortDescription": "Lütfen projenizi kısaca anlatın.",
             "success": "Teşekkürler! En kısa sürede döneceğiz.",
             "successTitle": "Mesajınızı aldık",

@@ -1,3 +1,4 @@
+import { CONTACT_EMAIL } from '../shared/site.mjs';
 import React, { useState, useRef, useEffect } from 'react';
 import Button from './Button';
 import { Send, Mail, Phone, CheckCircle2, ArrowRight, ArrowUpRight, BrainCircuit, Loader2 } from 'lucide-react';
@@ -36,7 +37,7 @@ const Contact: React.FC = () => {
     const emailTheme = 'dark';
 
     try {
-      await import('../services/emailService').then(mod =>
+      const emailSent = await import('../services/emailService').then(mod =>
         mod.sendEmail({
           type: 'contact',
           name: formData.name,
@@ -47,13 +48,14 @@ const Contact: React.FC = () => {
         })
       );
 
+      if (!emailSent) throw new Error('Email sending failed');
+
       setSubmittedContact({ email: formData.email, phone: formData.phone });
       setStatus('success');
       setFormData({ name: '', email: '', phone: '', message: '' });
     } catch (error) {
       console.error('Email error:', error);
       setStatus('error');
-      setTimeout(() => setStatus('idle'), 3000);
     }
   };
 
@@ -299,6 +301,12 @@ const Contact: React.FC = () => {
                           </div>
 
 
+
+                          {status === 'error' && (
+                            <p role="alert" className="text-sm text-red-300">
+                              {t('contact.alerts.error', { email: CONTACT_EMAIL })}
+                            </p>
+                          )}
 
                           <div className="pt-2 flex justify-end md:justify-start">
                             <Button

@@ -1,6 +1,5 @@
-import { Resend } from 'resend';
-
-const resend = new Resend(process.env.RESEND_API_KEY);
+import { sendStudioEmail } from '../lib/email';
+import { CONTACT_EMAIL } from '../../shared/site.mjs';
 
 const SYSTEM_PROMPT = `Sen "Agens AI", premium bir yazılım stüdyosunun hem **Dijital CTO'su** hem de unicorn deneyimine sahip bir **Ürün Stratejistisin**.
 Tonun: Profesyonel, net, ikna edici ve güven verici. Kullanıcıyı cesaretlendir, korkutma.
@@ -126,11 +125,8 @@ export const handler = async (event: any) => {
   // Notify Admin about the new analysis request
   if (process.env.RESEND_API_KEY) {
     try {
-      const adminEmail = 'agens.studio@gmail.com';
-      await resend.emails.send({
-        from: 'Agens Studio <hello@mail.agens.studio>',
-        to: [adminEmail],
-        replyTo: 'agens.studio@gmail.com',
+      await sendStudioEmail({
+        to: [CONTACT_EMAIL],
         subject: `[ANALIZ BASLIYOR] Yeni Fikir Analizi`,
         html: `
           <h2>Yeni Bir Analiz İsteği Geldi</h2>

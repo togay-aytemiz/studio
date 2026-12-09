@@ -7,7 +7,7 @@
   
   Web, Mobile & AI-Powered Solutions for Entrepreneurs, Startups, and Teams
   
-  [![Website](https://img.shields.io/badge/Website-agens.studio-000000?style=for-the-badge&logo=safari&logoColor=white)](https://www.agens.studio/en)
+  [![Website](https://img.shields.io/badge/Website-agensstudio.com-000000?style=for-the-badge&logo=safari&logoColor=white)](https://www.agensstudio.com/en)
   [![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
   [![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
   [![Tailwind](https://img.shields.io/badge/Tailwind-4.1-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -75,8 +75,8 @@ The app will be running at `http://localhost:5173`
 
 ## 🌐 Links
 
-- 🔗 **Website:** [agens.studio](https://www.agens.studio/en)
-- 🤖 **AI Idea Analysis:** [agens.studio/validate](https://www.agens.studio/en/validate)
+- 🔗 **Website:** [agensstudio.com](https://www.agensstudio.com/en)
+- 🤖 **AI Idea Analysis:** [agensstudio.com/validate](https://www.agensstudio.com/en/validate)
 
 <br />
 

@@ -1,7 +1,8 @@
 import type { Context } from '@netlify/edge-functions';
 import manifest from '../../../sites/dicebound/package-manifest.json' with { type: 'json' };
 
-export const DICEBOUND_HOST = 'dicebound.agens.studio';
+import { DICEBOUND_HOST } from '../../../shared/site.mjs';
+export { DICEBOUND_HOST };
 export const DICEBOUND_ROOT = '/_sites/dicebound';
 const files = new Set(manifest.files
   .filter(({ path }) => path.startsWith('public/') && !['public/_headers', 'public/.htaccess'].includes(path))

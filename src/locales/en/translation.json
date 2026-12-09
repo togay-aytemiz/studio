@@ -488,6 +488,7 @@
             "responseDesc": "Detailed reply within <span className=\"text-white font-medium\">24 hours</span>."
         },
         "alerts": {
+            "error": "Your message could not be sent. Please try again or email {{email}}.",
             "shortDescription": "Please describe your idea.",
             "success": "Thanks! We'll be in touch.",
             "successTitle": "We got your message",
