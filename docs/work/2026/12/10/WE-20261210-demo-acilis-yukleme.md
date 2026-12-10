@@ -36,3 +36,16 @@
 - **Durum** · Kaynak/Git teslimi ve yalnız yeni demo paketi için canlı Netlifyyayını hazırlanıyor. DışGoogle yönlendirmesisınırı korunuyor, WhatsAppmesajıyok.
 
 - **Git kaynak teslimi** · Scoped boot değişikliği186a66b commit'iyle kaydedildi. Kaynakta eşzamanlı8703052tema seçici commit'i görüldüğündenFF birleşme yapılamadı; bu işin sahipli7dosyası izolecommitile byteeşit kontrol+yedek sonrası yerel tekrarlar temizlendi ve normal merge ile her iki katkı korundu. Tema seçici kodunu bu turun yayın paketi içermiyor; payloadizole6df58cb+186a66b'den üretildi.
+
+## Canlı yayın
+
+- **Sonuç** · Netlify üretim6b1aa41d17167099fb290e24 hazır; mevcut10demoda loading yayımlandı. CUA canlı Harmoni reload sonrasında doğruHarmoni/PilatesStudio header, hero kaynağı, loaderfalse, rootbusytemiz ve consoleerror0 gösterdi. Normal hızlı açılışa zorunlubekleme eklenmedi.
+- **Koruma** · Ana sitenin4HTML yanıtı önceki üretim SHA256ile aynı. Harmoni OG adresi aynıgerçekadlı `og-f43d5cae966f16b0b662.jpg`; görsel metinleri değişmedi. Payloaddeğişimiyalnız10HTML+10JS+10CSS (önceki20hashedassetyerineyenileri); başka kaynakyoldadeğişim0. Kaynak186a66b/merge7684d74 ve hosting9ece081 kaydedilip pushlandı; Studio main'eFF alındı.
+- **Kapsam netleştirmesi** · İlkGoalmetnindeki düz yazıyı kaldırma varsayımı, kullanıcının yalnızGoogleSheetsdüzeltmesi ve gerçekrepro ile sınırlandı: Google'ınRedirecting ara sayfasını değiştirme yetkisi/teknik kontrolümüz yok. İstenen uygulamaaçılışı içinloadingteslimedildi; dışyönlendirmeçözüldüiddiasıyok. Tablodakidoğrulinkler ve WhatsAppakışıdeğişmedi.
+- **Durum** · Canlı1123dosyalıHTTPsuite sonucunubekliyor. YerelQA sunucusu durduruldu; geçicisunumsekmesiveviewportoverridetemizlendi.
+
+## Tamamlanma
+
+- **Son kabul** · GerçekHTTPSsuiteçıkış0:10demodaki sayfalar,varlıklar,KVKK,1123hash,noindex,agencyyolları ve önceki yerelhostregresyonları geçti. Canlıtarayıcı kabulü,375px/masaüstüloading ve yüklemehatası testleri tamamlandı; bağımsız kaynak incelemesi geçti. Kaynakmain7684d74/remote0–0; Studiohost9ece081main'ealındıvepushlandı.
+- **Sonuç ve sınır** · Profesyonel site içi açılış görünümü yayında, gerçekhazırdurumuna bağlı, yapaybekleme ve sonsuzspinner yok. GoogleSheets'in kendisine aitRedirectingaraekranıdeğiştirilemedi; kullanıcıya bunun ayrıolduğuaçıklandı ve müşteriWhatsApptıklamasınınetkilenmediğikullanıcınınsondüzeltmesiylekorundu. Kaynak/Sheetverisi,OG,diğersitelervekişiseldeğişikliklerkorundu. HiçbirWhatsAppgönderimiyok. Bu sınırlar dahilindegörev tamamlandı; gerekli işkalmadı.
+- **Kayıt teslimi** · Öncekibilgisorusunun OG konu kaydında bekleyen yalnızakışaçıklaması da bu son dokümantasyoncommit'ine ekleniyor; başkaçalışmalarınkayıtları veya kodları alınmıyor. İkikökbağlantısı gerçekdosyayageriçözülerekdoğrulandı. Sürebilinmiyor.
