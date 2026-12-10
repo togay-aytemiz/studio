@@ -49,3 +49,12 @@
 - **Son kabul** · GerçekHTTPSsuiteçıkış0:10demodaki sayfalar,varlıklar,KVKK,1123hash,noindex,agencyyolları ve önceki yerelhostregresyonları geçti. Canlıtarayıcı kabulü,375px/masaüstüloading ve yüklemehatası testleri tamamlandı; bağımsız kaynak incelemesi geçti. Kaynakmain7684d74/remote0–0; Studiohost9ece081main'ealındıvepushlandı.
 - **Sonuç ve sınır** · Profesyonel site içi açılış görünümü yayında, gerçekhazırdurumuna bağlı, yapaybekleme ve sonsuzspinner yok. GoogleSheets'in kendisine aitRedirectingaraekranıdeğiştirilemedi; kullanıcıya bunun ayrıolduğuaçıklandı ve müşteriWhatsApptıklamasınınetkilenmediğikullanıcınınsondüzeltmesiylekorundu. Kaynak/Sheetverisi,OG,diğersitelervekişiseldeğişikliklerkorundu. HiçbirWhatsAppgönderimiyok. Bu sınırlar dahilindegörev tamamlandı; gerekli işkalmadı.
 - **Kayıt teslimi** · Öncekibilgisorusunun OG konu kaydında bekleyen yalnızakışaçıklaması da bu son dokümantasyoncommit'ine ekleniyor; başkaçalışmalarınkayıtları veya kodları alınmıyor. İkikökbağlantısı gerçekdosyayageriçözülerekdoğrulandı. Sürebilinmiyor.
+
+## Kullanıcı tercihi: en az1,5saniye
+
+- **Talep ve karar** · Kullanıcı loading çok hızlı geçtiği için1–2sn görünür kalmasını istedi. Önceki yapaybeklemeolmaması kararı bu açık tercih doğrultusunda değişti: minimum1.500ms, site daha geç hazırsa gerçek hazırlık beklenir.
+- **Değişiklik** · InlineHTML loaderDOM'undan sonra Performance mark kaydediliyor. React readiness, o andan kalanminimumsüreyle paralelbekliyor; tümhazırlıkbittiktensonra ek1,5sn sayılmıyor.15snrecovery ve hatadalları aynı.
+- **Durum** · İki kaynakdosyasında dar düzeltme; izole build ve canlızamanlama kabulü sürüyor. Sürebilinmiyor.
+
+- **Minimumsüre kabulü** · İzolekaynakta TypeScriptlint ve50/50testgeçti,10demo yeniden üretildi;hostkontrolü1123hash/routing/noindexiçin geçti. CUAgerçektarayıcıda yalnızyerelQAHTML'sine eklenengeçicizamanölçerlegörünmesüresi1.501,4msölçüldü. JS2.000msgeciktirilince2.089,3msölçüldü (3,5sn olmadı), yanimimumgerçekyüklemeyleparalel. Ölçerüretimpaketinde yok.
+- **Kaynakteslimi** · d934199iki-dosyadeğişikliği main'e kaydedilip pushlandı. Üretimbazçizgisi6b1aa41d17167099fb290e24aynı,4agencyHTMLkorundu;yalnızizoleboottabanındakigüncel10demopayload'ıyayınlanıyor. Diğerçalışmanıntemaseçicisikapsamadahilolmadı.
