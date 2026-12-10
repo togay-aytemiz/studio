@@ -1,10 +1,13 @@
 import type { Context } from "@netlify/edge-functions";
 
 import { serveDicebound } from './lib/dicebound.ts';
+import { serveLocalDemos } from './lib/local-demos.ts';
 
 import { SITE_URL } from '../../shared/site.mjs';
 
 export default async function handler(request: Request, context: Context) {
+    const localDemo = await serveLocalDemos(request, context);
+    if (localDemo) return localDemo;
     const dicebound = await serveDicebound(request, context);
     if (dicebound) return dicebound;
 

@@ -1,0 +1,67 @@
+{
+  "title": "Pilates · İlk 10 stüdyo",
+  "base": "/",
+  "origin": "https://demo.agensstudio.com",
+  "studios": [
+    {
+      "slug": "fitclub-reformer-pilates-metromall-etimesgut-54a1b6a6ea",
+      "name": "Fit Club Reformer Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "montes-pilates-cankaya-e62811ede8",
+      "name": "Montes Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "3-zen-pilates-studio-incek-ankara-golbasi-3f2d5adf85",
+      "name": "3 Zen Pilates Studio",
+      "district": "Gölbaşı",
+      "city": "Ankara"
+    },
+    {
+      "slug": "body-motion-academy-cankaya-aefe4d65c8",
+      "name": "Body Motion Academy",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "air-beam-pilates-studio-yenimahalle-612afc8236",
+      "name": "Air Beam Pilates Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara"
+    },
+    {
+      "slug": "pilates17-office-studio-cankaya-65a09341c9",
+      "name": "Pilates17 Office Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43",
+      "name": "Fizyoterapist M. Efe Daban & Yağmur Çilingir",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771",
+      "name": "Fizyoterapist Feyza Nur Aktaş & Bersu Kölcük",
+      "district": "Keçiören",
+      "city": "Ankara"
+    },
+    {
+      "slug": "fitclub-reformer-pilates-goksu-etimesgut-39c0423410",
+      "name": "Fit Club Reformer Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "pia-pilates-studyo-altindag-1bd164303a",
+      "name": "Pia Pilates Stüdyo",
+      "district": "Altındağ",
+      "city": "Ankara"
+    }
+  ]
+}
