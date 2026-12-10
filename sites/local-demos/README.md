@@ -1,6 +1,6 @@
 # Agens Local demo hosting
 
-The existing Netlify site serves the selected Pilates demos at `https://demo.agensstudio.com/pilates/<slug>/` and the list at `/`. This adds no new hosting project. Only that hostname is routed to the imported static package; agency, Dicebound, TryOn and `/validate` keep their existing owners. Unknown demo paths return 404, never the agency SPA. Every demo response is `noindex`.
+The existing Netlify site serves the selected Pilates demos at `https://demo.agensstudio.com/pilates/<slug>/`. The root `/` and its index aliases redirect to the agency homepage; Google Sheets owns the studio list and tracking. This adds no new hosting project. Only that hostname is routed to the imported static package; agency, Dicebound, TryOn and `/validate` keep their existing owners. Unknown demo paths return 404, never the agency SPA. Every demo response is `noindex`.
 
 ## Refresh the selected package
 

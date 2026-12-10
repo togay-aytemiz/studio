@@ -5,6 +5,7 @@ import http from 'node:http';
 import https from 'node:https';
 import handler from '../netlify/edge-functions/inject-canonical.ts';
 import manifest from '../sites/local-demos/manifest.json' with { type: 'json' };
+import { SITE_URL } from '../shared/site.mjs';
 
 const origin = manifest.origin;
 const host = new URL(origin).hostname;
@@ -34,6 +35,11 @@ try {
     assert.equal(payload.byteLength, file.size, file.path);
     assert.equal(createHash('sha256').update(payload).digest('hex'), file.sha256, file.path);
     const response = await invoke(`${origin}${file.path}`);
+    if (file.path === '/index.html') {
+      assert.equal(response.status, 302);
+      assert.equal(response.headers.get('location'), `${SITE_URL}/`);
+      continue;
+    }
     assert.equal(response.status, 200, file.path);
     assert.equal(response.headers.get('x-robots-tag'), 'noindex, nofollow', file.path);
     assert.deepEqual(Buffer.from(await response.arrayBuffer()), payload, file.path);
@@ -57,6 +63,17 @@ try {
     assert.equal(redirect.headers.get('location'), `${origin}/pilates/${slug}/?from=test`);
   }
   for (const pathname of ['/validate', '/en/validate', '/missing', '/assets/missing.js', '/_sites/local-demos/missing']) assert.equal((await invoke(`${origin}${pathname}`)).status, 404, pathname);
+  const readsBeforeLanding = staticReads;
+  for (const pathname of ['/', '/?from=test', '/index', '/index.html']) {
+    for (const method of ['GET', 'HEAD']) {
+      const response = await invoke(`${origin}${pathname}`, method);
+      assert.equal(response.status, 302);
+      assert.equal(response.headers.get('location'), `${SITE_URL}/`);
+      assert.equal(response.headers.get('cache-control'), 'no-store');
+      assert.equal(await response.text(), '');
+    }
+  }
+  assert.equal(staticReads, readsBeforeLanding, 'landing redirect must not load the studio list');
   assert.equal((await invoke(origin, 'POST')).status, 405);
   assert.equal(await (await invoke(origin, 'HEAD')).text(), '');
   for (const other of ['agensstudio.com', 'www.agensstudio.com', 'tryon.agensstudio.com', 'vto.agensstudio.com', 'other.example']) {
@@ -70,9 +87,9 @@ try {
   assert.ok(pretty.includes(`href="/pilates/${slug}/kvkk.html"`));
   assert.ok(pretty.includes(`href="/pilates/${slug}/"`));
   globalThis.fetch = async () => new Response('missing', { status: 404 });
-  assert.equal((await invoke(origin)).status, 503);
+  assert.equal((await invoke(`${origin}/pilates/${slug}/`)).status, 503);
   globalThis.fetch = async () => new Response(agencyHTML, { headers: { 'Content-Type': 'text/html' } });
-  assert.equal((await invoke(origin)).status, 503, 'agency SPA fallback is not a valid demo');
+  assert.equal((await invoke(`${origin}/pilates/${slug}/`)).status, 503, 'agency SPA fallback is not a valid demo');
   const script = manifest.files.find(({ path }) => path.endsWith('.js')).path;
   assert.equal((await invoke(`${origin}${script}`)).status, 503, 'agency HTML is not a valid JS asset');
   console.log(`PASS: ${manifest.studios.length} demos, ${manifest.files.length} hashes, public metadata, noindex, host isolation, 404/405/HEAD, Pretty URLs and missing-output503.`);
@@ -91,7 +108,15 @@ if (process.argv[2]) {
     req.setTimeout(20000, () => req.destroy(new Error('HTTP check timed out')));
     req.end();
   });
-  for (const pathname of ['/', ...manifest.studios.flatMap(({ slug }) => [`/pilates/${slug}/`, `/pilates/${slug}/kvkk.html`])]) {
+  for (const pathname of ['/', '/index', '/index.html']) {
+    for (const method of ['GET', 'HEAD']) {
+      const response = await request(pathname, method);
+      assert.equal(response.status, 302, pathname);
+      assert.equal(response.headers.location, `${SITE_URL}/`);
+      assert.equal(response.body.byteLength, 0);
+    }
+  }
+  for (const pathname of manifest.studios.flatMap(({ slug }) => [`/pilates/${slug}/`, `/pilates/${slug}/kvkk.html`])) {
     const response = await request(pathname);
     assert.equal(response.status, 200, pathname);
     assert.match(response.headers['x-robots-tag'], /noindex/);

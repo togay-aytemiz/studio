@@ -1,6 +1,6 @@
 import type { Context } from '@netlify/edge-functions';
 import manifest from '../../../sites/local-demos/manifest.json' with { type: 'json' };
-import { SITE_DOMAIN } from '../../../shared/site.mjs';
+import { SITE_DOMAIN, SITE_URL } from '../../../shared/site.mjs';
 
 export const LOCAL_DEMOS_HOST = `demo.${SITE_DOMAIN}`;
 export const LOCAL_DEMOS_ROOT = '/_sites/local-demos';
@@ -48,6 +48,13 @@ export async function serveLocalDemos(request: Request, context: Context): Promi
   }
   if (url.hostname !== LOCAL_DEMOS_HOST) return undefined;
   if (!['GET', 'HEAD'].includes(request.method)) return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD', 'Cache-Control': 'no-store' } });
+  if (['/', '/index', '/index.html'].includes(url.pathname)) {
+    return new Response(null, { status: 302, headers: {
+      Location: `${SITE_URL}/`,
+      'Cache-Control': 'no-store',
+      'X-Robots-Tag': 'noindex, nofollow',
+    } });
+  }
   const file = resolveFile(url.pathname);
   if (!file) return new Response('Önizleme bulunamadı', { status: 404, headers: { 'X-Robots-Tag': 'noindex, nofollow', 'Content-Type': 'text/plain; charset=utf-8' } });
   if (file.endsWith('/index.html') && !url.pathname.endsWith('/') && !url.pathname.endsWith('/index.html')) {
