@@ -77,3 +77,58 @@
 - **Durum ve kalanlar** · Uygulama ve doğrulama tamamlandı; rutin scoped Git kaydı/push son kontrolü yapılıyor. **Süre:** bilinmiyor.
 
 - **Git sonucu** · Şablon-Website scoped kaynak commit'i `c7f9c67` (`feat(pilates): generate branded OG cards during builds`). OG varlıkları/fontlar, 3 alternatif/istem, renderer/Vite/test/protokol ve işaretçi dosyası kaydedildi; ilgisiz AGENTS ve başka kayıt girişleri dışarıda kaldı. Font lisanslarının yalnız satır sonu boşlukları temizlendi; lisans metni korundu, yerel SHA-256 kaynak kaydı yenilendi. Gerekli uygulama/kanıt işi tamamlandı. Studio'da yalnız host doğrulayıcı ve bu ana kayıt ayrıca kaydediliyor.
+
+## Kullanıcı düzeltmesi: yeni OG'nin canlıya alınması ve farklı URL
+
+- **Bulgu/katkı** · Kullanıcı son testte eski “Kendine iyi gel” görselinin kaldığını gördü, başka bir URL ile test istedi. Önceki turda yeni parametrik görseller yalnız yereldeydi; bu yüzden aynı eski canlı görsel gönderildi. Önbellek tek neden gibi gösterilmeyecek.
+- **Kapsam** · Ferah parametrik OG'ler demo yayınına aktarılacak, ana site korunacak. Önceki mesajlarda paylaşılmamış bir işletmenin mevcut uzun URL'siyle doğru marka ve ferah OG WhatsApp kartında gözlenince kullanıcı test numarasına tek mesaj gönderilecek. Gerçek işletmelere mesaj veya test kaynaklı takip durumu yazımı yok.
+- **Durum** · Yayın paketi hazırlanıyor; canlı doğrulama ve test gönderimi bekleniyor. **Süre:** bilinmiyor.
+
+- **Eşzamanlı yayın teyidi** · Canlı kontrol sırasında başka yetkili çalışmanın son üretim deploy'u `6b1a96aa3a92e612a584e69f` (15:10:34 İstanbul) hazır bulundu. Yeni işletme bazlı OG'ler zaten yayında. Başlangıçta “yalnız yerelde” diye değerlendirilen durum bu güncel kanıtla düzeltilir; yeniden deploy yapılmayacak. ZG canlı meta URL'si `og-36cdb783e60f612c1463.jpg`, gerçek JPEG SHA-256 `d9f3809153517a0768c2b32ffb16db8b7e0d9b32bddd24135a23455198c69bf3` ile kabul edilen yerel çıktı aynı. Gözle ZG/ferah arka plan doğrulandı. Pia WhatsApp kartının eski görünmesi önbellek olasılığıdır, kesin kök neden olarak sunulmadı.
+- **Son metin yönlendirmesi** · Kullanıcının yeni fayda paragrafı değişikliği farklı URL testine dahil ediliyor. Uzun URL ve yalnız kullanıcı test alıcısı sınırı aynı.
+
+- **Bağımsız canlı kontrol** · Kontrolcü ZG HTML/JPEG 200, OG/Twitter URL eşitliği, metadata ve gerçek dosyada 1200×630 boyut ve canlı/yerel SHA-256 byte eşitliğini doğruladı. Görselde yeni ferah 03 zemin, özgün 05 amblem ve büyük ZG markası var. Aynı incelemede yeni ilk mesajda sıra/garantili sonuç taahhüdü bulunmadı.
+- **Güncel kaynak** · Bu tur canlı Sheet normal XLSX dışa aktarımıyla yeniden okundu. İşletmeler satır19 ZG Pilates Studio, kimlik `maps:0x14d34ff385109269:0x260c298449cf47f0`, slug `zg-pilates-studio-cankaya-a869eea03e`, Yayında ve Gönderilmedi. Mevcut uzun demo bağlantısı aynen kullanıldı.
+- **Yeni gerçek test** · 10 Aralık 2026 **15:16 İstanbul** saatinde kullanıcının aynı kayıtlı test numarasına yeni fayda paragrafı ve daha önce gönderilmemiş ZG URL'siyle bir kez gönderildi. Göndermeden önce WhatsApp kartında `Çankaya Pilates | ZG Pilates Studio Ankara`, alan adı ve yeni büyük ZG/ferah görsel doğrudan görüldü. Gönderimden sonra kartın tam görseli yeniden gözlendi ve `15:16 Okundu` doğrulandı. Ara Teslim edildi durumunu bekleyen locator eşleşmeyince yeniden göndermek yerine mevcut mesaj okundu; durumun Okundu'ya geçtiği görüldü. PDF veya ikinci mesaj yok.
+- **Sonuç** · İstenen yeni OG farklı URL ile gerçek WhatsApp gönderiminde çalışıyor. Eski slogan yeni ZG kartında yok. ZG işletmesine mesaj, Sheet alanlarında güncelleme veya mükerrer deploy yapılmadı. Yayın başka yetkili çalışmanın mevcut deploy'udur; bu tur canlı doğrulama, yeni metin ve kullanıcı testi tamamlandı. Kalan iş yok.
+
+## Harmoni OG görselini gösterme
+
+- **Talep** · Kullanıcı büyük ZG yazısı nedeniyle parametrik üretimi sorguladı; yalnız Harmoni OG görselini bu sohbette görmek istedi. WhatsApp mesajı veya diğer örnek gönderimi istemedi.
+- **Sonuç** · Var olan `renderStudioOg` aynı şablon/font/yerleşim kodu ve `loadStudio` Harmoni marka verisi (`Harmoni` / `Pilates & Wellness`) ile yeniden çalıştırıldı. Kaynak veya tasarım değiştirilmedi, AI görsel çağrısı yapılmadı. Çıktı Studio `output/og-preview/harmoni.jpg` altında 1200×630 JPG. Görsel gözle incelendi; ad tek satırda kendi alanına sığıyor, amblem ve alt satırla çakışmıyor.
+- **Kanıt** · Canlı Harmoni HTML OG adresi `brand/pilates/og-8eb0beff06f9a2b2792f.jpg`; yeniden koddan üretilen dosya canlı JPEG ile byte bazında aynı. SHA-256 `8fa99b184282e19fb9a9415dda0b5d51f57d191ed9321383c4f7e5ca2c209726`. Kaynak `fitText` gerçek font ölçülerini ayrılan genişlik/yükseklikle karşılaştırır, uzun metni sarar ve boyutu ayarlar; ZG'ye özel elle yazılmış metin bulunmaz.
+- **Durum** · Tamamlandı. Yalnız görsel burada gösteriliyor; WhatsApp/CUA, mesaj, Sheet veya deploy işlemi yok. Kaynak Git yerel/uzak farkı0/0, ilgisiz dosyalar korundu. Süre bilinmiyor.
+
+## Uzun işletme adıyla otomatik sığdırma örneği
+
+- **Talep** · Kullanıcı birkaç satıra taşacak uzun adla yazının otomatik küçültülüp uygun şekilde sığdırılmasını ve yalnız OG görselinin burada gösterilmesini istedi. WhatsApp gönderimi istemedi.
+- **Sonuç** · Aynı `renderStudioOg` kodu örnek ad “Harmoni Reformer Pilates, Hareket Eğitimi ve Bütünsel Sağlıklı Yaşam Stüdyosu” ile çalıştırıldı. Bu hayali bir sığdırma girdisidir, gerçek Harmoni kaydı değiştirilmedi. 1200×630 çıktı Studio `output/og-preview/uzun-ad-sigdirma.jpg` altında. `fitText` yazıyı otomatik küçültüp üç satıra yerleştirdi; tüm ad görünür, ayrılan sol alan içinde, amblem veya alt satırla çakışma yok. Nihai dosya gözle incelendi.
+- **Kapsam ve durum** · Tamamlandı. Yeni AI çağrısı, kaynak kod değişikliği, yeni gerçek demo kaydı, yayın, Sheet veya WhatsApp işlemi yok. Kaynak Git farkı0/0; yalnız örnek yerel çıktı ve bu kayıt güncellendi. Süre bilinmiyor.
+
+## Tam işletme adını aynen kullanma; genel alt satırı kaldırma
+
+- **Son kullanıcı düzeltmeleri** · `Pilates & Wellness` alt satırı sabit durmasın; işletme adları olduğu gibi doğru kullanılsın. OG ön izlemesi isteniyor, WhatsApp gönderimi yetkisi yok. Önceki çok uzun adın yalnız yapay test girdisi olduğu, gerçek kaydın değiştirilmediği açıklandı.
+- **Kaynak düzeltmesi** · OG renderer kısaltılmış header `brand.name` yerine tam `studio.name` kullanıyor. Genel alt açıklama katmanı kaldırıldı; isim harfleri/yazımı korunuyor. Boşalan yer isim alanına eklendi, otomatik satır sığdırma aynı. Regresyon ve veri/OG dokümanları güncellendi. Header veya tablo kayıtları değiştirilmiyor.
+- **Durum** · Odaklı testler ve gerçek Harmoni ön izlemesi hazırlanıyor. Yayın/WhatsApp/Sheet işlemi yok. Süre bilinmiyor.
+
+## Netleştirme: AH gerçek isim alt parçası, site ve OG ortak
+
+- **Kullanıcı netleştirmesi** · Tam işletme adı tek blok veya alt satırsız istenmiyor. Hem header hem OG'de gerçek ad doğru iki parçaya ayrılacak: Harmoni üstte, Pilates Studio altta. Kullanıcı paylaştığı ilk10 ekranından sonra açıkça ana tablodaki AH kolonunun yanlış olduğunu belirtti. Sonraki bu talimat, bir önceki tam-ad/alt-satırı-kaldırma yorumunu düzeltiyor.
+- **Yeni kapsam** · Ana Sheet'teki AG/AH ve gerçek işletme adları güncel okunacak, AH genellemesinin kapsamı denetlenecek. Açık eşleşen gerçek ad parçaları veri kaynağında düzeltilecek; belirsiz hizmet/Wellness/klinik metinleri uydurulmayacak. Source import/fallback ve header/OG aynı doğru alanları kullanacak. Şimdilik WhatsApp yok.
+- **Durum** · Chief ile veri incelemesi, kod düzeltmesi ve bağımsız veri/çıktı kabulü koordine ediliyor. Süre bilinmiyor.
+
+- **Kapsam teyidi** · Kullanıcı AH kolonuna tekrar bakılmasını ve yalnız ilk10 değil listenin **tamamının** düzeltilmesini açıkça istedi. Güncel 690 kayıt bu tur normal Sheets dışa aktarımıyla alındı; başlangıç karşılaştırma görüntüsü `/tmp/agens-ah-audit/before.xlsx`. Kimlik/Slug ve diğer insan alanları bu görüntüye göre korunacak.
+
+- **Tam AH denetimi sonucu** · 690/690 benzersiz kimlik ve Slug korunan plan hazır. 688 AH değişikliği, 2 zaten doğru değer korunuyor. 535 kayıtta AG'den kalan gerçek isim metni, 136 tam AG adında boş alt satır, 19 kişide gerçek adın meslek unvanı. AH449 Mizu ve AH559 Studio27 gerçek adlarında Pilates & Wellness taşıdığı için korunuyor; genel metin her yerde körlemesine silinmiyor. AG ayırma önerileri bu AH-only işleme dahil edilmedi. Önce/plan/TSV `/tmp/agens-ah-audit/` altında.
+
+- **Ana tablo uygulaması** · Filtre geçici kaldırıldı; AH1 başlığının Marka alt satırı olduğu AX'ten doğrulandı. Yazmadan önce yeni dışa aktarımda başlangıca göre hücre farkı0 görüldü. Yalnız AH2:AH691 seçilip doğrulanan690TSV değerleri normal pano/yapıştır ile uygulandı; Google Sheets Drive'a kaydedildi durumunu gösterdi. Yeni normal dışa aktarım `/tmp/agens-ah-audit/after.xlsx`. Koordinatör690AH değerini plana birebir doğruladı:688AH hücresi değişmiş, AH dışı değişiklik0. Harmoni AG25=Harmoni, AH25=Pilates Studio. Kaynak dosya/690isim/kimlikler/iletişim/takip alanları korunmuş. Bağımsız son karşılaştırma ve filtre geri kurma sürüyor.
+
+- **Bağımsız veri kabulü** · İkinci kontrolcü İşletmeler ve Takip'te hücre değerleri + formülleri karşılaştırdı:690AH plana birebir,688AH farkı, diğer alanlarda0fark,16formül korunmuş ve hata hücresi yok. AG/İşletme/özgünad/kimlik/Slug/telefon/izin/gönderim alanları aynı.
+- **Görünüm ve kaynak aktarımı** · Önceki Yayında filtresi geri kuruldu ve UI10/690gösterdi. AH25 gerçek seçimi Pilates Studio olarak görüldü. Son dışa aktarım `/tmp/agens-ah-audit/final.xlsx` kabul edilen hücrelerle birebir; yerel ana snapshot bu taze dosyaya eşitlendi, importer690kayıt ve565Pilates taslağını üretti. Gerçek ad ve marka alanları verilere bağlı; header/OG ortak marka alanları tekrar etkin. Güncel10 demo build'i sürüyor. WhatsApp yok.
+
+- **Son kaynak ve görsel kabulü** · Bağımsız kontrolcü gerçek Harmoni build OG'sini ve generated kaydını doğruladı: Harmoni/Pilates Studio,1200×630, ferah03. 565generated JSON'da yalnız563descriptor ve565workbookhash farkı; başka alan farkı0. Katalog690kayıtta yalnız688AH/normalizeddescriptor ve kaynakhash farkı; ad/AG/kimlik/Slug/telefon/insanalanları aynı. Uygulayıcı13importer,45JS,lint,tekstüdyobuild/test:build; koordinatör10demo+8yardımcı+10çıktı ve1123hosthash kontrolü geçti.
+- **Yayın hazırlığı** · Güncel ana dalın demo kökü yönlendirme düzeltmesi (485b3a0) hosting worktree'ye alındı. Yalnız demo paketi güncellendi; ana sitenin4HTMLyanıtı mevcut üretimden korundu, diğer tüm statik varlıklar mevcut Netlify manifestSHA'larıyla eşleşti. Geçici demo yedeği publishdışı `/tmp/agens-ah-audit/` altında. Netlify güncel üretime doğru AH/header/OG paketi aktarılıyor; WhatsApp yok.
+
+- **Canlı sonuç** · Netlify üretim `6b1a9e32fd686d95de5ee8d8` hazır. Harmoni canlı sayfası CUA ile açıldı, header `Harmoni` / `Pilates Studio` görüldü. Canlı `og-f43d5cae966f16b0b662.jpg` kabul edilen gerçek build JPEG'iyle byte bazında aynı; önceki genel Wellness yok. Ana sitenin4HTMLyanıtı üretim öncesiyle aynı ve diğer statik payload korunmuş. Kaynak düzeltmesi/import `8bfadf4` ile main'e pushlandı. Tam HTTP suite son sonucu ve hosting Git teslimi tamamlanıyor; yeni WhatsApp mesajı gönderilmedi.
+
+- **Tam HTTP kabulü ve tamamlanma** · Son gerçek HTTPS suite çıkış0: yayındaki10ana/KVKK,1123allowlist dosyası hash'i, doğru header/OG verisi, noindex,302demo-kök yönlendirmesi,404/405/HEAD ve agency yolları geçti. 690AH düzeltmesi, veri importu, site+OG ortak alanları ve gerçek Harmoni görseli tamamlandı. AH dışı hücreler ve formüller korundu; WhatsApp gönderimi yok. Kaynak main/uzak eşitliği doğrulanacak, hosting paketi ve bu kanıt aynı scoped Git grubuyla teslim ediliyor.
