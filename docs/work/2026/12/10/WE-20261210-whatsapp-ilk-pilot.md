@@ -99,3 +99,8 @@
 - Kabul edilen finaldosya kaynak konfigürasyonunun ignored snapshotPath dosyasına aynıSHA256ile kopyalandı; import/build/deploy yok. Ana protokol ve bu kayıt kapsamlı farkkontrolünden sonra scopedGit teslimine hazırlanıyor. İlgisiz kirli dosyalara dokunulmadı.
 
 - **Bağımsız metin kabulü:** Kapsam kontrolcüsü protokol ve son kaydı salt okunur inceledi; veri kabulüyle tutarlı, anlamı etkileyen kusur veya açık doğrulama eksiği yok. Kaynak repo işaretçisi toplam on gönderimi kapsayacak şekilde güncellendi. Scoped diff--check temiz.
+
+## Kalan yedi — Git teslimi ve kapanış
+
+- Studio protokol/kanıt6de3761 ve kaynakrepo işaretçisi9b229c1 main'e pushlandı. Push sonrası iki kökte fetch+HEAD/upstream karşılaştırması0/0 doğrulandı; ilgisiz yerel değişiklikler korundu. Kabul edilen ignored XLSX aynıSHA256ile güncel. Bu kapanış kaydı da ayrı scopedcommit ile teslim edilir.
+- Sonuç: kalan7/7, toplam10/10 ilk mesaj tamamlandı; her biri doğru görselli OG ve kendi uzun URL'siyle bir kez gönderildi. Gönderim sonrasında siteler ve özgün Maps/tablo/gerçekWhatsApp numaraları eşleştirildi, kayıtlar işlendi. İlk3veformüller korundu. PDF,otomatik takip veya10dışı gönderim yapılmadı. Gerekli iş kalmadı; sonraki adım gerçek müşteri yanıtlarının değerlendirilmesi.
