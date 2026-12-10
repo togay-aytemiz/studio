@@ -2,7 +2,7 @@
 
 Bu protokol ilk demo paylaşımını ve ilgilenen müşteriye paket PDF'si gönderimini yönetir. Mesajları hazırlamak veya bu protokolü yazmak, dışarıya gönderim talimatı değildir. Kullanıcı belirli müşteri için gönderim istediğinde aşağıdaki akışı uygula.
 
-**Güncel gönderim durumu (10 Aralık 2026): İlk 3 işletme pilotu tamamlandı.** Kullanıcının açık talimatıyla Lena, Alka ve Si Belle’ye kendi demo linkleriyle birer ilk mesaj gönderildi; gönderimler ana tabloya işlendi. Sonraki işletmelere geçmek veya sayıyı artırmak yeni kullanıcı talimatıyla yapılır. Kullanıcının test numarasıyla yapılan denemeler işletme gönderimi sayılmaz.
+**Güncel gönderim durumu (10 Aralık 2026): Mevcut 10 yayındaki işletmenin ilk gönderimi tamamlandı.** İlk üçten sonra kullanıcı talimatıyla kalan Reviva, Flow.8, ZG, Peony, Harmoni, Basel ve Pia’ya kendi demo bağlantılarıyla birer kez gönderildi; durum/tarih/kontrol notları ana tabloya işlendi. Bu kayıtlar yeniden ilk mesaj almaz. Yeni işletme veya takip/PDF gönderimi yeni kullanıcı talimatına bağlıdır. Kullanıcının test numarasıyla yapılan denemeler işletme gönderimi sayılmaz.
 
 ## Kullanıcının test numarası
 
@@ -39,7 +39,8 @@ Tablo erişilemiyorsa müşteri/link eşleştirmesini eski görüntüden güncel
 2. OG/link ön izleme kartının yüklenmesini bekle. Kartta doğru demo/işletme başlığı, alan adı ve beklenen görselin oluştuğunu gözle doğrula. Yalnız URL, yükleme göstergesi veya boş görsel gönderime hazır sayılmaz.
 3. İlk denemede en çok 30 saniye kısa gözlemlerle bekle. Kart oluşmazsa URL'yi bir kez kaldırıp yeniden yapıştır, en çok 30 saniye daha gözle. Gönderim sırasında kartın hâlâ görünür olduğunu kontrol et.
 4. Kart hâlâ yoksa **gönderme**. Kullanıcıya ön izlemenin gelmediğini söyle ve URL/erişim/OG sorununu gider. Kartın oluştuğu doğrulanana kadar gönderimi beklet. Sürenin dolması gönderime izin vermez. Linki kısaltarak veya başka linkle değiştirerek kuralı aşma.
-5. PDF eşlik mesajına demo veya başka web linki eklenecekse aynı kapı o link için de geçerlidir. Linksiz PDF mesajında web ön izlemesi aranmaz, belge eki doğrulanır.
+5. Doğru başlıkla birlikte eski görsel gelirse gönderme. Canlı OG görselinin güncel olduğunu doğrula. Kullanıcının onayladığı aynı uzun demo adresinin sürüm sorgusu (ör. `?v=20261210`) önbelleği yenilemek için kullanılabilir; alan adı ve Slug aynı kalır, yeni kartın doğru görseli gözle doğrulanır. Gönderilen tam varyantı `Not` alanına yaz; tablodaki canonical bağlantıyı sırf önbellek için değiştirme. Başka işletme linki veya kısaltıcı kullanma.
+6. PDF eşlik mesajına demo veya başka web linki eklenecekse aynı kapı o link için de geçerlidir. Linksiz PDF mesajında web ön izlemesi aranmaz, belge eki doğrulanır.
 
 ## “Bu müşteriye paket detaylarını gönder”
 
@@ -52,7 +53,8 @@ Tablo erişilemiyorsa müşteri/link eşleştirmesini eski görüntüden güncel
 ## Sonucu doğrula ve kaydet
 
 - Gönderimden sonra doğru görüşmede mesajın ve gerekiyorsa PDF belge balonunun oluştuğunu doğrula. Bekleyen/başarısız işareti varsa gönderildi deme. Gönderildi bilgisi, teslim edildi veya okundu anlamına gelmez.
-- Sonuç belirsizse önce konuşmayı kontrol et. Otomatik tekrar deneyerek çift mesaj oluşturma.
+- Sonuç belirsizse önce konuşmayı kontrol et. Bilgilendirme/modal ekranı giden balonu gizleyebilir; ekran kapandıktan sonra aynı konuşmanın gerçek geçmişini yeniden oku. Otomatik tekrar deneyerek çift mesaj oluşturma. Yeni bağlayıcı koşul kabulü gerektiren bir ekranda devam etmeden eylem anında kullanıcı onayı al.
+- Kullanıcı adı gösterilen alıcıda profil telefonunu doğrula. Telefon gizliyse WhatsApp’ın tam telefon numarası aramasında aynı hesaba verdiği açık “Bu numarayla eşleşiyor” sonucunu kullan ve notta profilin gizli olduğunu belirt; telefon alanı görünmüş gibi raporlama.
 - **Her gönderimden hemen sonra, sonraki alıcıya geçmeden önce:** Mesajdaki gerçek demo linkini yeniden aç; doğru işletmenin ana sayfasının yüklendiğini kontrol et. Aynı satırın Google Maps `ftid` bağlantısındaki işletme adı/adres/telefonunu güncel oku. Maps telefonu = tablodaki telefon = mesajın gönderildiği WhatsApp alıcısı eşleşmesini doğrula. Bir uyuşmazlık veya açılış hatasında sonraki gönderimi durdur; gerçekleşmiş gönderimi silmeden sorunu ve düzeltme ihtiyacını kaydet.
 - Gönderim doğrulanınca aynı `Kimlik` / `Slug` satırında mevcut `Gönderim durumu` seçeneğini ve `Son gönderim tarihi` alanını hemen güncelle. Tarih/saat İstanbul saatidir. Kontrol sonucunu gerekiyorsa `Not` alanına, mevcut notları koruyarak ekle; PDF gönderimiyse belirt. Gerçek gönderimin durumunu, sonradan görülen site/telefon hatasını gizlemek için boş bırakma. `Son yanıt` yalnız gerçek müşteri yanıtıyla değişir. Gönderim yapılmadıysa durum/tarih yazılmaz; `Takip` istatistikleri elle düzenlenmez.
 - Satıra yazmadan önce güncel kimlik ve seçili hücre adresini kontrol et. İş bitince yeniden dışa alınan tabloda yalnız yetkili gönderim hücrelerinin değiştiğini, diğer kayıtların ve formüllerin korunduğunu doğrula.
