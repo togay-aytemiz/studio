@@ -67,3 +67,10 @@
 - **Doğrulama:** Kök yönlendirmeleri, sorgulu giriş, HEAD/POST ve bütün10 stüdyo/1123 yerel dosya hash/host izolasyonu testleri geçti. Üretim build'i başarılı. Netlify üretim deploy `6b1a989262a8aef6b460bcb9` tamamlandı. Gerçek HTTPS'te kök/index/sorgulu adreslerin GET/HEAD yanıtları302, hedef doğru ve no-store; bütün10 doğrudan demo ve KVKK toplam20 sayfa200/noindex, Agens ana sayfası200. İlk paralel kontrolde bir bağlantı zaman aşımı görüldü; tekrar turu20/20 geçti. Google Sheets ve işletme verisi değiştirilmedi.
 - **Teslim:** Kaynak protokolü ve README `11e76ce` ile Agens Local main'e pushlandı. Studio'da yalnız yönlendirme, ilgili test/README ve bu kayıt aynı teslim grubunda. İstenen değişiklik yayında; doğrudan stüdyo adresleri korunuyor. Arama veya mesaj yok.
 - **Süre:** Bilinmiyor.
+
+## İlk gönderim saati önerisi
+
+- **Talep:** Togay gönderim için16:00'ın uygun olup olmadığını sordu.
+- **Değerlendirme:** 10 Aralık2026 Türkiye saati16:00, ilk10 aday için denenebilir bir başlangıç saati olarak önerildi. Gönderimler16:00–16:30'a yayılıp yanıt oranı ve yanıt saatleri Sheets'te takip edilerek sonraki grup için gerçek sonuçlara göre karar verilebilir. Bu saat için doğrulanmış bir optimum iddiası yok; öneri pilot değerlendirmesidir.
+- **Durum:** Yalnız plan notu; gönderim talimatı veya zamanlanmış otomasyon oluşturulmadı. İşletme verisi ve uygulama değişmedi. Arama veya mesaj yapılmadı.
+- **Süre:** Bilinmiyor.
