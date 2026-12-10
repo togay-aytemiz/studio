@@ -91,15 +91,25 @@ if (process.argv[2]) {
     assert.match(response.body.toString(), /name="robots" content="noindex/);
     assert.ok(!response.body.toString().includes('href="/_sites/local-demos/'), pathname);
   }
-  for (const file of manifest.files.filter(({ path }) => !path.endsWith('.html'))) {
-    const response = await request(file.path);
-    assert.equal(response.status, 200, file.path);
-    assert.equal(createHash('sha256').update(response.body).digest('hex'), file.sha256, file.path);
+  const assets = manifest.files.filter(({ path }) => !path.endsWith('.html'));
+  for (let offset = 0; offset < assets.length; offset += 8) {
+    await Promise.all(assets.slice(offset, offset + 8).map(async (file) => {
+      const response = await request(file.path);
+      assert.equal(response.status, 200, file.path);
+      assert.equal(createHash('sha256').update(response.body).digest('hex'), file.sha256, file.path);
+    }));
   }
   assert.equal((await request('/missing')).status, 404);
   assert.equal((await request('/validate')).status, 404);
   assert.equal((await request('/', 'POST')).status, 405);
   assert.equal((await request('/', 'HEAD')).body.byteLength, 0);
-  for (const targetHost of ['www.agensstudio.com', 'tryon.agensstudio.com']) assert.equal((await request('/en/validate', 'GET', targetHost)).status, 200);
+  for (const targetHost of ['www.agensstudio.com', 'tryon.agensstudio.com']) {
+    const response = await request('/en/validate', 'GET', targetHost);
+    if (response.status === 301) {
+      // Netlify production Pretty URLs adds the slash to existing prerendered pages.
+      assert.equal(response.headers.location, '/en/validate/');
+      assert.equal((await request('/en/validate/', 'GET', targetHost)).status, 200);
+    } else assert.equal(response.status, 200);
+  }
   console.log('PASS: actual HTTP demo host pages/assets/KVKK, hashes, noindex and unchanged agency paths.');
 }

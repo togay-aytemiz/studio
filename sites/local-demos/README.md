@@ -22,3 +22,9 @@ Vite copies `public/_sites/local-demos/` unchanged into `dist`. The existing `in
 Add `demo.agensstudio.com` as an alias on the existing `agensstudio` Netlify site, preserving the primary domain and other aliases. Cloudflare DNS: DNS-only CNAME `demo` → `agensstudio.netlify.app` (automatic TTL). Wait for DNS and HTTPS, then verify the root list, all selected studios, static assets, OG, KVKK, unknown404, and unchanged agency/Dicebound pages. Mark tracking rows as published only after public HTTPS verification. Deployment/URL generation never marks a WhatsApp message as sent.
 
 The Google Sheets canonical source/tracking protocol is maintained by the coordinating task. No WhatsApp messages are sent by these scripts.
+
+## Canonical business data and tracking
+
+For every business-data edit, demo refresh or outreach task, first read the [Google Sheets protocol](https://github.com/togay-aytemiz/agens-local/blob/main/docs/protocols/google-sheets.md). The single online master is [Agens Local Veri Tablosu](https://docs.google.com/spreadsheets/d/1nuvJrOzQVd4KyjTJOU4bILFsGvwC2hVkFAcAZ8kt6oM/edit). Its İşletmeler tab owns business facts and demo/send states; Takip calculates statistics from that table. The configuration and snapshot importer remain in Agens Local; hosting and deployment changes are tracked here.
+
+Read fresh online rows before work, preserve stable IDs/slugs and human notes, and update only the matching demo fields after successful public HTTPS verification. The initial workbook import is a one-time bootstrap, never a way to replace the populated tracker. Keep landline/missing-phone records in the master but skip them for WhatsApp selection. Number availability is separate from confirmed permission. Sending requires a separate explicit user instruction; a build, deploy or opened WhatsApp tab is not a sent message. This setup sent no messages.
