@@ -72,5 +72,6 @@
 
 - **Talep:** Togay gönderim için16:00'ın uygun olup olmadığını sordu.
 - **Değerlendirme:** 10 Aralık2026 Türkiye saati16:00, ilk10 aday için denenebilir bir başlangıç saati olarak önerildi. Gönderimler16:00–16:30'a yayılıp yanıt oranı ve yanıt saatleri Sheets'te takip edilerek sonraki grup için gerçek sonuçlara göre karar verilebilir. Bu saat için doğrulanmış bir optimum iddiası yok; öneri pilot değerlendirmesidir.
+- **Saat güncellemesi:** Togay 16:00–17:00 arasında müsait olmayacağını, arayan olursa karşılayabilmek için17:00'ı düşündüğünü belirtti. Ulaşılabilir olacağı17:00 başlangıcı ve17:00–17:30 aralığı önerildi; önceki16:00 önerisinin yerini aldı. Gerekçe alıcıların doğrulanmış yoğunluk saati değil, Togay'ın gelen arama ve yanıtlara dönebilmesidir. Bu hâlâ saat değerlendirmesidir; gönderim veya otomasyon talimatı sayılmadı.
 - **Durum:** Yalnız plan notu; gönderim talimatı veya zamanlanmış otomasyon oluşturulmadı. İşletme verisi ve uygulama değişmedi. Arama veya mesaj yapılmadı.
 - **Süre:** Bilinmiyor.
