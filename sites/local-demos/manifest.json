@@ -75,14 +75,14 @@
       "sha256": "c68ebb2574372fba2f4c196dee52bec3cbcbc8bcd1f2ca0d8de5c85e463584aa"
     },
     {
+      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-Cf8mDD5l.js",
+      "size": 352158,
+      "sha256": "a29308f0db7437ec3157a57d65b5c64f2f764b5e60199bd9f53c17294b4d9be4"
+    },
+    {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-CTqY-mRH.css",
       "size": 57261,
       "sha256": "aa7fe4ea6e3ce934285bead34522b9c6f65df915de307b4ac8211e43a1313b32"
-    },
-    {
-      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-Dr92Erg9.js",
-      "size": 351746,
-      "sha256": "8cbd493a65a98d5cbcbe626bbffbcee102b5168c2fc8986c45a0a5995ba9c2b3"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/mark-05-O_IZbEAV.webp",
@@ -616,8 +616,8 @@
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/index.html",
-      "size": 34171,
-      "sha256": "8078e0027d8e429a2681daf3f476baef533a61ca844f879463fcee339c390b77"
+      "size": 34835,
+      "sha256": "92bea818e275598463c8dd9519cda3dc7aec61480c1a4d9ed9a015ed7a3280c9"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/kvkk.html",
@@ -635,9 +635,9 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-CkVSKAEv.js",
-      "size": 351762,
-      "sha256": "fb22752ce39e1e30847a76284d153abce41a566eb458bf93a5b10e1ba056a44e"
+      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-CPATUPzj.js",
+      "size": 352174,
+      "sha256": "ef4664e24df48feb519bf1260410b3c76d00d4d996adc83cb3c981dcdb253d1e"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-CTqY-mRH.css",
@@ -1176,8 +1176,8 @@
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/index.html",
-      "size": 34186,
-      "sha256": "69f8e84d923b95255db078c5f2b17d718daa2a84d3954a9e0033c9940b6a258b"
+      "size": 34850,
+      "sha256": "9e54e7f183bc774ecae53148da1a0e7560729f303f63fc4d1c35c982477858db"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/kvkk.html",
@@ -1200,9 +1200,9 @@
       "sha256": "aa7fe4ea6e3ce934285bead34522b9c6f65df915de307b4ac8211e43a1313b32"
     },
     {
-      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/assets/index-CYj99LLR.js",
-      "size": 351794,
-      "sha256": "7ea445a360be0ce7cbf992f7aaa48ad0306ad89ab11392b2a1baa38477088d72"
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/assets/index-DMQ5Q9Ly.js",
+      "size": 352206,
+      "sha256": "7925bfa2efd922eab9bb520d274069f4d268bc2f05af71e32ddcf87a16840cb8"
     },
     {
       "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/assets/mark-05-O_IZbEAV.webp",
@@ -1736,8 +1736,8 @@
     },
     {
       "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/index.html",
-      "size": 34225,
-      "sha256": "51a13486567abd500a1d7e90c4fe6ed42fd19407a6eb82d8403e6c3b870326d3"
+      "size": 34889,
+      "sha256": "483d248321dae51955b2a2d355018f67f80c8be34aee158dd0f8018692cf7291"
     },
     {
       "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/kvkk.html",
@@ -1760,9 +1760,9 @@
       "sha256": "aa7fe4ea6e3ce934285bead34522b9c6f65df915de307b4ac8211e43a1313b32"
     },
     {
-      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-CUA6ggha.js",
-      "size": 351748,
-      "sha256": "0b269f7190868d8441783865c1a7f72d76aa00d6f574833e9d7aae6fee4b5fd1"
+      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-k8vzVkL4.js",
+      "size": 352160,
+      "sha256": "0bc07619307349fdc4983d69fadf776649d764f0a90a98096b677a5a918b5b0f"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/mark-05-O_IZbEAV.webp",
@@ -2296,8 +2296,8 @@
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/index.html",
-      "size": 34168,
-      "sha256": "15b36804833e95f1e19e99b193e05b4a5f6c69f60ef84fe197ae01807cf2a78a"
+      "size": 34832,
+      "sha256": "ab21114083ec9cb778d9a1e9212e9ce0a9dd4a299580e4d6e3647180c5e25a57"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/kvkk.html",
@@ -2320,9 +2320,9 @@
       "sha256": "aa7fe4ea6e3ce934285bead34522b9c6f65df915de307b4ac8211e43a1313b32"
     },
     {
-      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/assets/index-WnbvKKMo.js",
-      "size": 351768,
-      "sha256": "6968083d2836d628c9a06b8fbe99d4cf5e413eb5fc44075030728be9d9fc4435"
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/assets/index-D5F2K_A4.js",
+      "size": 352180,
+      "sha256": "1b701fe26e219ba5d3c27be1c23f1edff9fd814b9de5dbff88f2d6d48a904db2"
     },
     {
       "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/assets/mark-05-O_IZbEAV.webp",
@@ -2856,8 +2856,8 @@
     },
     {
       "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/index.html",
-      "size": 34158,
-      "sha256": "c43438d9468b434d3c90bdc8e9abeaf72274183e0c4e9d2f671a385fc2bd1cff"
+      "size": 34822,
+      "sha256": "a3016ef0acb910f44f4ba3070e777dad72482f146ad1fa92ff49014202239d0e"
     },
     {
       "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/kvkk.html",
@@ -2875,14 +2875,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-_gtfcwT5.js",
-      "size": 351696,
-      "sha256": "99ad5895664a5539e1633d6022c54b00af1d8d423b0c764ea471d8e20aad07e5"
-    },
-    {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-CTqY-mRH.css",
       "size": 57261,
       "sha256": "aa7fe4ea6e3ce934285bead34522b9c6f65df915de307b4ac8211e43a1313b32"
+    },
+    {
+      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-DVEKtflZ.js",
+      "size": 352108,
+      "sha256": "f17a8df2cc9e36e0d18f7ec7b8d73ca6561fc3ad7753daddb862172353dbc2c7"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/mark-05-O_IZbEAV.webp",
@@ -3416,8 +3416,8 @@
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/index.html",
-      "size": 34079,
-      "sha256": "ade06a088585d7305f0fefa32c2ecfd0b28316a78e2b9c3060b948c6214499a1"
+      "size": 34743,
+      "sha256": "c899628851de0f04d110431c696e2164e7bcb8f2a1e5841fddf7a199327986e7"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/kvkk.html",
@@ -3435,9 +3435,9 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-BHr0oFjI.js",
-      "size": 351797,
-      "sha256": "f027b0bf88af8795b3837003f6556d347d93a5f594a813d03c41535714d56c09"
+      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-6thWzrhb.js",
+      "size": 352209,
+      "sha256": "ae5cc0926c31aea1b99c6a0f7efdad3396872ef077a2eacb7cbb85fd0e9cc206"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-CTqY-mRH.css",
@@ -3976,8 +3976,8 @@
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/index.html",
-      "size": 34194,
-      "sha256": "22c381c55952fe61ec4aab11b7a995a0d68eb41fedf957504f73041e3486955d"
+      "size": 34858,
+      "sha256": "03b86f8115476657c33fee2e787885a657afb92a2da71802548c49209772a3b4"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/kvkk.html",
@@ -3995,14 +3995,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-BkoinodL.js",
-      "size": 351747,
-      "sha256": "f79166a19cd405286ee64164e8b207e3db0582c7d977e1aef3119fdda7382001"
-    },
-    {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-CTqY-mRH.css",
       "size": 57261,
       "sha256": "aa7fe4ea6e3ce934285bead34522b9c6f65df915de307b4ac8211e43a1313b32"
+    },
+    {
+      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-D36kjd2y.js",
+      "size": 352159,
+      "sha256": "b7969583f8debe737cc858ad3587dadb216e3f4b222602d42afe591ac629bf3d"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/mark-05-O_IZbEAV.webp",
@@ -4536,8 +4536,8 @@
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/index.html",
-      "size": 34148,
-      "sha256": "3fe26d8298c7266e5b39677b7e769826e06ad0f25a300b0783d7fb25a23736fd"
+      "size": 34812,
+      "sha256": "2900994c3db213c238a8f237faae6a5bae76544a85edbacaac8f66a5fd025637"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/kvkk.html",
@@ -4555,14 +4555,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-BbIlexWN.js",
-      "size": 351742,
-      "sha256": "b822ddda959e3fbefd6f73d6ab434b4cf85f7c71b41040ae7faa42e12368227d"
-    },
-    {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-CTqY-mRH.css",
       "size": 57261,
       "sha256": "aa7fe4ea6e3ce934285bead34522b9c6f65df915de307b4ac8211e43a1313b32"
+    },
+    {
+      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-DUrhI5P5.js",
+      "size": 352154,
+      "sha256": "b60c7e291afe016dda78244c13d566abdb78d8ef0a6c24b8ca0e921e72e0f207"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/mark-05-O_IZbEAV.webp",
@@ -5096,8 +5096,8 @@
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/index.html",
-      "size": 34175,
-      "sha256": "6f2cf409e805fad600f2f580700b027c621c67e66e4ec7ad9b8677505e191415"
+      "size": 34839,
+      "sha256": "e19959fceb900cef8f87c1bf9de09e67fab7a321516a974e2ad2be0685aa350b"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/kvkk.html",
@@ -5120,9 +5120,9 @@
       "sha256": "aa7fe4ea6e3ce934285bead34522b9c6f65df915de307b4ac8211e43a1313b32"
     },
     {
-      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-D9YLqHxS.js",
-      "size": 351698,
-      "sha256": "a54924a5e04c5d9245bb8c9c09639f61da10b72c4bfc7691712a7d88b8e37639"
+      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-DZP4yGtj.js",
+      "size": 352110,
+      "sha256": "ca641990f75e029a23812affdb95833900a6ac35cf1d706551ac5fb8764f31e5"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/mark-05-O_IZbEAV.webp",
@@ -5656,8 +5656,8 @@
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/index.html",
-      "size": 34045,
-      "sha256": "6cb0d50a1a275001746b61e2212122cfd392c81403766da5cd56b3d2303a198f"
+      "size": 34709,
+      "sha256": "1392cd0a62ac2793e4b4fd6dae907a374dd6540d195e87519409bf92d78c2e00"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/kvkk.html",

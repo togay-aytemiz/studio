@@ -60,3 +60,15 @@
 - **Kaynakteslimi** · d934199iki-dosyadeğişikliği main'e kaydedilip pushlandı. Üretimbazçizgisi6b1aa41d17167099fb290e24aynı,4agencyHTMLkorundu;yalnızizoleboottabanındakigüncel10demopayload'ıyayınlanıyor. Diğerçalışmanıntemaseçicisikapsamadahilolmadı.
 
 - **Canlı minimumsüre sonucu** · Netlify6b1aa63fec68c824ab2e442a yayında. CUAcanlıHarmoni açılışında ilkdurumloading/gerçekişletmeadı, ardındanhazır+loaderfalse görüldü. Değişen20canlıHTML/JSdosyası manifestSHA256ile aynı;4agencyHTMLöncekiüretimle aynı. Kaynakd934199,hosting98eec38;herikisiilgiliuzakdala pushlandı. QAölçerizolelocalhost'takaldı,QAservervegeçicisekmeler kapatıldı. Minimum1,5sntercihigerçekyüklemeyleparaleluygulandı;tamamlandı,kalan işyok. WhatsAppgönderimiyok.
+
+## Yumuşak yükleme çıkışı
+
+- **Talep** · Kullanıcı loadingden siteye geçişin ani olduğunu, yumuşak açılmasını istedi. Minimum1,5snkorunuyor.
+- **Uygulama** · MevcutinlineCSS ve revealBootContent üzerinde iki opacitykatmanı: loader450mskaybolur,root650msyumuşakaçılır. Roottransform/blur kullanılmıyor,fixedheaderkoordinatlarıkorunuyor. Animasyonsonundainert/aria-hiddenvescrollkiliditemizlenir;animationendkaybolursa750msfallback. Reducedmotiontercihindeçıkışanlık.15snrecoveryaynı.
+- **Durum** · İzolekaynakbuild/testvegörselgeçişkabulü hazırlanıyor. Diğertemaçalışmasıyayınaalınmıyor;Sheets/WhatsAppyok.Sürebilinmiyor.
+
+- **İlk geçiş kabulü** · İzole TypeScriptlint,50test ve10demobuild geçti. CUA normalmodda önce,10aravebitmişgerçekekranJPEGkarelerialındı. Reducedmotionuygulamadalışılocalhostfixtureiletest:1.501,3msdoğrudangösterim;OStercihideğiştirilmedi. CUA dışındabrowserotomasyonukullanılmadı,CLIyakalama yerine gerçekCUAkarelerikullanıldı;FPSölçülmedi.
+- **Bağımsız motion incelemesi** · Freshimpeccable_motion_reviewer continuity/yerleşimikabul etti;ilkorta karede yüklemeadınınherobaşlığıylaüstüstebinmesinimateryalbulgusaydı. Düzeltme:loaderiçeriği120msöncesoluyor,450msperde/650mssitekatmanlarıkorunuyor. Aynınormal/reducedkareleriyenidenalınacak. Geçicikanıt /tmp/agens-motion-qa;üretimdeQAölçerveyafikstüryok.
+
+- **İkinci ve son motion kabulü** · Freshkontrolcü normal-v2/reduced-v2filmstripvegerçekJPEGkarelerinesonkararSHIPverdi;ilkmateryalbulguresolved. Ortakareloaderadıylaçatışmıyor,header/heroyerindesabit.375pxsondurumyataytaşmasız,rootinertfalse/aria-hiddenvebusytemiz. Reducedfixture1.501,6msdirektgösterdi. AnaCSSgövdesine/dependencyyeyeningirişyok;noFPSprofilerlimitikorundu.
+- **Kaynakteslimi** ·9225aa6index.html+boot.tsdeğişikliği source main'e pushlandı.50test/lint/10buildve1123hosthashkontrolügeçti;sonCSSdüzeltmesinden sonra10build/görselkarelertekralındı. Diğerkaynakkodvekişiseldeğişikliklerkorundu;yalnızdemoHTML/JSyenileniyor.
