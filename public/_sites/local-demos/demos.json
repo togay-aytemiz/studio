@@ -1,48 +1,12 @@
 {
-  "title": "Pilates · İlk 10 stüdyo",
+  "title": "Pilates · 10 satış adayı",
   "base": "/",
   "origin": "https://demo.agensstudio.com",
   "studios": [
     {
-      "slug": "fitclub-reformer-pilates-metromall-etimesgut-54a1b6a6ea",
-      "name": "Fit Club Reformer Pilates",
-      "district": "Etimesgut",
-      "city": "Ankara"
-    },
-    {
-      "slug": "montes-pilates-cankaya-e62811ede8",
-      "name": "Montes Pilates",
-      "district": "Çankaya",
-      "city": "Ankara"
-    },
-    {
-      "slug": "3-zen-pilates-studio-incek-ankara-golbasi-3f2d5adf85",
-      "name": "3 Zen Pilates Studio",
-      "district": "Gölbaşı",
-      "city": "Ankara"
-    },
-    {
-      "slug": "body-motion-academy-cankaya-aefe4d65c8",
-      "name": "Body Motion Academy",
-      "district": "Çankaya",
-      "city": "Ankara"
-    },
-    {
-      "slug": "air-beam-pilates-studio-yenimahalle-612afc8236",
-      "name": "Air Beam Pilates Studio",
-      "district": "Yenimahalle",
-      "city": "Ankara"
-    },
-    {
-      "slug": "pilates17-office-studio-cankaya-65a09341c9",
-      "name": "Pilates17 Office Studio",
-      "district": "Çankaya",
-      "city": "Ankara"
-    },
-    {
-      "slug": "fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43",
-      "name": "Fizyoterapist M. Efe Daban & Yağmur Çilingir",
-      "district": "Etimesgut",
+      "slug": "pia-pilates-studyo-altindag-1bd164303a",
+      "name": "Pia Pilates Stüdyo",
+      "district": "Altındağ",
       "city": "Ankara"
     },
     {
@@ -52,15 +16,51 @@
       "city": "Ankara"
     },
     {
-      "slug": "fitclub-reformer-pilates-goksu-etimesgut-39c0423410",
-      "name": "Fit Club Reformer Pilates",
+      "slug": "fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43",
+      "name": "Fizyoterapist M. Efe Daban & Yağmur Çilingir",
       "district": "Etimesgut",
       "city": "Ankara"
     },
     {
-      "slug": "pia-pilates-studyo-altindag-1bd164303a",
-      "name": "Pia Pilates Stüdyo",
-      "district": "Altındağ",
+      "slug": "alka-pilates-studyo-mamak-ankara-mamak-198434203b",
+      "name": "Alka Pilates Stüdyo",
+      "district": "Mamak",
+      "city": "Ankara"
+    },
+    {
+      "slug": "si-belle-pilates-studyosu-mamak-34bbfedd71",
+      "name": "Si Belle Pilates Stüdyosu",
+      "district": "Mamak",
+      "city": "Ankara"
+    },
+    {
+      "slug": "reviva-pilates-studio-golbasi-7a6701769d",
+      "name": "Reviva Pilates Studio",
+      "district": "Gölbaşı",
+      "city": "Ankara"
+    },
+    {
+      "slug": "zg-pilates-studio-cankaya-a869eea03e",
+      "name": "ZG Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "peony-pilates-studio-cankaya-1879e2d43b",
+      "name": "Peony Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "harmoni-pilates-studio-pursaklar-885c82a138",
+      "name": "Harmoni Pilates Studio",
+      "district": "Pursaklar",
+      "city": "Ankara"
+    },
+    {
+      "slug": "basel-pilates-studio-etlik-kecioren-6017919dfa",
+      "name": "Basel Pilates Studio",
+      "district": "Keçiören",
       "city": "Ankara"
     }
   ]
