@@ -43,7 +43,14 @@ try {
     const html = await response.text();
     assert.equal(response.status, 200);
     assert.ok(html.includes(`content="${origin}/pilates/${slug}/"`));
-    assert.ok(html.includes(`${origin}/pilates/${slug}/brand/pilates/og-reformer-05.jpg`));
+    const ogImage = html.match(/<meta\s+property="og:image"\s+content="([^"]+)"/)?.[1];
+    assert.ok(ogImage, `${slug}: OG image metadata`);
+    const image = new URL(ogImage);
+    assert.equal(image.origin, origin);
+    assert.ok(image.pathname.startsWith(`/pilates/${slug}/brand/pilates/og-`));
+    assert.ok(image.pathname.endsWith('.jpg'));
+    assert.ok(manifest.files.some(({ path }) => path === image.pathname), `${slug}: OG image exported`);
+    assert.ok(html.includes(`<meta name="twitter:image" content="${ogImage}"`));
     assert.ok(!html.includes('canonical" href="https://www.agensstudio.com'));
     const redirect = await invoke(`${origin}/pilates/${slug}?from=test`);
     assert.equal(redirect.status, 308);

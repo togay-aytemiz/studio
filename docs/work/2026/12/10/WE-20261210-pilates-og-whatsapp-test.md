@@ -43,3 +43,37 @@
 - Bağımsız `kapsam_kontrol` incelemesi somut kusur bulmadı. Kaynakta 7 OG dosyası, hosting'de 52 dosya işlemi dışında dinamik OG/veri/arayüz davranış değişikliği yok.
 - Şablon-Website kaynak commit'i `10745a2` (`fix: update Pilates OG with approved movement mark 05`). Kaynak AGENTS/data-contract/importer/demo-utils ve Studio Contact/Footer/e-posta/ortak site değişiklikleri bu OG commit'lerine alınmadı.
 - **Sonuç:** PDF alt bilgisi doğrulandı, yeni Pilates OG canlıda, ön izleme beklendikten sonra kullanıcı testine teslim edildi. WhatsApp kimliği açıklandı; numaranın görünmesinin kesin nedeni Web'den doğrulanamadı. Kullanıcı telefondaki kullanıcı adı aktifliğini kontrol edebilir; bu belirsizlik gönderimi engellemiyor. İstenen uygulama/yayın/gönderimde kalan iş yok.
+
+## İşletme markalı OG alternatifleri — yeni talep
+
+- **Talep ve katkı** · Kullanıcı numarayla görünmenin sorun olmadığını, asıl önceliğin WhatsApp ön izlemesi ve işletmenin kendi markasını büyük görmesi olduğunu belirtti. ZG / PILATES & WELLNESS header ekran görüntüsünü görsel referans olarak verdi. Önce arka planı da değişen birkaç alternatif görmek, seçimden sonra dinamik üretime geçmek istiyor.
+- **Kapsam** · Üç ön tasarım: sıcak doğal stüdyo, koyu atmosfer, açık ferah stüdyo. Aynı ZG örneği ve onaylı 05 amblemiyle karşılaştırılacak. Bu aşamada dinamik OG kodu, demo rebuild/yayın veya WhatsApp mesajı yok. Önceki gerçek testte 14:43 yeni kartın yüklendiği ve teslim edildiği kaydı geçerli.
+- **Yöntem** · Yerleşik Imagegen ile görsel alternatifleri; Chief kapsamında bağımsız görsel/okunaklılık incelemesi. Tasarımlar Şablon-Website design/proposals altında saklanacak.
+- **Durum ve kalanlar** · Üretim ve kontrol sürüyor. Tasarım seçimi kullanıcıda; dinamik uygulama seçimin sonrasına bırakıldı. **Süre:** bilinmiyor.
+
+## Seçim: 03 ferah tasarım ve parametrik üretim
+
+- **Togay'ın kararı** · Üçüncü açık/krem tasarımı seçti; her demo linki oluşturulurken yeni OG dosyasının da kodla üretilmesini, metinlerin parametrik basılmasını istedi. Her işletme için yeni yapay zekâ görseli üretilmeyecek.
+- **Alternatif kontrolü** · Üç alternatif bağımsız görsel incelemeden geçti. Marka/alt satır doğru, kalp yok, arka planlar farklı. 03 yatay kartta ferah ve okunaklı; dar merkez kare kırpmada soldaki marka kesilebilir. Uygulamada 1200×630 ve açık OG boyutları kullanılacak; küçük kart ve uzun adlar kontrol edilecek.
+- **Yeni aşama** · Sabit metinsiz zemin bir kez hazırlanacak; mevcut onaylı amblem ve yerel fontlarla işletmenin `brand.name` / `brand.descriptor` değerleri kodla basılacak. Demo build akışına otomatik bağlı üretim ve metadata uygulanacak. WhatsApp'a yeni mesaj gönderimi bu turda istenmedi.
+
+- **Sabit varlıklar hazır** · Seçilen 03'ten logo/yazı kaldırılarak tek seferlik metinsiz `assets/brand/movement-mark/og-airy-background.png` üretildi. Temsili ferah stüdyo arka planı Imagegen çıktısıdır; demo başına yeniden çağrılmayacak. Orijinal onaylı PNG amblem ayrı katman olarak korunuyor. Instrument Serif ve Inter fontları Google Fonts upstream'den OFL lisansları ve kaynak kaydıyla yerel assets/fonts alanına alındı; render sırasında ağ isteği gerekmeyecek.
+
+- **Ön izleme yeniden gözlendi** · Mevcut test görüşmesi salt okunur açıldı. 14:43 Pia mesajında yeni 05 amblemli önceki statik paylaşım kartı tam görselle yükleniyor; durum şimdi `Okundu`. Yeni mesaj yazılmadı/gönderilmedi. Bu gözlem henüz geliştirilmekte olan parametrik kartın canlı testi değildir.
+- **Veri kaynağı yeniden okundu** · Açık ana Google Sheet normal XLSX dışa aktarımıyla güncel okundu. Parametrik kartların marka alanları mevcut seçkinin kayıtlarıyla karşılaştırılıyor. Tabloda değişiklik veya import yapılmadı.
+
+- **Host kontrolü hazırlandı** · Studio `scripts/check-local-demos.mjs` sabit OG dosyaadı yerine metadata'daki işletmeye ait JPG'nin doğru origin/slug yolunda manifestte gerçekten mevcut olduğunu ve Twitter ile aynı olduğunu kontrol ediyor. Böylece hem mevcut yayın paketinin hem yeni hash'li parametrik dosyanın aktarımı doğrulanabilir. Bu değişiklik tek başına bir deploy/import yapmadı.
+
+- **Uygulama ara kontrolü** · Renderer ve Vite bağlantısı oluşturuldu. Bağımsız kaynak incelemesinde işletme bazlı cache/metadata eşleşmesi, yerel varlık kullanımı ve marka nullish fallback'leri uygun bulundu. İlk yerel görselde Fontconfig eksikliği nedeniyle serif fallback görüldü; çıktı nihai kabul edilmedi, taşınabilir font yüklemesi düzeltiliyor.
+
+- **Görsel kabul** · Pango'nun macOS CoreText fallback'i yerel Fontconfig backend/config ile giderildi. Nihai ZG, Pia, uzun Türkçe ad ve boş alt satır örnekleri hem koordinatör hem bağımsız kontrolcü tarafından görüntülendi. Gerçek serif, özgün 05 amblemi, seçilen açık zemin, doğru satır sığdırma ve boş alt satır davranışı geçti. Studio `output/og-preview/` altında kullanıcı örnekleri ve 330 px küçültülmüş kontrol görselleri saklandı. 330 px yatay kart görünümü de gözle kontrol edildi; bu yerel ölçek kontrolüdür, yeni WhatsApp gönderimi değildir.
+
+## Parametrik üretim son doğrulaması
+
+- **Sonuç** · Seçilen 03 ferah şablon `render-og.ts` ve Vite build/metadata akışına bağlandı. `build:demos:pilates` komutu ek el adımı olmadan her işletmeye aynı header marka verileriyle hash'li 1200×630 JPG üretir. Tek stüdyo build ve dev HTTP akışında da aynı görsel sunulur. Build sırasında Imagegen, ağ veya tarayıcı gerekmiyor. Sabit şablon varlıkları ve font/OFL kaynakları repodadır.
+- **Kanıt** · Uygulayıcı: lint, 45/45 birim/entegrasyon testi, tek stüdyo build/test:build geçti. Entegrasyon testinde aynı süreçte iki ayrı Vite build ve dev HTTP JPEG/byte eşleşmesi var. Koordinatör: güncel 10 seçili demo gerçek build'i ve 8 yardımcı test + 10 çıktı kontrolü geçti; 10 farklı OG dosya adı gerçek çıktıda mevcut. Studio checker mevcut 1113 dosyalık paket üzerinde geçti. Bağımsız kaynak/görsel incelemesinde açık kusur yok.
+- **Kullanıcı çıktısı** · `output/og-preview/zg.jpg` ve `pia.jpg`, gerçek toplu demo build'inin çıktı dosyalarından kopyalandı; uzun ad/boş alt satır örnekleri ve 330px ölçek kontrolleri aynı klasörde. Üç alternatif ve üretim istemleri Şablon-Website `verticals/pilates/design/proposals/og-brand-exploration-2026-12-10/` altında saklandı.
+- **Yayın durumu** · Bu parametrik üretim aşamasında canlı Netlify paketi değiştirilmedi, yeni WhatsApp mesajı gönderilmedi ve Sheet hücreleri güncellenmedi. Yerel build/test kanıtı canlı yayın/test gönderimi olarak sunulmayacak. Sonraki demo yayını yeni parametrik OG'leri taşıyacak.
+- **Durum ve kalanlar** · Uygulama ve doğrulama tamamlandı; rutin scoped Git kaydı/push son kontrolü yapılıyor. **Süre:** bilinmiyor.
+
+- **Git sonucu** · Şablon-Website scoped kaynak commit'i `c7f9c67` (`feat(pilates): generate branded OG cards during builds`). OG varlıkları/fontlar, 3 alternatif/istem, renderer/Vite/test/protokol ve işaretçi dosyası kaydedildi; ilgisiz AGENTS ve başka kayıt girişleri dışarıda kaldı. Font lisanslarının yalnız satır sonu boşlukları temizlendi; lisans metni korundu, yerel SHA-256 kaynak kaydı yenilendi. Gerekli uygulama/kanıt işi tamamlandı. Studio'da yalnız host doğrulayıcı ve bu ana kayıt ayrıca kaydediliyor.
