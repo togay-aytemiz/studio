@@ -10,18 +10,6 @@
       "city": "Ankara"
     },
     {
-      "slug": "fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771",
-      "name": "Fizyoterapist Feyza Nur Aktaş & Bersu Kölcük",
-      "district": "Keçiören",
-      "city": "Ankara"
-    },
-    {
-      "slug": "fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43",
-      "name": "Fizyoterapist M. Efe Daban & Yağmur Çilingir",
-      "district": "Etimesgut",
-      "city": "Ankara"
-    },
-    {
       "slug": "alka-pilates-studyo-mamak-ankara-mamak-198434203b",
       "name": "Alka Pilates Stüdyo",
       "district": "Mamak",
@@ -60,6 +48,18 @@
     {
       "slug": "basel-pilates-studio-etlik-kecioren-6017919dfa",
       "name": "Basel Pilates Studio",
+      "district": "Keçiören",
+      "city": "Ankara"
+    },
+    {
+      "slug": "lena-pilates-studio-cankaya-a08c211217",
+      "name": "Lena Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "flow-8-pilates-studio-kecioren-584c548a0e",
+      "name": "Flow.8 Pilates Studio",
       "district": "Keçiören",
       "city": "Ankara"
     }

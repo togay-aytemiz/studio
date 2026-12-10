@@ -9,18 +9,6 @@
       "city": "Ankara"
     },
     {
-      "slug": "fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771",
-      "name": "Fizyoterapist Feyza Nur Aktaş & Bersu Kölcük",
-      "district": "Keçiören",
-      "city": "Ankara"
-    },
-    {
-      "slug": "fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43",
-      "name": "Fizyoterapist M. Efe Daban & Yağmur Çilingir",
-      "district": "Etimesgut",
-      "city": "Ankara"
-    },
-    {
       "slug": "alka-pilates-studyo-mamak-ankara-mamak-198434203b",
       "name": "Alka Pilates Stüdyo",
       "district": "Mamak",
@@ -61,28 +49,40 @@
       "name": "Basel Pilates Studio",
       "district": "Keçiören",
       "city": "Ankara"
+    },
+    {
+      "slug": "lena-pilates-studio-cankaya-a08c211217",
+      "name": "Lena Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "flow-8-pilates-studio-kecioren-584c548a0e",
+      "name": "Flow.8 Pilates Studio",
+      "district": "Keçiören",
+      "city": "Ankara"
     }
   ],
   "files": [
     {
       "path": "/demos.json",
-      "size": 1876,
-      "sha256": "d52c1c3e13ce24ca5ebfb4b2695983822868307b376c360f5dd5354c4c466c77"
+      "size": 1763,
+      "sha256": "40755315ca08caa1c9c29ce64554d67c55127196e96eb4257fac592e9067f71f"
     },
     {
       "path": "/index.html",
-      "size": 3469,
-      "sha256": "8e9527ca07aedb38f00755ac87b2bfa5cbf51a759aae7314bae0f4bf2a7d2f11"
+      "size": 3348,
+      "sha256": "c68ebb2574372fba2f4c196dee52bec3cbcbc8bcd1f2ca0d8de5c85e463584aa"
     },
     {
-      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-CJXrUbkO.js",
-      "size": 350405,
-      "sha256": "59503b0042aa8b5c7963c2437c2a23386ba7ec25af4da0153bf2693fe796d115"
+      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-CFwteir0.js",
+      "size": 350197,
+      "sha256": "511ed9f64cfb566b4e1c9fb1b0e4d2282adf891dac746daded0715e93f9de641"
     },
     {
-      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/mark-05-O_IZbEAV.webp",
@@ -103,6 +103,11 @@
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/brand/pilates/og-997a82b8253f86c5f670.jpg",
+      "size": 206827,
+      "sha256": "fe47d609cff9689a867ac67c8b6ae5705418d579baf31b7816b90dcf16f02b20"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/brand/pilates/og-reformer-05.jpg",
@@ -611,8 +616,8 @@
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/index.html",
-      "size": 4747,
-      "sha256": "9773608725f6132ed823c2354bcdf9ca11376de8618895093b9a283a98182e5a"
+      "size": 4731,
+      "sha256": "cd28e8e6b53aa6f36de84cec23c3f9530b2894df3c0826bea9df2781a2eb8b27"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/kvkk.html",
@@ -630,14 +635,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-DU3I9DBs.js",
-      "size": 350422,
-      "sha256": "473d4cdf5c5760ae4f191b3327ccf54ccadcde3fbc7277060324715f4063026a"
+      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-BLcwILhL.js",
+      "size": 350214,
+      "sha256": "0bc7034e89cb87a8db81874753182cafab8c57847bbfec1444a6bcc771a8fd41"
     },
     {
-      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/mark-05-O_IZbEAV.webp",
@@ -658,6 +663,11 @@
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/brand/pilates/og-dc75b60d954264f351c0.jpg",
+      "size": 209510,
+      "sha256": "30a6ff48dbe1b4fd3d2bd7dc6c2f6f285c270826e55fe0d8cc38ef2b4a46ff82"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/brand/pilates/og-reformer-05.jpg",
@@ -1166,8 +1176,8 @@
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/index.html",
-      "size": 4762,
-      "sha256": "6ea3691d07192a0320ea27b9d6620ce2dcf43faae58e434771e358399937ae21"
+      "size": 4748,
+      "sha256": "a94733d45b2a8ed49cc42a906b2d1c32aec146aa388be7ca5a7b863b0b80ddce"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/kvkk.html",
@@ -1185,1124 +1195,574 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/assets/index-CslO6Hxt.js",
+      "size": 350246,
+      "sha256": "2cbe7007cb97cc144237ba0e9658280b008b856cc3cfa5083ebb22b7721613b5"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/assets/index-t1vK-FDH.js",
-      "size": 350741,
-      "sha256": "8c034c8c1fca284bb2fccd5fe56459c762c3c6b0dabdea1c627556f4adfb4227"
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/assets/mark-05-O_IZbEAV.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/assets/mark-05-O_IZbEAV.webp",
       "size": 124402,
       "sha256": "579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/brand/pilates/apple-touch-icon-05.png",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/brand/pilates/apple-touch-icon-05.png",
       "size": 14050,
       "sha256": "ebb1916eae3d075f58b7d17d1b8c854f20630eccc73008d9dd6cb195071d2e81"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/brand/pilates/favicon-05-32.png",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/brand/pilates/favicon-05-32.png",
       "size": 1384,
       "sha256": "a31d3ee2011e132eee1d4b14a48d19a1d16198d107506beeab726b0004269a71"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/brand/pilates/favicon-05.svg",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/brand/pilates/og-reformer-05.jpg",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/brand/pilates/og-89aa08b453e17b01ee50.jpg",
+      "size": 211550,
+      "sha256": "df829a594463fac34bf61c5ef0d41a86f859d439cdeefadfdf6574ab19568397"
+    },
+    {
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/brand/pilates/og-reformer-05.jpg",
       "size": 138234,
       "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/brand/pilates/og-reformer.jpg",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/CREDITS.md",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/CREDITS.md",
       "size": 3928,
       "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
       "size": 44498,
       "sha256": "bc3f646d1139038ee45be70cf9324e1d1a2a58ab02837740c3bb1d1886263ecd"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
       "size": 79192,
       "sha256": "af557bb5a6470388610562e60f6b8d6daf4eab7a1f4ec7f31b1a4830a3cbf267"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
       "size": 6756,
       "sha256": "442325ff7d41285df50a3d4736da0578087107e6aa8efc3a0b2b169dd8833302"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
       "size": 12018,
       "sha256": "6715eaf1f4c3b0590e9f2bc2f935db79b7a3e547c4bdc4a5ebbb40b5956af42a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
       "size": 18251,
       "sha256": "c6fe4e8ddc11a482f05ee80f57d36184d7d07821716f74a134cf821a074b8406"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
       "size": 31780,
       "sha256": "d5d92bb5610968d5380b39db4234b533505eb649346f6ecf08fc178c5d70a27a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
       "size": 32775,
       "sha256": "9a8abe74bf16f36b70c8227394f89d194dde9030116e2d6c3d193eeddb34991a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
       "size": 57046,
       "sha256": "6d994a6bb75cf1b3a3cdc2983d065a99572d8e31f2bf98b135113c16a4bbf8fd"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
       "size": 45896,
       "sha256": "ee2170e5c74b6d68b5a8d934e111dbcede551a6b8415d09124f204195ed8d0f6"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
       "size": 80716,
       "sha256": "cb976c4e97afdce6630f2382818155fc5fa0360b8d5ff56f2894b9bf2426c4a6"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
       "size": 7486,
       "sha256": "030e07929bfcab0ce9857fda3f901918234758426f6727bc75de8e86890d9dd2"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
       "size": 13274,
       "sha256": "d05a4f7d8fb0ac651ee19aa7c1aab6fdddde85e4e1960f431e365c1b32165404"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
       "size": 19289,
       "sha256": "3e3944e162e51c7c739d27a6c62e492687312f858c4b45776e15e936679d732c"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
       "size": 34316,
       "sha256": "244a5858c5f900cc411f2c76a757bee839455059265e186c388503f7d0b1890d"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
       "size": 33374,
       "sha256": "de304c9d7fe6d8f893ce5f1e9b5e6dacb7ea731dea2c51b3c18984237514acbc"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
       "size": 57998,
       "sha256": "1164b4690209e0444d29af622641a11202f0fbc8336b9fb73251807d425f1609"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
       "size": 41137,
       "sha256": "b47100b9a5b908454aa95096aaf0f0c3c189cbd74de5347b939b375f4c830b0b"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
       "size": 71936,
       "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
       "size": 4475,
       "sha256": "aff75b82eb1a87a6c95e66c30778932781f85869e736e7665effc2e2df0a6fae"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
       "size": 7540,
       "sha256": "327c4ae74d3e58c8adccf6e30f8da7c0ca92840bc7271a3efdfcae635ddb6807"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
       "size": 14809,
       "sha256": "7f6bf1f8df32c3a44fae2fdc8c3ed5dfa451e0d77ea60d0b6e115b188946e721"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
       "size": 24558,
       "sha256": "f92d669f27affbb987e1cf766246340d936f6282978a52e96c97be022268d95a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
       "size": 28733,
       "sha256": "304d7cc6540e4a4fbe4624e74a23a1d12fc7f9d921c968cbdbafce5e0e7f0c2e"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
       "size": 48670,
       "sha256": "2279e1c8a2de8061772f370bc9935a3b7850e41919f912e1a8c1c3716dfb2279"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
       "size": 50095,
       "sha256": "e52a5963046f3c7f0212079aeb5948145cea9d8d1aa1ac5355c52dcf599e689a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
       "size": 89718,
       "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
       "size": 4920,
       "sha256": "684702d16eb005b112280f043dbd879251fb441795f9231e03afc428f84098b5"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
       "size": 8334,
       "sha256": "8191ff4da6d05039c8102d4f056febcf52b62d293ac07cd739ed037235dfe18e"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
       "size": 14826,
       "sha256": "19f9a068f3cb34720e2d65093fef7652aece78f47bfa3ffd67c31fa8f90870e5"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
       "size": 26116,
       "sha256": "bbdd609cf5bdc4a09ca87660d4b569e7758a44fd25c8c52b1163dc4ccc59f2d3"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
       "size": 28368,
       "sha256": "2781f1a3eef62010cc337c586739f612731ab809d540c9f5d3abc35d330ab6ba"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
       "size": 51044,
       "sha256": "273de083a606933057343c5ed7c02b4ea7f1aa46643525f1bff370ffe9d593ac"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
       "size": 38529,
       "sha256": "36cc4938737224243b4d43ddeab38e195e06bc957877155b118dfe67433e3271"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
       "size": 68656,
       "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
       "size": 4690,
       "sha256": "458512310136a610110200f05ef4ffc30caa1439311fad304a3e52ce3561ef71"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
       "size": 7486,
       "sha256": "c9188d6d822b18e1d06fe9c268eb778c168e8f5b84a3d0e17031c0de0549d16f"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
       "size": 13697,
       "sha256": "dd250b430797c6790c84beeca450af085370e0ea73f055ff77cb64a0f3bdbe7b"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
       "size": 23266,
       "sha256": "7280aee68a4cda029d21dc023f895898aa66fac6c2e660a5ace3b3dee1cec4f0"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
       "size": 27275,
       "sha256": "721a7291eeea0bf234048da51c014168b37efd3fac9a63725266489f6832320e"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
       "size": 46668,
       "sha256": "ae9427d9e18ba215ea77be44ee1c98f62fa909d576411356ddf0bbc869494ba1"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
       "size": 46759,
       "sha256": "e597fc37ef4598af15fe16027a6f99923823269acad6a2b7324eb1bfe64826bd"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
       "size": 81722,
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
       "size": 5557,
       "sha256": "8670b0d7722276d2331cff508929bf9213e1d3d3f9e884cc5607aa46a029de2a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
       "size": 9870,
       "sha256": "29dc06ca5cf01610d89d0a1ce6328d644e5f9e5ec6c6fb5994d32e0e42a5a4c6"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
       "size": 16485,
       "sha256": "6aada321db657e7e86a3a4cb2d2bd467408e20b9f8ca037b0a5414d81c810ec8"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
       "size": 29244,
       "sha256": "f83e630bebe7a0f493ecc1222233cba64db5bd252e9212ae99e9b8676caab9b0"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
       "size": 32283,
       "sha256": "d77ad01fb4ae1dd68acdc5bdfc5e37df3802b7d538df7fefe603a8145f084808"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
       "size": 56102,
       "sha256": "5ccea649ea072905ea4b0d45f11a1b5be9e20fb54a2e095b05d2f00a2353138c"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
       "size": 64147,
       "sha256": "559fdd1f24b6ab1a263b6da740f51a2dc589dd6a634739533c5f9920c4d3d3a8"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
       "size": 5753,
       "sha256": "14ad98cd2e2bde082088568478e3f808d2d7113ad94eb89ff6239dc51484973f"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
       "size": 10538,
       "sha256": "7e1bf99d0c35883ff7316ec87ed533ca58b99a530b4dd248bba99e12d59c6825"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
       "size": 24013,
       "sha256": "b8f1eda1d49cb9a3078d55325f7c32f860974ca4ac68074b6fb8668dfd1c6c0f"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
       "size": 47824,
       "sha256": "0f6b3058bf93b650a7021308f61222167674c16bf69133930637fda07b2a8977"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
       "size": 57178,
       "sha256": "f6aca768e7f1f870a1e0397a981677da3f3cf1b6d19e817177bb4cd74e8188aa"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
       "size": 105418,
       "sha256": "8843604ef009981963a90462bb0f6d4830f2fe03346c50538117b55b24a11a9c"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
       "size": 44784,
       "sha256": "933c4740c0a2f30fb261c7a2ebe621a31c9cd949b60df53f3bfbcc5a817a3163"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
       "size": 82604,
       "sha256": "b54ae4ee9019efc9cf26592d13bb2658b5b7dec279758563e3c91ce01aba82fe"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
       "size": 7330,
       "sha256": "a6427826572c0c729ff0a768a64b5285edd206eb457079e0a01b1175ab5be40d"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
       "size": 14026,
       "sha256": "4a60c3ebf6b45fe24d8ad3771acdf86a26c57004af010e98c1ed071164a81617"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
       "size": 22331,
       "sha256": "5bbef7d0190d13705b54aa90029c35a5e8bda0ee7597ffdb47dfdef485834b7a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
       "size": 42648,
       "sha256": "abea33207b51ea854cd66adc9fa1aee3d8a9ee56221005ea6d37acfda0a44e50"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
       "size": 40487,
       "sha256": "0cf1424f8499df2050a2b74d185dac70279a131cccf58fa16f4d9be7a82a7550"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
       "size": 73914,
       "sha256": "379a2d54d4115cd81f311718be853e0e1ece3c39c6d99536d8a4f4768f3fee51"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
       "size": 49126,
       "sha256": "e330be18c5e5cf32b2e4888fca9755ced3d900fee48b1b3e0ee4fc0bea97baf7"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
       "size": 90858,
       "sha256": "2c17566679fb11f44c3abbe4d842d4086e2c2eed786d66520ccb5a087385cc0b"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
       "size": 7868,
       "sha256": "b14b1225db2eaab0db9478a7a92a72528b76195122b92a8a0393fb77d1bdd601"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
       "size": 14756,
       "sha256": "545fc4f66e1b011e19b46ba034c03a389afd77713f57bae3ed1e7ce913ac4df4"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
       "size": 24406,
       "sha256": "d92544cfac64eaeb4b03a108529fb206ea3d1f5843cae1872a4a531a9c8eb204"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
       "size": 44830,
       "sha256": "51978d7a3e0adb31c7a30eb9f05d89b7d7bd4a5410791ca42ee919285429500a"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
       "size": 44538,
       "sha256": "5527e7cd26558af4b1269ad0058c73b5a660dafb5be748c8656de4b9925bdd12"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
       "size": 80584,
       "sha256": "2600b7b85cdbe5c5a24b14d876b132158ce4396048d55f8525b21c7e69cc9057"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
       "size": 9773,
       "sha256": "4febdb5fa136452759fa40edaad2b99701d2e2fca5c12104d0e35310c1715881"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
       "size": 17620,
       "sha256": "5d0b203afd9260b0fe2634ee36d1be0996bf33c30845c91dbae4f285f8266ab3"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
       "size": 33311,
       "sha256": "239be07720bfd3e0cb3762c3df8959bcb6e6d60e5fa0ba84f3eefcf605b59142"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
       "size": 60964,
       "sha256": "284ee4770a1c39718e5015607ae2d78b319b2abf55fd6740ed197e2d26110c28"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
       "size": 57864,
       "sha256": "2cae1ac4b52f697d32be6876f8d346122169323d10c6c37ccd83f3ff0aefb9e8"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
       "size": 110178,
       "sha256": "924aa6fd43c165fa5140a1bb523b08c2bdd6af4d25823228de28c4d9922e48a7"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
       "size": 48912,
       "sha256": "298383743d2c4308b80c08ab9e086038d459a8b6571f3b8170b529cf7be5cb19"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
       "size": 84858,
       "sha256": "4c047ab6e33ac897d770f5be2e2b00cdc533c4f018fffeefbcb144f22ed60f50"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
       "size": 10389,
       "sha256": "43be81552f5e5d5c022420ffce6e04b38102bb8e2402db56ad1205115e37e70e"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
       "size": 16402,
       "sha256": "a9716b0da4d92084adbd319fed9a148620ff49b886cea55d1dac9870337d789c"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
       "size": 25242,
       "sha256": "dcf6af4b031453dcbb260616142967dede3e3f6a5ea3f8c6cf6b26672701ca8c"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
       "size": 41602,
       "sha256": "8125239d0695ad7d945c08b4a7701424d001ce7cc42d952bd6d6aa4d292e508f"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
       "size": 45139,
       "sha256": "0e578776be53dfe3bc449f3b5808c2d898e1058814ca8f6ed0791a2132d21f8c"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
       "size": 74118,
       "sha256": "9483411b0922ae00f86da6e184e75768c9b0768c51c5860d935c92c70fcba165"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
       "size": 10398,
       "sha256": "e83dd50de9ca2598283c0b52fad6ded52e80466b8cdd03f56a1577b900b1d51e"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
       "size": 19066,
       "sha256": "1a8665691dd68d400877c88f0187beb93e4ab83a4394df8a004f0d37a4c4a927"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
       "size": 26280,
       "sha256": "62d712afbe170ccb851e4e3a8f5fec28849953d2c391c25b47f0179fbb56e8bc"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
       "size": 45764,
       "sha256": "482cb4c7e16b4030d1a75da30ef96d4820d019fa6c127b790aa77b740d638827"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
       "size": 40826,
       "sha256": "f7230be328a6568314a3d21d0757f71253bb4b38fe3e6ea103324e577ca5b273"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
       "size": 70546,
       "sha256": "76dc29fe31c2e13b493ecdca5bbaddfa1b12447ca469c0f902bfb839b9432c9d"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
       "size": 10538,
       "sha256": "93cb10eddc0eb7a6e736b414e97a0da7c34dd15e0aad51bb06071bbbfc8c8cb7"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
       "size": 18962,
       "sha256": "12250a1a6aceac8c85bdae738dc82231685ded7b9849b941af39647e56a06f27"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
       "size": 27587,
       "sha256": "81d8185a8f5555dee854875111295694e6ab2530ed5f190d91bacf61dafa65dc"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
       "size": 49394,
       "sha256": "fb8372dc32d01565cbfc4711f72cef0d9fe716ec22c65e71478e25b9be8a43bb"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
       "size": 45297,
       "sha256": "037fe7dcf3cdf31872c9cded5730c1eb20ea7d5be39a17b24b63923d32ccf805"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
       "size": 85102,
       "sha256": "bc9da2ebb815ec0e8a2c356a24249bc23b7cc81ce353c3835dbe4a5da55554aa"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/index.html",
-      "size": 5317,
-      "sha256": "3a6c6f9655a9ed796f552289e62d085d85fd0d250b1e8a20911ca45e97035474"
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/index.html",
+      "size": 4786,
+      "sha256": "41816482ed7d6be9d26cca45203beabc8c987cdc9ad5cfd869885af454e33729"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/kvkk.html",
-      "size": 4520,
-      "sha256": "3cd62e5f0e592bfeeae93c658002f6f61f4595dae0371b648645f6102a43eb59"
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/kvkk.html",
+      "size": 4371,
+      "sha256": "2034084e43f49ed7a48b159ce44b35ff1ed26a543d6c4bd665824a03eba2fe30"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/robots.txt",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/robots.txt",
       "size": 23,
       "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/sitemap.xml",
+      "path": "/pilates/flow-8-pilates-studio-kecioren-584c548a0e/sitemap.xml",
       "size": 109,
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/assets/index-C29K8tRq.js",
-      "size": 350787,
-      "sha256": "fd5a867be92c9dffe97228e56e5630b2fb6e80b787c0dd0692b0c4a6f3692f46"
+      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-BmrDlbyb.js",
+      "size": 350200,
+      "sha256": "9a5bc44da9ef4ed3e4004b0e792483295c373fa43d91ab36d7be771d4a3da40c"
     },
     {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/assets/mark-05-O_IZbEAV.webp",
-      "size": 124402,
-      "sha256": "579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/brand/pilates/apple-touch-icon-05.png",
-      "size": 14050,
-      "sha256": "ebb1916eae3d075f58b7d17d1b8c854f20630eccc73008d9dd6cb195071d2e81"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/brand/pilates/favicon-05-32.png",
-      "size": 1384,
-      "sha256": "a31d3ee2011e132eee1d4b14a48d19a1d16198d107506beeab726b0004269a71"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/brand/pilates/favicon-05.svg",
-      "size": 21307,
-      "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/brand/pilates/og-reformer-05.jpg",
-      "size": 138234,
-      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/brand/pilates/og-reformer.jpg",
-      "size": 123830,
-      "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/CREDITS.md",
-      "size": 3928,
-      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
-      "size": 44498,
-      "sha256": "bc3f646d1139038ee45be70cf9324e1d1a2a58ab02837740c3bb1d1886263ecd"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
-      "size": 79192,
-      "sha256": "af557bb5a6470388610562e60f6b8d6daf4eab7a1f4ec7f31b1a4830a3cbf267"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
-      "size": 6756,
-      "sha256": "442325ff7d41285df50a3d4736da0578087107e6aa8efc3a0b2b169dd8833302"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
-      "size": 12018,
-      "sha256": "6715eaf1f4c3b0590e9f2bc2f935db79b7a3e547c4bdc4a5ebbb40b5956af42a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
-      "size": 18251,
-      "sha256": "c6fe4e8ddc11a482f05ee80f57d36184d7d07821716f74a134cf821a074b8406"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
-      "size": 31780,
-      "sha256": "d5d92bb5610968d5380b39db4234b533505eb649346f6ecf08fc178c5d70a27a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
-      "size": 32775,
-      "sha256": "9a8abe74bf16f36b70c8227394f89d194dde9030116e2d6c3d193eeddb34991a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
-      "size": 57046,
-      "sha256": "6d994a6bb75cf1b3a3cdc2983d065a99572d8e31f2bf98b135113c16a4bbf8fd"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
-      "size": 45896,
-      "sha256": "ee2170e5c74b6d68b5a8d934e111dbcede551a6b8415d09124f204195ed8d0f6"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
-      "size": 80716,
-      "sha256": "cb976c4e97afdce6630f2382818155fc5fa0360b8d5ff56f2894b9bf2426c4a6"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
-      "size": 7486,
-      "sha256": "030e07929bfcab0ce9857fda3f901918234758426f6727bc75de8e86890d9dd2"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
-      "size": 13274,
-      "sha256": "d05a4f7d8fb0ac651ee19aa7c1aab6fdddde85e4e1960f431e365c1b32165404"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
-      "size": 19289,
-      "sha256": "3e3944e162e51c7c739d27a6c62e492687312f858c4b45776e15e936679d732c"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
-      "size": 34316,
-      "sha256": "244a5858c5f900cc411f2c76a757bee839455059265e186c388503f7d0b1890d"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
-      "size": 33374,
-      "sha256": "de304c9d7fe6d8f893ce5f1e9b5e6dacb7ea731dea2c51b3c18984237514acbc"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
-      "size": 57998,
-      "sha256": "1164b4690209e0444d29af622641a11202f0fbc8336b9fb73251807d425f1609"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
-      "size": 41137,
-      "sha256": "b47100b9a5b908454aa95096aaf0f0c3c189cbd74de5347b939b375f4c830b0b"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
-      "size": 71936,
-      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
-      "size": 4475,
-      "sha256": "aff75b82eb1a87a6c95e66c30778932781f85869e736e7665effc2e2df0a6fae"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
-      "size": 7540,
-      "sha256": "327c4ae74d3e58c8adccf6e30f8da7c0ca92840bc7271a3efdfcae635ddb6807"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
-      "size": 14809,
-      "sha256": "7f6bf1f8df32c3a44fae2fdc8c3ed5dfa451e0d77ea60d0b6e115b188946e721"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
-      "size": 24558,
-      "sha256": "f92d669f27affbb987e1cf766246340d936f6282978a52e96c97be022268d95a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
-      "size": 28733,
-      "sha256": "304d7cc6540e4a4fbe4624e74a23a1d12fc7f9d921c968cbdbafce5e0e7f0c2e"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
-      "size": 48670,
-      "sha256": "2279e1c8a2de8061772f370bc9935a3b7850e41919f912e1a8c1c3716dfb2279"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
-      "size": 50095,
-      "sha256": "e52a5963046f3c7f0212079aeb5948145cea9d8d1aa1ac5355c52dcf599e689a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
-      "size": 89718,
-      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
-      "size": 4920,
-      "sha256": "684702d16eb005b112280f043dbd879251fb441795f9231e03afc428f84098b5"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
-      "size": 8334,
-      "sha256": "8191ff4da6d05039c8102d4f056febcf52b62d293ac07cd739ed037235dfe18e"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
-      "size": 14826,
-      "sha256": "19f9a068f3cb34720e2d65093fef7652aece78f47bfa3ffd67c31fa8f90870e5"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
-      "size": 26116,
-      "sha256": "bbdd609cf5bdc4a09ca87660d4b569e7758a44fd25c8c52b1163dc4ccc59f2d3"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
-      "size": 28368,
-      "sha256": "2781f1a3eef62010cc337c586739f612731ab809d540c9f5d3abc35d330ab6ba"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
-      "size": 51044,
-      "sha256": "273de083a606933057343c5ed7c02b4ea7f1aa46643525f1bff370ffe9d593ac"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
-      "size": 38529,
-      "sha256": "36cc4938737224243b4d43ddeab38e195e06bc957877155b118dfe67433e3271"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
-      "size": 68656,
-      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
-      "size": 4690,
-      "sha256": "458512310136a610110200f05ef4ffc30caa1439311fad304a3e52ce3561ef71"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
-      "size": 7486,
-      "sha256": "c9188d6d822b18e1d06fe9c268eb778c168e8f5b84a3d0e17031c0de0549d16f"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
-      "size": 13697,
-      "sha256": "dd250b430797c6790c84beeca450af085370e0ea73f055ff77cb64a0f3bdbe7b"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
-      "size": 23266,
-      "sha256": "7280aee68a4cda029d21dc023f895898aa66fac6c2e660a5ace3b3dee1cec4f0"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
-      "size": 27275,
-      "sha256": "721a7291eeea0bf234048da51c014168b37efd3fac9a63725266489f6832320e"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
-      "size": 46668,
-      "sha256": "ae9427d9e18ba215ea77be44ee1c98f62fa909d576411356ddf0bbc869494ba1"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
-      "size": 46759,
-      "sha256": "e597fc37ef4598af15fe16027a6f99923823269acad6a2b7324eb1bfe64826bd"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
-      "size": 81722,
-      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
-      "size": 5557,
-      "sha256": "8670b0d7722276d2331cff508929bf9213e1d3d3f9e884cc5607aa46a029de2a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
-      "size": 9870,
-      "sha256": "29dc06ca5cf01610d89d0a1ce6328d644e5f9e5ec6c6fb5994d32e0e42a5a4c6"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
-      "size": 16485,
-      "sha256": "6aada321db657e7e86a3a4cb2d2bd467408e20b9f8ca037b0a5414d81c810ec8"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
-      "size": 29244,
-      "sha256": "f83e630bebe7a0f493ecc1222233cba64db5bd252e9212ae99e9b8676caab9b0"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
-      "size": 32283,
-      "sha256": "d77ad01fb4ae1dd68acdc5bdfc5e37df3802b7d538df7fefe603a8145f084808"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
-      "size": 56102,
-      "sha256": "5ccea649ea072905ea4b0d45f11a1b5be9e20fb54a2e095b05d2f00a2353138c"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
-      "size": 64147,
-      "sha256": "559fdd1f24b6ab1a263b6da740f51a2dc589dd6a634739533c5f9920c4d3d3a8"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
-      "size": 124536,
-      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
-      "size": 5753,
-      "sha256": "14ad98cd2e2bde082088568478e3f808d2d7113ad94eb89ff6239dc51484973f"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
-      "size": 10538,
-      "sha256": "7e1bf99d0c35883ff7316ec87ed533ca58b99a530b4dd248bba99e12d59c6825"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
-      "size": 24013,
-      "sha256": "b8f1eda1d49cb9a3078d55325f7c32f860974ca4ac68074b6fb8668dfd1c6c0f"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
-      "size": 47824,
-      "sha256": "0f6b3058bf93b650a7021308f61222167674c16bf69133930637fda07b2a8977"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
-      "size": 57178,
-      "sha256": "f6aca768e7f1f870a1e0397a981677da3f3cf1b6d19e817177bb4cd74e8188aa"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
-      "size": 105418,
-      "sha256": "8843604ef009981963a90462bb0f6d4830f2fe03346c50538117b55b24a11a9c"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
-      "size": 44784,
-      "sha256": "933c4740c0a2f30fb261c7a2ebe621a31c9cd949b60df53f3bfbcc5a817a3163"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
-      "size": 82604,
-      "sha256": "b54ae4ee9019efc9cf26592d13bb2658b5b7dec279758563e3c91ce01aba82fe"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
-      "size": 7330,
-      "sha256": "a6427826572c0c729ff0a768a64b5285edd206eb457079e0a01b1175ab5be40d"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
-      "size": 14026,
-      "sha256": "4a60c3ebf6b45fe24d8ad3771acdf86a26c57004af010e98c1ed071164a81617"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
-      "size": 22331,
-      "sha256": "5bbef7d0190d13705b54aa90029c35a5e8bda0ee7597ffdb47dfdef485834b7a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
-      "size": 42648,
-      "sha256": "abea33207b51ea854cd66adc9fa1aee3d8a9ee56221005ea6d37acfda0a44e50"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
-      "size": 40487,
-      "sha256": "0cf1424f8499df2050a2b74d185dac70279a131cccf58fa16f4d9be7a82a7550"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
-      "size": 73914,
-      "sha256": "379a2d54d4115cd81f311718be853e0e1ece3c39c6d99536d8a4f4768f3fee51"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
-      "size": 49126,
-      "sha256": "e330be18c5e5cf32b2e4888fca9755ced3d900fee48b1b3e0ee4fc0bea97baf7"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
-      "size": 90858,
-      "sha256": "2c17566679fb11f44c3abbe4d842d4086e2c2eed786d66520ccb5a087385cc0b"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
-      "size": 7868,
-      "sha256": "b14b1225db2eaab0db9478a7a92a72528b76195122b92a8a0393fb77d1bdd601"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
-      "size": 14756,
-      "sha256": "545fc4f66e1b011e19b46ba034c03a389afd77713f57bae3ed1e7ce913ac4df4"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
-      "size": 24406,
-      "sha256": "d92544cfac64eaeb4b03a108529fb206ea3d1f5843cae1872a4a531a9c8eb204"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
-      "size": 44830,
-      "sha256": "51978d7a3e0adb31c7a30eb9f05d89b7d7bd4a5410791ca42ee919285429500a"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
-      "size": 44538,
-      "sha256": "5527e7cd26558af4b1269ad0058c73b5a660dafb5be748c8656de4b9925bdd12"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
-      "size": 80584,
-      "sha256": "2600b7b85cdbe5c5a24b14d876b132158ce4396048d55f8525b21c7e69cc9057"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
-      "size": 9773,
-      "sha256": "4febdb5fa136452759fa40edaad2b99701d2e2fca5c12104d0e35310c1715881"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
-      "size": 17620,
-      "sha256": "5d0b203afd9260b0fe2634ee36d1be0996bf33c30845c91dbae4f285f8266ab3"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
-      "size": 33311,
-      "sha256": "239be07720bfd3e0cb3762c3df8959bcb6e6d60e5fa0ba84f3eefcf605b59142"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
-      "size": 60964,
-      "sha256": "284ee4770a1c39718e5015607ae2d78b319b2abf55fd6740ed197e2d26110c28"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
-      "size": 57864,
-      "sha256": "2cae1ac4b52f697d32be6876f8d346122169323d10c6c37ccd83f3ff0aefb9e8"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
-      "size": 110178,
-      "sha256": "924aa6fd43c165fa5140a1bb523b08c2bdd6af4d25823228de28c4d9922e48a7"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
-      "size": 48912,
-      "sha256": "298383743d2c4308b80c08ab9e086038d459a8b6571f3b8170b529cf7be5cb19"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
-      "size": 84858,
-      "sha256": "4c047ab6e33ac897d770f5be2e2b00cdc533c4f018fffeefbcb144f22ed60f50"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
-      "size": 10389,
-      "sha256": "43be81552f5e5d5c022420ffce6e04b38102bb8e2402db56ad1205115e37e70e"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
-      "size": 16402,
-      "sha256": "a9716b0da4d92084adbd319fed9a148620ff49b886cea55d1dac9870337d789c"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
-      "size": 25242,
-      "sha256": "dcf6af4b031453dcbb260616142967dede3e3f6a5ea3f8c6cf6b26672701ca8c"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
-      "size": 41602,
-      "sha256": "8125239d0695ad7d945c08b4a7701424d001ce7cc42d952bd6d6aa4d292e508f"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
-      "size": 45139,
-      "sha256": "0e578776be53dfe3bc449f3b5808c2d898e1058814ca8f6ed0791a2132d21f8c"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
-      "size": 74118,
-      "sha256": "9483411b0922ae00f86da6e184e75768c9b0768c51c5860d935c92c70fcba165"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
-      "size": 10398,
-      "sha256": "e83dd50de9ca2598283c0b52fad6ded52e80466b8cdd03f56a1577b900b1d51e"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
-      "size": 19066,
-      "sha256": "1a8665691dd68d400877c88f0187beb93e4ab83a4394df8a004f0d37a4c4a927"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
-      "size": 26280,
-      "sha256": "62d712afbe170ccb851e4e3a8f5fec28849953d2c391c25b47f0179fbb56e8bc"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
-      "size": 45764,
-      "sha256": "482cb4c7e16b4030d1a75da30ef96d4820d019fa6c127b790aa77b740d638827"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
-      "size": 40826,
-      "sha256": "f7230be328a6568314a3d21d0757f71253bb4b38fe3e6ea103324e577ca5b273"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
-      "size": 70546,
-      "sha256": "76dc29fe31c2e13b493ecdca5bbaddfa1b12447ca469c0f902bfb839b9432c9d"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
-      "size": 10538,
-      "sha256": "93cb10eddc0eb7a6e736b414e97a0da7c34dd15e0aad51bb06071bbbfc8c8cb7"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
-      "size": 18962,
-      "sha256": "12250a1a6aceac8c85bdae738dc82231685ded7b9849b941af39647e56a06f27"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
-      "size": 27587,
-      "sha256": "81d8185a8f5555dee854875111295694e6ab2530ed5f190d91bacf61dafa65dc"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
-      "size": 49394,
-      "sha256": "fb8372dc32d01565cbfc4711f72cef0d9fe716ec22c65e71478e25b9be8a43bb"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
-      "size": 45297,
-      "sha256": "037fe7dcf3cdf31872c9cded5730c1eb20ea7d5be39a17b24b63923d32ccf805"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
-      "size": 85102,
-      "sha256": "bc9da2ebb815ec0e8a2c356a24249bc23b7cc81ce353c3835dbe4a5da55554aa"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/index.html",
-      "size": 5424,
-      "sha256": "4cb100c7adddc38b35c74cee85ed69cbc3f6df2b8c4e3d5762b4926a1f72ca0d"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/kvkk.html",
-      "size": 4510,
-      "sha256": "31147e635100edd58faacd0ac72f05ced5f2399f8b3e329915811d2409996931"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/robots.txt",
-      "size": 23,
-      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
-    },
-    {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/sitemap.xml",
-      "size": 109,
-      "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
-    },
-    {
-      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
-    },
-    {
-      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-HkVR60NB.js",
-      "size": 350408,
-      "sha256": "2a7c953eec714e6f68710bbabf6dc7deb6dc5baba62b4a4c64c3d5c4a75d8ea1"
+      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/mark-05-O_IZbEAV.webp",
@@ -2323,6 +1783,11 @@
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/brand/pilates/og-8eb0beff06f9a2b2792f.jpg",
+      "size": 213073,
+      "sha256": "8fa99b184282e19fb9a9415dda0b5d51f57d191ed9321383c4f7e5ca2c209726"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/brand/pilates/og-reformer-05.jpg",
@@ -2831,8 +2296,8 @@
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/index.html",
-      "size": 4738,
-      "sha256": "49a6462483b33000a9aea2c01118e87a3974fd09f1e922de087ca13cd5ce7841"
+      "size": 4728,
+      "sha256": "3ef9552e63b183ba9a10690d2147b927a50fb4eba3138ffbe3bcee678235e40a"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/kvkk.html",
@@ -2850,14 +2315,574 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-Df9M5_RD.js",
-      "size": 350356,
-      "sha256": "401a25823eda52eb10414cb59f391cbcf1bc9b3ccbb6b85391f7988849a77ac3"
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/assets/index-bLpGEOcf.js",
+      "size": 350220,
+      "sha256": "ae299008bc663f96bc79cad409c84c475f45c05077ee3ea2f84480086cac4d0b"
     },
     {
-      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/assets/mark-05-O_IZbEAV.webp",
+      "size": 124402,
+      "sha256": "579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/brand/pilates/apple-touch-icon-05.png",
+      "size": 14050,
+      "sha256": "ebb1916eae3d075f58b7d17d1b8c854f20630eccc73008d9dd6cb195071d2e81"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/brand/pilates/favicon-05-32.png",
+      "size": 1384,
+      "sha256": "a31d3ee2011e132eee1d4b14a48d19a1d16198d107506beeab726b0004269a71"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/brand/pilates/favicon-05.svg",
+      "size": 21307,
+      "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/brand/pilates/og-3bab53f33e091c7125e4.jpg",
+      "size": 206345,
+      "sha256": "8f9433240d295ba5c32fedf070daa1053d5f869b758fd417f7d18745ddd15009"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/brand/pilates/og-reformer.jpg",
+      "size": 123830,
+      "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/CREDITS.md",
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
+      "size": 44498,
+      "sha256": "bc3f646d1139038ee45be70cf9324e1d1a2a58ab02837740c3bb1d1886263ecd"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
+      "size": 79192,
+      "sha256": "af557bb5a6470388610562e60f6b8d6daf4eab7a1f4ec7f31b1a4830a3cbf267"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
+      "size": 6756,
+      "sha256": "442325ff7d41285df50a3d4736da0578087107e6aa8efc3a0b2b169dd8833302"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
+      "size": 12018,
+      "sha256": "6715eaf1f4c3b0590e9f2bc2f935db79b7a3e547c4bdc4a5ebbb40b5956af42a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
+      "size": 18251,
+      "sha256": "c6fe4e8ddc11a482f05ee80f57d36184d7d07821716f74a134cf821a074b8406"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
+      "size": 31780,
+      "sha256": "d5d92bb5610968d5380b39db4234b533505eb649346f6ecf08fc178c5d70a27a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
+      "size": 32775,
+      "sha256": "9a8abe74bf16f36b70c8227394f89d194dde9030116e2d6c3d193eeddb34991a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
+      "size": 57046,
+      "sha256": "6d994a6bb75cf1b3a3cdc2983d065a99572d8e31f2bf98b135113c16a4bbf8fd"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
+      "size": 45896,
+      "sha256": "ee2170e5c74b6d68b5a8d934e111dbcede551a6b8415d09124f204195ed8d0f6"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
+      "size": 80716,
+      "sha256": "cb976c4e97afdce6630f2382818155fc5fa0360b8d5ff56f2894b9bf2426c4a6"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
+      "size": 7486,
+      "sha256": "030e07929bfcab0ce9857fda3f901918234758426f6727bc75de8e86890d9dd2"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
+      "size": 13274,
+      "sha256": "d05a4f7d8fb0ac651ee19aa7c1aab6fdddde85e4e1960f431e365c1b32165404"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
+      "size": 19289,
+      "sha256": "3e3944e162e51c7c739d27a6c62e492687312f858c4b45776e15e936679d732c"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
+      "size": 34316,
+      "sha256": "244a5858c5f900cc411f2c76a757bee839455059265e186c388503f7d0b1890d"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
+      "size": 33374,
+      "sha256": "de304c9d7fe6d8f893ce5f1e9b5e6dacb7ea731dea2c51b3c18984237514acbc"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
+      "size": 57998,
+      "sha256": "1164b4690209e0444d29af622641a11202f0fbc8336b9fb73251807d425f1609"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
+      "size": 41137,
+      "sha256": "b47100b9a5b908454aa95096aaf0f0c3c189cbd74de5347b939b375f4c830b0b"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
+      "size": 4475,
+      "sha256": "aff75b82eb1a87a6c95e66c30778932781f85869e736e7665effc2e2df0a6fae"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
+      "size": 7540,
+      "sha256": "327c4ae74d3e58c8adccf6e30f8da7c0ca92840bc7271a3efdfcae635ddb6807"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
+      "size": 14809,
+      "sha256": "7f6bf1f8df32c3a44fae2fdc8c3ed5dfa451e0d77ea60d0b6e115b188946e721"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
+      "size": 24558,
+      "sha256": "f92d669f27affbb987e1cf766246340d936f6282978a52e96c97be022268d95a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
+      "size": 28733,
+      "sha256": "304d7cc6540e4a4fbe4624e74a23a1d12fc7f9d921c968cbdbafce5e0e7f0c2e"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
+      "size": 48670,
+      "sha256": "2279e1c8a2de8061772f370bc9935a3b7850e41919f912e1a8c1c3716dfb2279"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
+      "size": 50095,
+      "sha256": "e52a5963046f3c7f0212079aeb5948145cea9d8d1aa1ac5355c52dcf599e689a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
+      "size": 4920,
+      "sha256": "684702d16eb005b112280f043dbd879251fb441795f9231e03afc428f84098b5"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
+      "size": 8334,
+      "sha256": "8191ff4da6d05039c8102d4f056febcf52b62d293ac07cd739ed037235dfe18e"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
+      "size": 14826,
+      "sha256": "19f9a068f3cb34720e2d65093fef7652aece78f47bfa3ffd67c31fa8f90870e5"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
+      "size": 26116,
+      "sha256": "bbdd609cf5bdc4a09ca87660d4b569e7758a44fd25c8c52b1163dc4ccc59f2d3"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
+      "size": 28368,
+      "sha256": "2781f1a3eef62010cc337c586739f612731ab809d540c9f5d3abc35d330ab6ba"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
+      "size": 51044,
+      "sha256": "273de083a606933057343c5ed7c02b4ea7f1aa46643525f1bff370ffe9d593ac"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
+      "size": 38529,
+      "sha256": "36cc4938737224243b4d43ddeab38e195e06bc957877155b118dfe67433e3271"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
+      "size": 4690,
+      "sha256": "458512310136a610110200f05ef4ffc30caa1439311fad304a3e52ce3561ef71"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
+      "size": 7486,
+      "sha256": "c9188d6d822b18e1d06fe9c268eb778c168e8f5b84a3d0e17031c0de0549d16f"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
+      "size": 13697,
+      "sha256": "dd250b430797c6790c84beeca450af085370e0ea73f055ff77cb64a0f3bdbe7b"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
+      "size": 23266,
+      "sha256": "7280aee68a4cda029d21dc023f895898aa66fac6c2e660a5ace3b3dee1cec4f0"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
+      "size": 27275,
+      "sha256": "721a7291eeea0bf234048da51c014168b37efd3fac9a63725266489f6832320e"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
+      "size": 46668,
+      "sha256": "ae9427d9e18ba215ea77be44ee1c98f62fa909d576411356ddf0bbc869494ba1"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
+      "size": 46759,
+      "sha256": "e597fc37ef4598af15fe16027a6f99923823269acad6a2b7324eb1bfe64826bd"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
+      "size": 5557,
+      "sha256": "8670b0d7722276d2331cff508929bf9213e1d3d3f9e884cc5607aa46a029de2a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
+      "size": 9870,
+      "sha256": "29dc06ca5cf01610d89d0a1ce6328d644e5f9e5ec6c6fb5994d32e0e42a5a4c6"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
+      "size": 16485,
+      "sha256": "6aada321db657e7e86a3a4cb2d2bd467408e20b9f8ca037b0a5414d81c810ec8"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
+      "size": 29244,
+      "sha256": "f83e630bebe7a0f493ecc1222233cba64db5bd252e9212ae99e9b8676caab9b0"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
+      "size": 32283,
+      "sha256": "d77ad01fb4ae1dd68acdc5bdfc5e37df3802b7d538df7fefe603a8145f084808"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
+      "size": 56102,
+      "sha256": "5ccea649ea072905ea4b0d45f11a1b5be9e20fb54a2e095b05d2f00a2353138c"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
+      "size": 64147,
+      "sha256": "559fdd1f24b6ab1a263b6da740f51a2dc589dd6a634739533c5f9920c4d3d3a8"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
+      "size": 5753,
+      "sha256": "14ad98cd2e2bde082088568478e3f808d2d7113ad94eb89ff6239dc51484973f"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
+      "size": 10538,
+      "sha256": "7e1bf99d0c35883ff7316ec87ed533ca58b99a530b4dd248bba99e12d59c6825"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
+      "size": 24013,
+      "sha256": "b8f1eda1d49cb9a3078d55325f7c32f860974ca4ac68074b6fb8668dfd1c6c0f"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
+      "size": 47824,
+      "sha256": "0f6b3058bf93b650a7021308f61222167674c16bf69133930637fda07b2a8977"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
+      "size": 57178,
+      "sha256": "f6aca768e7f1f870a1e0397a981677da3f3cf1b6d19e817177bb4cd74e8188aa"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
+      "size": 105418,
+      "sha256": "8843604ef009981963a90462bb0f6d4830f2fe03346c50538117b55b24a11a9c"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
+      "size": 44784,
+      "sha256": "933c4740c0a2f30fb261c7a2ebe621a31c9cd949b60df53f3bfbcc5a817a3163"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
+      "size": 82604,
+      "sha256": "b54ae4ee9019efc9cf26592d13bb2658b5b7dec279758563e3c91ce01aba82fe"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
+      "size": 7330,
+      "sha256": "a6427826572c0c729ff0a768a64b5285edd206eb457079e0a01b1175ab5be40d"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
+      "size": 14026,
+      "sha256": "4a60c3ebf6b45fe24d8ad3771acdf86a26c57004af010e98c1ed071164a81617"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
+      "size": 22331,
+      "sha256": "5bbef7d0190d13705b54aa90029c35a5e8bda0ee7597ffdb47dfdef485834b7a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
+      "size": 42648,
+      "sha256": "abea33207b51ea854cd66adc9fa1aee3d8a9ee56221005ea6d37acfda0a44e50"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
+      "size": 40487,
+      "sha256": "0cf1424f8499df2050a2b74d185dac70279a131cccf58fa16f4d9be7a82a7550"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
+      "size": 73914,
+      "sha256": "379a2d54d4115cd81f311718be853e0e1ece3c39c6d99536d8a4f4768f3fee51"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
+      "size": 49126,
+      "sha256": "e330be18c5e5cf32b2e4888fca9755ced3d900fee48b1b3e0ee4fc0bea97baf7"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
+      "size": 90858,
+      "sha256": "2c17566679fb11f44c3abbe4d842d4086e2c2eed786d66520ccb5a087385cc0b"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
+      "size": 7868,
+      "sha256": "b14b1225db2eaab0db9478a7a92a72528b76195122b92a8a0393fb77d1bdd601"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
+      "size": 14756,
+      "sha256": "545fc4f66e1b011e19b46ba034c03a389afd77713f57bae3ed1e7ce913ac4df4"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
+      "size": 24406,
+      "sha256": "d92544cfac64eaeb4b03a108529fb206ea3d1f5843cae1872a4a531a9c8eb204"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
+      "size": 44830,
+      "sha256": "51978d7a3e0adb31c7a30eb9f05d89b7d7bd4a5410791ca42ee919285429500a"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
+      "size": 44538,
+      "sha256": "5527e7cd26558af4b1269ad0058c73b5a660dafb5be748c8656de4b9925bdd12"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
+      "size": 80584,
+      "sha256": "2600b7b85cdbe5c5a24b14d876b132158ce4396048d55f8525b21c7e69cc9057"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
+      "size": 9773,
+      "sha256": "4febdb5fa136452759fa40edaad2b99701d2e2fca5c12104d0e35310c1715881"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
+      "size": 17620,
+      "sha256": "5d0b203afd9260b0fe2634ee36d1be0996bf33c30845c91dbae4f285f8266ab3"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
+      "size": 33311,
+      "sha256": "239be07720bfd3e0cb3762c3df8959bcb6e6d60e5fa0ba84f3eefcf605b59142"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
+      "size": 60964,
+      "sha256": "284ee4770a1c39718e5015607ae2d78b319b2abf55fd6740ed197e2d26110c28"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
+      "size": 57864,
+      "sha256": "2cae1ac4b52f697d32be6876f8d346122169323d10c6c37ccd83f3ff0aefb9e8"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
+      "size": 110178,
+      "sha256": "924aa6fd43c165fa5140a1bb523b08c2bdd6af4d25823228de28c4d9922e48a7"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
+      "size": 48912,
+      "sha256": "298383743d2c4308b80c08ab9e086038d459a8b6571f3b8170b529cf7be5cb19"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
+      "size": 84858,
+      "sha256": "4c047ab6e33ac897d770f5be2e2b00cdc533c4f018fffeefbcb144f22ed60f50"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
+      "size": 10389,
+      "sha256": "43be81552f5e5d5c022420ffce6e04b38102bb8e2402db56ad1205115e37e70e"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
+      "size": 16402,
+      "sha256": "a9716b0da4d92084adbd319fed9a148620ff49b886cea55d1dac9870337d789c"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
+      "size": 25242,
+      "sha256": "dcf6af4b031453dcbb260616142967dede3e3f6a5ea3f8c6cf6b26672701ca8c"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
+      "size": 41602,
+      "sha256": "8125239d0695ad7d945c08b4a7701424d001ce7cc42d952bd6d6aa4d292e508f"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
+      "size": 45139,
+      "sha256": "0e578776be53dfe3bc449f3b5808c2d898e1058814ca8f6ed0791a2132d21f8c"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
+      "size": 74118,
+      "sha256": "9483411b0922ae00f86da6e184e75768c9b0768c51c5860d935c92c70fcba165"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
+      "size": 10398,
+      "sha256": "e83dd50de9ca2598283c0b52fad6ded52e80466b8cdd03f56a1577b900b1d51e"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
+      "size": 19066,
+      "sha256": "1a8665691dd68d400877c88f0187beb93e4ab83a4394df8a004f0d37a4c4a927"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
+      "size": 26280,
+      "sha256": "62d712afbe170ccb851e4e3a8f5fec28849953d2c391c25b47f0179fbb56e8bc"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
+      "size": 45764,
+      "sha256": "482cb4c7e16b4030d1a75da30ef96d4820d019fa6c127b790aa77b740d638827"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
+      "size": 40826,
+      "sha256": "f7230be328a6568314a3d21d0757f71253bb4b38fe3e6ea103324e577ca5b273"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
+      "size": 70546,
+      "sha256": "76dc29fe31c2e13b493ecdca5bbaddfa1b12447ca469c0f902bfb839b9432c9d"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
+      "size": 10538,
+      "sha256": "93cb10eddc0eb7a6e736b414e97a0da7c34dd15e0aad51bb06071bbbfc8c8cb7"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
+      "size": 18962,
+      "sha256": "12250a1a6aceac8c85bdae738dc82231685ded7b9849b941af39647e56a06f27"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
+      "size": 27587,
+      "sha256": "81d8185a8f5555dee854875111295694e6ab2530ed5f190d91bacf61dafa65dc"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
+      "size": 49394,
+      "sha256": "fb8372dc32d01565cbfc4711f72cef0d9fe716ec22c65e71478e25b9be8a43bb"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
+      "size": 45297,
+      "sha256": "037fe7dcf3cdf31872c9cded5730c1eb20ea7d5be39a17b24b63923d32ccf805"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
+      "size": 85102,
+      "sha256": "bc9da2ebb815ec0e8a2c356a24249bc23b7cc81ce353c3835dbe4a5da55554aa"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/index.html",
+      "size": 4721,
+      "sha256": "45cf6caf8acdbfd0e3f62ef3dbceb1b59c75054fbf97f1fa5648574dd0f96bb7"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/kvkk.html",
+      "size": 4362,
+      "sha256": "c81c330e9a93db8dd6d98bfd19af1e82c63d1a9efa5bd32a5103f219cf5dca66"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/robots.txt",
+      "size": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/sitemap.xml",
+      "size": 109,
+      "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
+    },
+    {
+      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-CL0z3a0G.js",
+      "size": 350148,
+      "sha256": "2c53a6a2a7a7b2796f15dbc1857ec3a55449357d55106f7605321be3efa4f573"
+    },
+    {
+      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/mark-05-O_IZbEAV.webp",
@@ -2878,6 +2903,11 @@
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/brand/pilates/og-380816a0d8fb83ed2b64.jpg",
+      "size": 206873,
+      "sha256": "2aef371b2084d2f5900e311375d55d475666415232c88fdb0438850cddaa2c33"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/brand/pilates/og-reformer-05.jpg",
@@ -3386,8 +3416,8 @@
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/index.html",
-      "size": 4655,
-      "sha256": "f59688bc10f725c6c37a4ae92e805facfa78db81000dbbdb8fd53491592f7aab"
+      "size": 4641,
+      "sha256": "ce34c327f92087d86f33457b09dec9f3cf8f41deadac4460445426e5edbf6c7e"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/kvkk.html",
@@ -3405,14 +3435,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-CkdPhJhd.js",
+      "size": 350248,
+      "sha256": "3144323c86994292abb3ef6a85d0b5f7aa65cce43ae9c11a87ade185934c270a"
     },
     {
-      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-Dze3MmcF.js",
-      "size": 350456,
-      "sha256": "c6431274c92c49a8f83aa3f080461effd4e85e6f432f7e6198346877d94898f6"
+      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/mark-05-O_IZbEAV.webp",
@@ -3433,6 +3463,11 @@
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/brand/pilates/og-575600690cc27d1eebe2.jpg",
+      "size": 202952,
+      "sha256": "f42d4464d820a9ed7b67a7a8046f525224944ec367d9ea77178fc0bd47559635"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/brand/pilates/og-reformer-05.jpg",
@@ -3941,8 +3976,8 @@
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/index.html",
-      "size": 4773,
-      "sha256": "3ad464422e9b30be2de6c5a0473fd5cddafa38ef7be46faf616af40636ef265b"
+      "size": 4755,
+      "sha256": "cfac48b083b43b15aa906dab5200f868f5a77791b28fc86e24a047b7e8ac72a8"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/kvkk.html",
@@ -3960,14 +3995,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-CIGt4qgA.js",
-      "size": 350407,
-      "sha256": "11a98a437e19d82581f6906defc1af9f19356c734b797686cf745bdc702d2a19"
+      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-Bme7wT_C.js",
+      "size": 350199,
+      "sha256": "b500df6b1e92283fc1710d5af5e8cbacffc551084fa1f882b7679cdcdfc6c630"
     },
     {
-      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/mark-05-O_IZbEAV.webp",
@@ -3988,6 +4023,11 @@
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/brand/pilates/og-68d4cd46d6b49b6b8313.jpg",
+      "size": 212989,
+      "sha256": "8239e6663bcb3a364e1e6b0f160e7bd8b69cab0eee3d9c7c266d3ecf8193f47b"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/brand/pilates/og-reformer-05.jpg",
@@ -4496,8 +4536,8 @@
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/index.html",
-      "size": 4721,
-      "sha256": "5677bac6e233481f5c9821d006612fc9f1496797c5e62b6229aff581f496ce5b"
+      "size": 4709,
+      "sha256": "b3aab06fabbb10b251ac9604bd8926860ce88ff7af8be6b455b01fc2cde7e83a"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/kvkk.html",
@@ -4515,14 +4555,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-CcJJAF-n.js",
-      "size": 350399,
-      "sha256": "ee9f439a1e798e6cdf61eb4cca5902199062db8d5708037f38614f2769166246"
+      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-c5sJhT9S.js",
+      "size": 350191,
+      "sha256": "01c99d32c28a35882d025ea2c3770ba965468475e0077ba9c1900804c108a63b"
     },
     {
-      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/mark-05-O_IZbEAV.webp",
@@ -4543,6 +4583,11 @@
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/brand/pilates/og-b3e4b9e46c2407bd7bd5.jpg",
+      "size": 213102,
+      "sha256": "a0dc9e8d7dbd9584566624b41755fdfdc9bd20000b5ffeec45435b02aebf1824"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/brand/pilates/og-reformer-05.jpg",
@@ -5051,8 +5096,8 @@
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/index.html",
-      "size": 4733,
-      "sha256": "07e6065c249ac15fcfe95491b0f2ed4eb7405cd8d2e96e51aa5e3976e48f35ae"
+      "size": 4725,
+      "sha256": "85e8b8968d67f30102e2144154e6a69a5f30bd30227436875c6873355fe99a60"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/kvkk.html",
@@ -5070,14 +5115,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-BsIA1mEM.js",
-      "size": 350358,
-      "sha256": "7a212c7fda765938cb8daedab46d31d75e020afd9f9431801ea81f81cdf52fc9"
+      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-BkePmzWZ.js",
+      "size": 350150,
+      "sha256": "f87ebb97796df9da09dd069b5d5a2558c00ecb177c6b5ae5f3b54e7026ac4f92"
     },
     {
-      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-DYfCpBp1.css",
-      "size": 56936,
-      "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-D0WjkU5k.css",
+      "size": 57106,
+      "sha256": "bf064a9e6d0ac8465757231a7db7559f6ffb15f3c860cedaef4b412b067f0b4f"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/mark-05-O_IZbEAV.webp",
@@ -5098,6 +5143,11 @@
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/brand/pilates/favicon-05.svg",
       "size": 21307,
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/brand/pilates/og-36cdb783e60f612c1463.jpg",
+      "size": 202510,
+      "sha256": "d9f3809153517a0768c2b32ffb16db8b7e0d9b32bddd24135a23455198c69bf3"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/brand/pilates/og-reformer-05.jpg",
@@ -5606,8 +5656,8 @@
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/index.html",
-      "size": 4630,
-      "sha256": "98f6a331c37e44d06ed8297887fc98d4f8d91774c4236a766368e74d69ce2236"
+      "size": 4610,
+      "sha256": "deb28c3cf4e5c009cf18fa00d50ca74f87ac8f4f16eb4f4b75a5cdb96c5bdcf2"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/kvkk.html",
