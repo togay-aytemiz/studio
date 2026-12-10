@@ -1,0 +1,38 @@
+# WE-20261210-demo-acilis-yukleme
+
+- **Kapsam** · Studio hosting ve Şablon-Website/Pilates açılışı.
+- **Talep ve katkı** · Kullanıcı demo açılırken3–5sn düz yazı gördüğünü, yükleme görünümü istediğini belirtti. Yazıyı “Redirecting…” olarak netleştirdi; son düzeltmesinde yalnız Google Sheets üzerinden tıklayınca çıktığını söyledi (WhatsApp değil).
+- **Kaynaklar** · [Önceki demo/OG kaydı](WE-20261210-pilates-og-whatsapp-test.md); kaynak verticals/pilates/index.html, src/main.tsx, src/App.tsx ve Studio netlify/edge-functions/lib/local-demos.ts.
+- **İlk bulgular** · Doğrudan HTTPS Harmoni adresi HTTP200, root boş; uygulamada Redirecting metni yok. HTTPS eğik çizgisiz308 yanıtının gövdesi boş. Kontrolcü HTTP adresinin Netlify301 gövdesinde kullanıcının tarifine uyan Redirecting to https://… metnini buldu; gerçek Sheets tıklama yolu henüz doğrulanmadı. Koordinatör CUA doğrudan HTTPS açılışında tam site gördü.
+- **İş bölümü** · Chief: koordinatör gerçek tıklama/yayın/entegrasyon; pilates_og site yanıtından sonraki loading uygulaması; kapsam_kontrol bağımsız kök neden ve kabul kontrolü. Goal açık, kaynak dışı kişisel değişiklikler korunuyor.
+- **Durum ve kalanlar** · Devam ediyor. Gerçek Sheets linkini gözle, site loading/error/reduced-motion/mobil kontrollerini tamamla; yalnız yetkili alanı yayınla. Dış yönlendirme yazısı ile site yüklemesini aynı sorun olarak sunma. WhatsApp gönderimi yok.
+- **Süre** · Bilinmiyor.
+
+## Gerçek tıklamada kök neden
+
+- **Doğrulama** · CUA ile ana tablodaki F25 seçildi; bağlantı kartı gerçek HTTPS ve son eğik çizgili Harmoni adresini gösterdi. Karttaki link tıklandıktan hemen sonra yeni sekme809938502 `Redirecting` başlığıyla `https://www.google.com/url` adresindeydi (hedef canonical HTTPSdemo, `source=editors`). Sonraki DOM ve URL aynı Harmoni demosuna geçti. Böylece kullanıcının son “yalnız Sheets” düzeltmesi gerçek akışla doğrulandı.
+- **Sonuç/karar** · HTTP301 bulgusu kullanıcının gerçek nedeni değildir. Ara sayfa Google tarafından gösteriliyor; kendi sitemizin HTML/CSS'i oraya uygulanamaz. Tablodaki URL'ler doğru; hücreler veya Netlify routing bu gerekçeyle değiştirilmez. Kullanıcıya bu sınır açıklandı. Ayrı olarak istenen site içi profesyonel açılış durumu hazırlanıyor; sabit bekleme eklenmeyecek.
+- **Kapsam** · Sheet yalnız okunup F25 seçildi; veri, filtre, gönderim alanı veya WhatsApp mesajı değiştirilmedi. Geçici doğrulama sekmeleri teslim çıktısı değil.
+
+## Uygulama ve yayın izolasyonu
+
+- **Bulgu** · Kaynakta eşzamanlı başka çalışmanın DemoBar/tema seçici düzenlemeleri görüldü (App/Header/index.css/README/şablon dokümanı). Bu görevin kapsamı değiller; bu tur bunlar commit veya yayına dahil edilmeyecek.
+- **Hazırlık** · `codex/pilates-boot` dalında `/Users/togay/.codex/worktrees/pilates-boot/agens-local` izole checkout açıldı ve sohbete eklendi. Yalnız bu işin dar dosyaları kopyalanıp test/build edilecek. Mevcut hosting checkout ana dala FF ile güncellendi, diğer kayıtlar korundu.
+- **Yayın koruması** · Mevcut Netlify üretim6b1a9e32fd686d95de5ee8d8 hazır;1236dosya manifesti alındı. Hosting dist içindeki demo dışı tüm statik dosyalar mevcut üretim SHA1 değerleriyle eşleşiyor. Ana sitenin4HTML yanıtı mevcut üretimden korunup SHA256 baz çizgisi kaydedildi. Geçici QA sunucusu yalnız127.0.0.1:4352; gecikme/hata senaryoları üretim koduna eklenmiyor.
+- **Durum** · Uygulayıcı kaynak loading durumunu hazırlıyor; bağımsız inceleme, izole build/mobil ve hata QA, yayın kabulü bekliyor.
+
+## Kaynak ve ilk QA kabulü
+
+- **Değişiklik** · Kaynakta7dar dosya: index.html/vite.config.ts/main.tsx, HeroAndTrust tek data işareti ve boot.ts/boot.test.ts/boot-build.test.ts. Gerçek ad ve mevcut amblem inlineHTML; root inert/aria-hidden. React commit+yerelCSS+hero load/error/decode hazırda açılır; font/galeri/harita veya yapayminimumsüre beklenmez.15sn bağımsız recovery ve noscript/reducedmotion var.
+- **Doğrulama** · İzole checkout50/50JS test,TypeScriptlint,10demo build,8helper test+10demo çıktı kontrolleri geçti. Son7dosya agentçıktısıyla byteeşit. Bağımsız kaynak incelemesi somutP1/P2 bulmadı.
+- **Görsel QA** · CUA gerçek tarayıcıda12snJSgecikmesiyle masaüstü ve375px loading görüldü: mevcut logo,HarmoniPilatesStudio,yüklemeçizgisi; yataytaşma yok. Sonraki kontrolde loader kaldırılmış, rootbusytemiz, header+hero hazır. MobilmenüEscape,kapat ve bölümlinkiyle kapanıyor; kaydırmakiliditemiz, sayfaDerslerbölümüne kaydı. Hedef aside.locator.press focusableolmaması nedeniyle başarısızolunca mevcutkapatbutonundanEscapekontrolüyapıldı, uygulamahatasıdeğil.
+- **Detektör sınırı** · Tek mekanik tarama2stiluyarısıverdi: mevcutonaylıkrempalet ve yüklemeçizgisinimarqueesanması. Palet mevcutkimlikten, çizgi içeriğisaklayanmarqueedeğilindeterminategösterge;reducedmotiondestekli.Bunlarbilinçlikorundu.
+- **Durum** · JSblokaj/hata durumunun gerçek tarayıcı kabulü ve canlı yayın kaldı. GoogleSheetsyönlendirmesideğişmedi.
+
+## Hata QA ve yayın öncesi kabul
+
+- **Gerçek hata testi** · QA sunucusunda JS dosyası503 ile engellendi. CUA15snsonrası açıklayıcı hata ve klavyeden erişilen Yenidenyükle bağlantısını gösterdi; animasyon kalktı, rootinert+aria-hidden korundu. Bekleme locator'ı tam15sngeçiş sınırında timeoutoldu; sonraki gerçek DOM/görsel kurtarma durumunu doğruladı. Ardından tüm optimizegörseller404 yapıldı ve klavyedenEnter ile yenidenyükle denendi:siteaçıldı, loaderkalktı, hero mevcutmetinfallbackinigösterdi, rootbusytemiz. Bozukfotoğraf açılışı kilitlemiyor.
+- **Hosting kabulü** · İzole10demo paketi1123allowlistdosyasıyla hosting checkout'a alındı. Yerelhostkontrolü1123hash,noindex,metadata,hostizolasyonu,404/405/HEAD,PrettyURLveeksikoutput503 senaryolarıyla geçti. DemoBar/tema seçici ve diğerçalışmalar yayına dahil değil.
+- **Durum** · Kaynak/Git teslimi ve yalnız yeni demo paketi için canlı Netlifyyayını hazırlanıyor. DışGoogle yönlendirmesisınırı korunuyor, WhatsAppmesajıyok.
+
+- **Git kaynak teslimi** · Scoped boot değişikliği186a66b commit'iyle kaydedildi. Kaynakta eşzamanlı8703052tema seçici commit'i görüldüğündenFF birleşme yapılamadı; bu işin sahipli7dosyası izolecommitile byteeşit kontrol+yedek sonrası yerel tekrarlar temizlendi ve normal merge ile her iki katkı korundu. Tema seçici kodunu bu turun yayın paketi içermiyor; payloadizole6df58cb+186a66b'den üretildi.
