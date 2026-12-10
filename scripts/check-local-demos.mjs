@@ -43,7 +43,7 @@ try {
     const html = await response.text();
     assert.equal(response.status, 200);
     assert.ok(html.includes(`content="${origin}/pilates/${slug}/"`));
-    assert.ok(html.includes(`${origin}/pilates/${slug}/brand/pilates/og-reformer.jpg`));
+    assert.ok(html.includes(`${origin}/pilates/${slug}/brand/pilates/og-reformer-05.jpg`));
     assert.ok(!html.includes('canonical" href="https://www.agensstudio.com'));
     const redirect = await invoke(`${origin}/pilates/${slug}?from=test`);
     assert.equal(redirect.status, 308);

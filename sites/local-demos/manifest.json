@@ -75,9 +75,9 @@
       "sha256": "8e9527ca07aedb38f00755ac87b2bfa5cbf51a759aae7314bae0f4bf2a7d2f11"
     },
     {
-      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-Bc7u9Zlh.js",
-      "size": 350380,
-      "sha256": "f7067c87922888e88b256e1e417b93bd475d762b68dea252c53b4cb7801d6a49"
+      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-CJXrUbkO.js",
+      "size": 350405,
+      "sha256": "59503b0042aa8b5c7963c2437c2a23386ba7ec25af4da0153bf2693fe796d115"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-DYfCpBp1.css",
@@ -105,14 +105,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -606,8 +611,8 @@
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/index.html",
-      "size": 4697,
-      "sha256": "53b20d9492572de96f71f1532fcb0e02fd8a40d7cd68e3305ab404e7ac8127c4"
+      "size": 4747,
+      "sha256": "9773608725f6132ed823c2354bcdf9ca11376de8618895093b9a283a98182e5a"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/kvkk.html",
@@ -625,14 +630,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
+      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-DU3I9DBs.js",
+      "size": 350422,
+      "sha256": "473d4cdf5c5760ae4f191b3327ccf54ccadcde3fbc7277060324715f4063026a"
+    },
+    {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-DYfCpBp1.css",
       "size": 56936,
       "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
-    },
-    {
-      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/index-vDpDIdt5.js",
-      "size": 350397,
-      "sha256": "fe42bbe3733c8e59cd6d45e1598d3578312b5ef187879c411d99a9533d1c55d8"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/assets/mark-05-O_IZbEAV.webp",
@@ -655,14 +660,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -1156,8 +1166,8 @@
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/index.html",
-      "size": 4712,
-      "sha256": "1c98e5b23eb5d35bd4a6912a3db4a97930d3907e00d045d19095f0c83f394a67"
+      "size": 4762,
+      "sha256": "6ea3691d07192a0320ea27b9d6620ce2dcf43faae58e434771e358399937ae21"
     },
     {
       "path": "/pilates/basel-pilates-studio-etlik-kecioren-6017919dfa/kvkk.html",
@@ -1175,14 +1185,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/assets/index-BxTysaTz.js",
-      "size": 350716,
-      "sha256": "6874a6e2ab1e15f0b6386d46919b786ef48aee4481c54a279b65d9533439c7f3"
-    },
-    {
       "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/assets/index-DYfCpBp1.css",
       "size": 56936,
       "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+    },
+    {
+      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/assets/index-t1vK-FDH.js",
+      "size": 350741,
+      "sha256": "8c034c8c1fca284bb2fccd5fe56459c762c3c6b0dabdea1c627556f4adfb4227"
     },
     {
       "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/assets/mark-05-O_IZbEAV.webp",
@@ -1205,14 +1215,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -1706,8 +1721,8 @@
     },
     {
       "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/index.html",
-      "size": 5267,
-      "sha256": "16ad627e2d3f318915739a763ce293b923d188192809c243959ee83cc5835511"
+      "size": 5317,
+      "sha256": "3a6c6f9655a9ed796f552289e62d085d85fd0d250b1e8a20911ca45e97035474"
     },
     {
       "path": "/pilates/fizyoterapist-feyza-nur-aktas-bersu-kolcuk-kecioren-8307948771/kvkk.html",
@@ -1725,9 +1740,9 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/assets/index-0ELcEnCh.js",
-      "size": 350762,
-      "sha256": "c25b5d88fd56eedb82cf2eaa72e3d109492e284f6177a080c12b15c6635d8ecf"
+      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/assets/index-C29K8tRq.js",
+      "size": 350787,
+      "sha256": "fd5a867be92c9dffe97228e56e5630b2fb6e80b787c0dd0692b0c4a6f3692f46"
     },
     {
       "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/assets/index-DYfCpBp1.css",
@@ -1755,14 +1770,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -2256,8 +2276,8 @@
     },
     {
       "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/index.html",
-      "size": 5374,
-      "sha256": "b9a953c3eebaa1cd90086467d93ec97de6ca064546367c08afa3365308d4afb4"
+      "size": 5424,
+      "sha256": "4cb100c7adddc38b35c74cee85ed69cbc3f6df2b8c4e3d5762b4926a1f72ca0d"
     },
     {
       "path": "/pilates/fizyoterapist-m-efe-daban-fizyoterapist-yagmur-cilingir-etimesgut-b547873e43/kvkk.html",
@@ -2275,14 +2295,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-DKRdFhT6.js",
-      "size": 350383,
-      "sha256": "2e28523e563ad2b1c3abda8f006374016e42b6d1e027edfd353cc9bc8b58659a"
-    },
-    {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-DYfCpBp1.css",
       "size": 56936,
       "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+    },
+    {
+      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-HkVR60NB.js",
+      "size": 350408,
+      "sha256": "2a7c953eec714e6f68710bbabf6dc7deb6dc5baba62b4a4c64c3d5c4a75d8ea1"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/mark-05-O_IZbEAV.webp",
@@ -2305,14 +2325,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -2806,8 +2831,8 @@
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/index.html",
-      "size": 4688,
-      "sha256": "9a5cffe8d0c8c1cf58f3854f89fc939a28dad739db9bb8d30cc40d7e3fa45db6"
+      "size": 4738,
+      "sha256": "49a6462483b33000a9aea2c01118e87a3974fd09f1e922de087ca13cd5ce7841"
     },
     {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/kvkk.html",
@@ -2825,9 +2850,9 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-BzArONNG.js",
-      "size": 350331,
-      "sha256": "3f446343baaa1ba26dc7fde3c9e5563b194a39b5424bf3bbc4cf04f148811168"
+      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-Df9M5_RD.js",
+      "size": 350356,
+      "sha256": "401a25823eda52eb10414cb59f391cbcf1bc9b3ccbb6b85391f7988849a77ac3"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/assets/index-DYfCpBp1.css",
@@ -2855,14 +2880,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -3356,8 +3386,8 @@
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/index.html",
-      "size": 4605,
-      "sha256": "85a63b03f184f19c9e5602494a2b28dd982f678595319a4f1683edd69964afef"
+      "size": 4655,
+      "sha256": "f59688bc10f725c6c37a4ae92e805facfa78db81000dbbdb8fd53491592f7aab"
     },
     {
       "path": "/pilates/peony-pilates-studio-cankaya-1879e2d43b/kvkk.html",
@@ -3375,14 +3405,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-DjJv2NKz.js",
-      "size": 350431,
-      "sha256": "077abad39f564cacb19cc276fd18f99f62655868e900d494e0df61e796671906"
-    },
-    {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-DYfCpBp1.css",
       "size": 56936,
       "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
+    },
+    {
+      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/index-Dze3MmcF.js",
+      "size": 350456,
+      "sha256": "c6431274c92c49a8f83aa3f080461effd4e85e6f432f7e6198346877d94898f6"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/assets/mark-05-O_IZbEAV.webp",
@@ -3405,14 +3435,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -3906,8 +3941,8 @@
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/index.html",
-      "size": 4723,
-      "sha256": "20a0d13cd2aea5eb249ce79dbb30027e1a0259de61fb01ab87359dbb1062cb66"
+      "size": 4773,
+      "sha256": "3ad464422e9b30be2de6c5a0473fd5cddafa38ef7be46faf616af40636ef265b"
     },
     {
       "path": "/pilates/pia-pilates-studyo-altindag-1bd164303a/kvkk.html",
@@ -3925,9 +3960,9 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-Dr6qV4pr.js",
-      "size": 350382,
-      "sha256": "881dbdd455b7a8bcbe6de33a360ebdfc30a53b35c5ad5a775a2995600fbfd371"
+      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-CIGt4qgA.js",
+      "size": 350407,
+      "sha256": "11a98a437e19d82581f6906defc1af9f19356c734b797686cf745bdc702d2a19"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/assets/index-DYfCpBp1.css",
@@ -3955,14 +3990,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -4456,8 +4496,8 @@
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/index.html",
-      "size": 4671,
-      "sha256": "6088a5729cc068f59a3c65b587610c90bda387b3b63209e239b08e344b0f8fbe"
+      "size": 4721,
+      "sha256": "5677bac6e233481f5c9821d006612fc9f1496797c5e62b6229aff581f496ce5b"
     },
     {
       "path": "/pilates/reviva-pilates-studio-golbasi-7a6701769d/kvkk.html",
@@ -4475,14 +4515,14 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
+      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-CcJJAF-n.js",
+      "size": 350399,
+      "sha256": "ee9f439a1e798e6cdf61eb4cca5902199062db8d5708037f38614f2769166246"
+    },
+    {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-DYfCpBp1.css",
       "size": 56936,
       "sha256": "871df824e143aa8454e23d98ac6f816da71feb7df973f5699d8ef881e024f19f"
-    },
-    {
-      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/index-U8mPWDCy.js",
-      "size": 350374,
-      "sha256": "0f44f707571d0e2c56ce31513e61bc4d3a222c5801684e40aa787f2153c15d9a"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/assets/mark-05-O_IZbEAV.webp",
@@ -4505,14 +4545,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -5006,8 +5051,8 @@
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/index.html",
-      "size": 4683,
-      "sha256": "34723b927d8e429a715233f1fc69be443f246f595422e7641a7bea055d7bf39a"
+      "size": 4733,
+      "sha256": "07e6065c249ac15fcfe95491b0f2ed4eb7405cd8d2e96e51aa5e3976e48f35ae"
     },
     {
       "path": "/pilates/si-belle-pilates-studyosu-mamak-34bbfedd71/kvkk.html",
@@ -5025,9 +5070,9 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
-      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-BN0yhBbf.js",
-      "size": 350333,
-      "sha256": "b03d2bcb3fe626d6fa0d3080290047697ca470a881634eb693535c102b6b0c58"
+      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-BsIA1mEM.js",
+      "size": 350358,
+      "sha256": "7a212c7fda765938cb8daedab46d31d75e020afd9f9431801ea81f81cdf52fc9"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/assets/index-DYfCpBp1.css",
@@ -5055,14 +5100,19 @@
       "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
     },
     {
+      "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/brand/pilates/og-reformer.jpg",
       "size": 123830,
       "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/images/CREDITS.md",
-      "size": 3453,
-      "sha256": "0a267c7a8d4ddcb1710c35f5c9f445bb4aded34de6c485658012b2a8e9617f99"
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
@@ -5556,8 +5606,8 @@
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/index.html",
-      "size": 4580,
-      "sha256": "3aebdb0eae259e5cf8a595548d267133344234eb6cbabe82d111aeaf63bf19d2"
+      "size": 4630,
+      "sha256": "98f6a331c37e44d06ed8297887fc98d4f8d91774c4236a766368e74d69ce2236"
     },
     {
       "path": "/pilates/zg-pilates-studio-cankaya-a869eea03e/kvkk.html",

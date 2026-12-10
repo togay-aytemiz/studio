@@ -27,3 +27,5 @@ Tam üretim prompt'u:
 # Pilates paylaşım görseli
 
 `../brand/pilates/og-reformer.jpg`: 2026-12-10 tarihinde kullanıcı tarafından onaylanan yerleşik Imagegen çıktısının 1200 × 630 JPEG web sürümü. Özgün çıktı ve eksiksiz prompt `design/proposals/README.md` ve `design/proposals/pilates-og-v1.png` içinde saklanır. Yalnız Pilates dikeyinde kullanılır.
+
+`../brand/pilates/og-reformer-05.jpg`: aynı kompozisyonun kullanıcının talebiyle eski kalp yerine onaylı 05 hareket amblemini kullanan güncel Imagegen düzenlemesi. Web için 1200 × 630 JPEG'e dönüştürüldü. Özgün çıktı `design/proposals/pilates-og-05.png`, tam düzenleme prompt'u `design/proposals/README.md` içinde korunur. Amblem kaynağı repo kökündeki `assets/brand/movement-mark/mark-05.png` dosyasıdır. Yalnız Pilates dikeyinde kullanılır.
