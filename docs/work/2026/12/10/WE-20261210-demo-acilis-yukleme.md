@@ -58,3 +58,5 @@
 
 - **Minimumsüre kabulü** · İzolekaynakta TypeScriptlint ve50/50testgeçti,10demo yeniden üretildi;hostkontrolü1123hash/routing/noindexiçin geçti. CUAgerçektarayıcıda yalnızyerelQAHTML'sine eklenengeçicizamanölçerlegörünmesüresi1.501,4msölçüldü. JS2.000msgeciktirilince2.089,3msölçüldü (3,5sn olmadı), yanimimumgerçekyüklemeyleparalel. Ölçerüretimpaketinde yok.
 - **Kaynakteslimi** · d934199iki-dosyadeğişikliği main'e kaydedilip pushlandı. Üretimbazçizgisi6b1aa41d17167099fb290e24aynı,4agencyHTMLkorundu;yalnızizoleboottabanındakigüncel10demopayload'ıyayınlanıyor. Diğerçalışmanıntemaseçicisikapsamadahilolmadı.
+
+- **Canlı minimumsüre sonucu** · Netlify6b1aa63fec68c824ab2e442a yayında. CUAcanlıHarmoni açılışında ilkdurumloading/gerçekişletmeadı, ardındanhazır+loaderfalse görüldü. Değişen20canlıHTML/JSdosyası manifestSHA256ile aynı;4agencyHTMLöncekiüretimle aynı. Kaynakd934199,hosting98eec38;herikisiilgiliuzakdala pushlandı. QAölçerizolelocalhost'takaldı,QAservervegeçicisekmeler kapatıldı. Minimum1,5sntercihigerçekyüklemeyleparaleluygulandı;tamamlandı,kalan işyok. WhatsAppgönderimiyok.
