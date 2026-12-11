@@ -195,3 +195,64 @@
 - Local güncel canonical snapshot/import aynı SHA ile690kayıt/565taslak/562cep olarak eşitlendi. 690normalized publicveri0fark;rawyalnız31takipalanı;690catalog/565generatedsourcehashmetadatafinalsnapshotileaynı. README35yayında25totalsent/seçki15sent10unsent. Sayıdanbağımsızprotokolifadesi/pointergüncel.13importertestiveikidiffcheckPASS;build/yayın gerekmedi ve yapılmadı.
 - Automationtoml bağımsızACTIVE/COUNT1/18Aralık14:00/currentchat/noexternalmessage/noSheetwrite doğrulandı. Sononmesaj9Teslimedildi/StepGönderildi;Okundu/gerçekfiyattalebi/ödeme iddiası yok. Kullanıcıdan yeni talimat gelmeden kalan10'a gönderim yapılmaz. İş tamam;yalnızkapsamdakiGitkayıtlarınınkapanışı sürüyor. Süre: kullanıcıya aitfiilisüre bilinmiyor.
 - Bağımsız kaynak/JSON/protokol/otomasyon sonGO: maddi açık yok. Local scopedcommit `bd46c0c` origin/main'e pushlandı; publicverideğişmeyen570metadata/kayıtdosyası. İlgisiz AGENTSveuntrackedlerkorundu. Studioyalnızprotokol/seçki/buişkaydını commitler;[skip netlify]ilegereksizyayın tetiklenmez. Kalan operasyon işi yok;bundansonrakimüşterimesajı yeni açık talimata bağlıdır.
+
+## Son kalan on işletme için yeni gönderim talimatı
+
+- Kullanıcı kalan10'a ilk mesaj gönderilmesini ve her gönderim sonrası kontrolü açıkça istedi. Chief koordinasyonu: root tek WhatsApp/Sheet yazıcısı, bagimsiz_kontrol salt okunur kabulcü; kaynak senkronu sonra bes_demo'ya devredilecek. Önceki25gerçek işletme gönderimi tekrarlanmaz, PDF/takip/ek mesaj yok.
+- FreshSheet1a11f7a1-2655-4b77-b712-54e57cfe1127.xlsx:690kayıt/25sent537unsent128pas. Seçkiorders16–25= C&H,DGM,Mega,Elifİlhan,Merifiz,SRP,Fly,SihirliÇember,TakeCare,Lock;Yayında/kendiHTTPS/unsent/IJboş doğrulandı. Telefon alanı C/Telefon;U/Cep(WhatsApp) bir Evet uygunluk alanıdır,alıcıtelefonuolarakkullanılmaz. Hedefler /tmp/agens-last10-send/selected.json. Henüz yeni gönderim yok; bağımsız GO ve sıralı ön/son kontrollerle ilerlenir.
+
+### Son grubun 1/10 gönderimi — C&H
+
+- Bağımsız başlangıç GO: on hedef kendi kimliği/telefonu/URL'siyle tekil ve önceki25 dışında. C&H tam905515110664 aramasından açıldı, C&H başlığı/telefonlu composer ve insan mesajı olmayan geçmiş görüldü. Meta bilgilendirmeleri müşteri yanıtı sayılmadı. Gerçek C&H OG görsel+başlık sonrası 14:05 İstanbul tek gönderim; gerçek balonda Teslim edildi.
+- Aynı tam canonical URL yeniden açıldı: C&H başlığı/YukarıDikmen638No11/A tam adres/loading=false/tekWA905515110664. Kendi Maps C&H adı/tam adres/05515110664 aynı. AL58 slug ve hedef hücre kontrolüyle yalnızG58/I58/M58 hemen kaydedildi;18Aralık14:05/10Ocak14:05 pencereleri. Snapshotee832374-25b0-4304-9f26-1ec19c9ff7c1.xlsx;kalan9.
+
+### Son grubun 2/10 gönderimi — DGM
+
+- DGM tam905315157384 araması/doğru başlık/composer/boş insan geçmişi;gerçekDGM OGbaşlık+görsel sonrası14:06 İstanbul tek gönderim. Gerçek balon Gönderildi;teslim/okunma varsayılmadı. Aynı tam canonicalURL DGMbaşlık/CevizlidereCeyhunAtufKansu153D17adres/loading=false/tekWA905315157384. Kendi Maps aynı ad/tamadres/05315157384. AL59slugveherhücreadreskontrolüyleyalnızG59/I59/M59hemenişlendi;18Aralık14:06/10Ocak14:06. Snapshot3de3d018-9cf9-488a-a042-64cfa9223ecd.xlsx;kalan8.
+
+### Son grubun 3/10 gönderimi — Mega
+
+- Tam905456166045arama/doğru alıcı/boş insan geçmişi ve Mega OGkartı sonrası14:08İstanbul tek mesaj;Teslimedildi. Gönderilen aynı tam URL Mega başlık/Demetgül422No17/B1-21 tamadres/loading=false/tekWA905456166045;kendi Maps aynı ad/adres/05456166045. AL60slugveherhedefhücrekontrolüyleG60/I60/M60hemenkayıt;18Aralık14:08/10Ocak14:08. Snapshotc38e9bd3-fd30-4777-b81a-3ec28438ef1d.xlsx;kalan7. İlk2bağımsızaraPASS:6GIM/16formül/hata0/diğerkayıtlaraynı.
+
+### Son grubun 4/10 gönderimi — Elif İlhan
+
+- Tam905396071939arama/doğru alıcı/boş insan geçmişi ve Elifİlhan OGgörsel+Altındağbaşlık sonrası14:09İstanbul tek gönderim;gerçekGönderildi. Aynı tam URL Elifİlhanbaşlığı/GüneşevlerMehmetAkifErsoy7/A adres/loading=false/tekWA905396071939;kendi Maps aynı ad/tamadres/05396071939. AL62slug/hedefhücrekontrolüyleyalnızG62/I62/M62hemenkaydedildi;18Aralık14:09/10Ocak14:09. Snapshotb826fe27-8732-46a8-a720-c2791f2b46b4.xlsx;kalan6.
+
+### Son grubun 5/10 gönderimi — Merifiz
+
+- Tam905521302303arama/Merifizbaşlık/telefonlucomposer/boşinsangeçmişi ve gerçekMerifizOGkartı ardından14:10İstanbultekSend;Teslimedildi. AynıtamURLMerifizbaşlığı/Taşapınar2901No04/12tamadres/loading=false/tekWA905521302303;kendiMapsaynıad/tamadres/05521302303. AL63slugveherhedefhücre teyidiyleG63/I63/M63hemenyazıldı;18Aralık14:10/10Ocak14:10.
+- Aynısohbette14:10gerçekgelen“Merifiz ile iletişime geçtiğiniz için teşekkürler! Size nasıl yardımcı olabiliriz?”M63/J63kaydedildi. Standartkarşılama;otomatikliğikesiniddiaedilmedi,fiyattalebi/satınalma sayılmadı,karşımesajgönderilmedi. SonSnapshot4569e0d0-9080-4813-94af-ec3c154e7ec0.xlsx;kalan5. Mega/Elif bağımsızaraPASS6yeniGIM/16formül/hata0/diğerkayıtlarkorundu.
+
+### Son grubun 6/10 gönderimi — SRP
+
+- Tam905325694635arama/doğrualıcı/boşgeçmiş ve gerçekSRPOGkartı sonrası14:12İstanbultekSend;Teslimedildi. Aynı tamURL SRPbaşlık/Birlik450No39D:C tamadres/loading=false/tekWA905325694635;kendiMaps aynıad/tamadres/05325694635. AL64slugvehedefhücrekontrolüyleG64/I64/M64hemenkayıt;18Aralık14:12/10Ocak14:12. Snapshot6a8aff90-d263-480d-a590-ac11e95d2eb9.xlsx;kalan4.
+
+### Son grubun 7/10 gönderimi — Fly
+
+- Tam905059944806arama/doğrualıcı/boşinsangeçmişi ve gerçekFlyOGkartı sonrası14:13İstanbultekSend;Teslimedildi. Aynı tam URL Flybaşlık/RemziOğuzArıkBüklüm47D6tamadres/loading=false/tekWA905059944806;kendi Maps FlyPilatesTunali/tamadres/05059944806. AL65slugvehedefhücrekontrolüyleG65/I65/M65hemenkayıt;18Aralık14:13/10Ocak14:13. Snapshot1f5b058b-9178-4124-bf3a-eac2095bb995.xlsx;kalan3. Merifiz/SRPbağımsızaraPASS7yenihücre(toplam19)/16formül/hata0/diğerleriaynı.
+
+### Son grubun 8/10 gönderimi — Sihirli Çember
+
+- Tam905365875470aramasında@sihirlicemberpilatesaçık“Bu numarayla eşleşiyor”sonucu;profiltelefonugizli,kontrolsınırınot edildi. Boşinsangeçmişi/doğruhedef/gerçekSihirliÇemberOGkartı sonrası14:14İstanbultekSend;Teslimedildi. Aynı tamURL SihirliÇemberbaşlık/YıldızevlerRabindranathTagore51D29tamadres/loading=false/tekWA905365875470;kendiMaps aynıad/adres/05365875470.
+- AL66slugvehedefhücrekontrolüyleyalnızG66/I66/M66hemenkayıt;18Aralık14:14/10Ocak14:14. Snapshotc3ad8f29-d4a4-42f4-8b90-12723421b298.xlsx;kalan2.
+
+### Son grubun 9/10 gönderimi — Take Care
+
+- Tam905322562273arama/doğrualıcı/boşinsangeçmişi ve gerçekTakeCareOGkartı ardından14:16İstanbultekSend;Teslimedildi. AynıtamURLTakeCarebaşlık/BeytepeEnverTürkileri4B D8 tamadres/loading=false/tekWA905322562273;kendiMapsaynıad/tamadres/05322562273. AL67slugvehedefhücrekontrolüyleG67/I67/M67hemenkayıt;18Aralık14:16/10Ocak14:16. Snapshota2bddbcc-7ad9-442a-827d-06e8f2e63a5a.xlsx;kalan1Lock. Fly/SihirlibağımsızaraPASS6yenihücre/toplam25/16formül/hata0/diğerkayıtlarkorundu.
+
+### Son grubun 10/10 gönderimi — Lock
+
+- Tam905414885076arama/pilatesişletmebaşlığı/telefonlucomposer/boşinsangeçmişi ve gerçekLockOGkartı sonrası14:17İstanbultekSend. GerçekbalonGönderildi→Teslimedildi görüldü;çevrimiçi durumuOkundusayılmadı. AynıtamURLLockbaşlık/Ufuktepeİbrikçiler34/Btamadres/loading=false/tekWA905414885076;kendiMapsLockPilatesUfuktepe/tamadres/05414885076.
+- AL68slugvehedefhücrekontrolüyleG68/I68/M68hemenkaydedildi;18Aralık14:17/10Ocak14:17. Snapshot922bb1a6-24e5-4a7a-a786-d7ff1b727200.xlsx. Yetkili10/10ilkmesajvehersendsonrasıcheck/kayıttamamlandı. Son10'da8Teslimedildi, DGM/ElifsongözlemGönderildi;diğer25alıcıyatekraryok/PDFvetakipmesajıyok. SonSheetkabul/kaynaksenkronu/hatırlatma/Git kapanışı sürüyor.
+
+### Son seçkinin gönderim kabulü ve hatırlatma
+
+- Bağımsız finalSheetGO:1a11→922btam31benzersizİşletmelerhücresi(30GIM+gerçekMerifizJ63),yalnızTakipB10/B11hesapönbelleği;16formül/hata0,önceki25/diğer680/Hizin/KL/canonicalE-F/diğerJlerkorundu. Toplam35sent527unsent128pas;bugünkü25seçki25sent0unsent. Son10'un8Teslim/DGM-ElifGönderildiayrımıgerçekkanıtlaaynı.
+- SeçkiJSONson10gerçekT0/dakikahassasiyeti/sürüm/tamURL/durumlarıylaeşitlendi;önceki15aynı,sendAuthorizedNow=false. Protokol35live35totalsent/buseçki25tamam/son10durumları/MerifizveBedformerkarşılamalarıayrımıileeşitlendi.
+- Aynı3d9259b9-5d9a-4bcf-b054-79bfe33e06fchatırlatmasıyeniotomasyonolmadan **18Aralık2026 14:30 Europe/Istanbul** saatinegüncellendi. SonT014:17'nin7tamgününden13dakikasonra. Toolupdate/viewACTIVEbaşarılı;yalnızkullanıcıyabildirim,WhatsApp/PDF/e-posta/yazmaalanı/Sheetmutasyonuyok. 30günödemeölçümü10Ocak2027bireyselT0saatlerindekorunur. Kaynakimport/READMEveGitkapanışı sürüyor.
+
+### Son kaynak senkronu ve kabul
+
+- FinalSheet/canonical snapshot SHA256 `79010052fc156c6a63e4ad628ef39adb5cdc89df0c9b7d0e27c3f439d1c3497a`. Localimport690kayıt/565taslak/562cep;690normalizedpublicveriaynı,rawtam31yetkilihücre(hedef10GIM+J63),16formül/hata0. 13importertestibirkerePASS;manifestdeğişmedi. README/pointer35live35totalsent527unsent128pas/buseçki25sent0unsentileeşitlendi. 565generatedkaynakmetadatahashifinalSnapshotıgösterir;uygulamaveyayındeğişmedi.
+- JSON/protokol/automationbağımsızGO:önceki15objectbirebiraynı,son10gerçekdakikaT0/tamURL/8Teslim2Gönderildidoğru. Seçki25/25gerçekgönderim;sonkaydedilendurum22Teslim,Step/DGM/Elif3Gönderildi. Okundu/fiyatilgisi/ödemeuydurulmadı. Aynıtekhatırlatma18Aralık14:30ACTIVE/nocustomercommunication/noSheetwriteuyumlu. Herkaydınkendi7/30günpenceresikorundu. İlgisizyereldeğişikliklere dokunmadan scopedGitkapanışısürüyor. Süre:kullanıcınınfiilisürebilgisi yok.
+- Bağımsız kaynak/JSON/Sheet/README/otomasyon sonGO: maddi açık yok. Local `9894ef9` scopedcommit origin/main'e pushlandı;yalnız569metadata/kayıtdosyası. Studioyalnızprotokol/seçki/anaWEkaydınıcommitler. [skip netlify]gereksizyayıntetiklemez. Yetkili25seçkinintamamıilkmesajaldı;tekrarilkmesaj/PDF/takipgönderilmedi. Operasyon tamam;bundansonrakitakipkararıhatırlatmagünündekullanıcıylagörüşülecek.

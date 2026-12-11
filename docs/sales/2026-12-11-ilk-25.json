@@ -275,9 +275,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/c-h-pilates-studio-cankaya-1b41e27e1d/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:05:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/c-h-pilates-studio-cankaya-1b41e27e1d/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 17,
@@ -288,9 +292,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/dgm-pilates-cankaya-965455f38c/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:06:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/dgm-pilates-cankaya-965455f38c/",
+      "lastObservedWhatsAppStatus": "Gönderildi"
     },
     {
       "order": 18,
@@ -301,9 +309,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/mega-pilates-studio-yenimahalle-3b7a364f14/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:08:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/mega-pilates-studio-yenimahalle-3b7a364f14/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 19,
@@ -314,9 +326,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/elif-ilhan-pilates-studio-altindag-f6b28bad11/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:09:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/elif-ilhan-pilates-studio-altindag-f6b28bad11/",
+      "lastObservedWhatsAppStatus": "Gönderildi"
     },
     {
       "order": 20,
@@ -327,9 +343,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/merifiz-pilates-ve-hamak-yoga-studyosu-golbasi-a31739346f/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:10:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/merifiz-pilates-ve-hamak-yoga-studyosu-golbasi-a31739346f/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 21,
@@ -340,9 +360,13 @@
       "preparedIn": "new-5",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/srp-pilates-cankaya-ec40c72606/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:12:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/srp-pilates-cankaya-ec40c72606/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 22,
@@ -353,9 +377,13 @@
       "preparedIn": "new-5",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:13:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 23,
@@ -366,9 +394,13 @@
       "preparedIn": "new-5",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:14:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 24,
@@ -379,9 +411,13 @@
       "preparedIn": "new-5",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:16:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 25,
@@ -392,9 +428,13 @@
       "preparedIn": "new-5",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T14:17:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     }
   ]
 }
