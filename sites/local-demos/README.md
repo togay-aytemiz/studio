@@ -4,7 +4,7 @@ The existing Netlify site serves the selected Pilates demos at `https://demo.age
 
 ## Refresh the selected package
 
-In the Agens Local repository, build with `DEMO_MANIFEST=demos/expanded-35.json DEMO_ORIGIN=https://demo.agensstudio.com DEMO_BASE_PATH=/ npm run build:demos:pilates`. The expanded manifest retains the previous 30 studios and adds SRP, Fly, Sihirli Çember, Take Care and Lock Pilates. The default pilot manifest still selects only 10, so keep the expanded manifest explicit when refreshing all 35. Then, in this repository:
+In the Agens Local repository, build with `DEMO_MANIFEST=demos/expanded-60.json DEMO_ORIGIN=https://demo.agensstudio.com DEMO_BASE_PATH=/ npm run build:demos:pilates`. The expanded manifest retains the previous 35 studios and adds the next 25 verified studios from the Google Sheets source. The default pilot manifest still selects only 10, so keep the expanded manifest explicit when refreshing all 60. Then, in this repository:
 
 ```sh
 node scripts/import-local-demos.mjs /absolute/path/to/agens-local/dist/demos
