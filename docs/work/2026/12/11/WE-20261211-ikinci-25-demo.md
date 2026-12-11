@@ -54,3 +54,64 @@
 - BağımsızsonGO:maddiaçıkbulguyok. 25yenicanlı/toplam60,old35veanasitekorundu;90izinlihücre/16formül/iletişimgeçmişikabulügeçti. FinalSHA/690catalog/565generated/newseçkiJSON/READMEuyumlu;18Aralık14:30hatırlatmasıdeğişmedi. Bu turun25'iGönderilmedi/nullT0olarakkalır.
 - Local scopedcommit `61c0a4e` origin/main'e pushlandı. Hosting60payload/manifest/README `84c0150` codex/local-demo-hosting dalına pushlandı;anaStudioentegrasyonu `149ffa3` ile birleştirildi. Sadecebucommitlerde[skipnetlify]ilemanueldoğrulanmışyayınınGitCDtarafındanrebuildedilmesiönlendi;kalıcıCI/deployayarıkapatılmadı. SonStudioseçki/protokol/kayıtcommitvepushkapanışı sürüyor;ilgilisizyereldeğişikliklerkorunuyor. Yayınid6b1be14e74d2cd3b569c09bc korunacak.
 - **Tamamlandı** · Studioseçki/protokol/kayıt `6972741` origin/main'e pushlandı. Localmain/StudioMain/hostingdalıupstreamfarkları0/0;yalnızişöncesindekiilgilisizkirli/untrackeddosyalarkaldı. GitpushsonrasıgetSiteüretiminhâlâ6b1be14e74d2cd3b569c09bc/currentolduğunudoğruladı;mainhostingmanifestiyayınişyeribaytlarıylaaynı. Yeni25linkYayında/Gönderilmediolarakhazır;gönderiminyeniaçıkuser talimatıbeklenir. Bu hedefte açıkişkalmadı.
+
+## Yeni 25 OG'nin toplu önizlemesi
+
+- Kullanıcı yeni25OG'yi birlikte görmek istedi. SeçkiJSONsırasındaki25gerçekog:image yereldosyasıhostingmanifestSHA256ve1200×630boyutlarıyladoğrulandı. Görsellerdeğiştirilmeden5×5kontaktpanosunda600×315küçültmeleriveişletmeadlarıylasunuldu: `output/og/yeni-25-og-toplu.jpg` (3120×2073). KaynakURL/hashlistesi `output/og/yeni-25-og-kaynaklar.json`.
+- Panogörselolarakaçılıpkontroledildi;25kartveetiketeksiksiz. İlkPillowdenemesindeortammodülüolmadı;mevcutsharp,uyumluNode24binaryilekullanıldı,bağımlılık/ortamayarıkurulmadı. Bu görüntülemeişindesite/OGkaynakları/Sheet/gönderimkayıtlarıdeğişmedi;kimseyemesajgönderilmedi. Tamamlandı. Kullanıcıfiilisüresibilinmiyor.
+
+## Yeni 25 için yetkili gönderim başlangıcı
+
+- Kullanıcı yeni25ilkmesajgönderimini ve hergönderimden sonra kontrol/tabloişlemeyi açıkça yetkilendirdi. Taze7c8ab2c1Sheeti690kayıt içerir;seçili25IdSlug/Gönderilmedi/IJboş/kendiHTTPS eşleşti. Önceki35yenidengönderilmeyecek. Heralıcıda gerçekWAgeçmişi+OGgörseli öncesinde, gerçekbalon+aynıURL+Maps/Sheet/alıcı/demoWAeşleşmesi sonrasında doğrulanıp G/I/Mhemenişlenecek. Kaynak/yayınuygulaması değişmeyecek.
+
+- **1/25 Eda Yargıç**, row71, +905530478220: gerçekWAsohbetiöncesindeboş;doğrukartgörseli/başlığıgörüldü. İlkmesaj15:19/Teslimedildi. TamURL kanonik eda-yargic-cankaya-1a699c4a67;aynıURLpostdemo/tamadres/solewa.me+Mapsadıadres05530478220+Sheeteşleşti. G/I/Mhemenişlendi;612a319fSheetçıktısıalındı. Takip18Aralık15:19/10Ocak15:19;kullanıcıdışınaotomatiktakipyok.
+- KullanıcıOGpanosunuyinegöstererekson25kapsamınıteyitetti;panodakiEda→Boostseçkisiaynı25vehepsicanlı. 1gönderimtamam,24kaldı;önceki35yedokunulmadı.
+
+- **2/25 Cool Pilates Studio**,row72,+905412842131:öncehumanmesajyok/90günsürelibildirimi;doğruOGgörseli. 15:20Teslimedildi;kanonikcool-pilates-studio-cankaya-8a98c2f37fURLpostdemo+Mapsadı/tamadres/05412842131+Sheet/alıcı/wa.mePASS. G/I/Mhemenişlendi,355faf6eSheeti.
+
+- **3/25 Trio Pilates Yoga Studio**,row74,+905321316762:önceboşsohbet/doğruOGgörseli;15:21Teslimedildi. Kanoniktrio-pilates-yoga-studio-etimesgut-633a4c12fdURLpostdemo+Mapsadı/tamadres/05321316762+Sheet/alıcı/wa.mePASS. G/I/Mhemenişlendi,ddf81368Sheeti.
+
+- **4/25 NB Fit Pilates Reformer Studio**,row76,+905388552605:önceboşsohbet/doğruOGgörseli;15:22Gönderildi(teslimiddiasıyok). Kanoniknb-fit-pilates-reformer-studio-cankaya-e476c708d2URLpostdemo+Mapsadı/tamadres/05388552605+Sheet/alıcı/wa.mePASS. G/I/Mhemenişlendi,52d8b5b7Sheeti.
+
+- **5/25 Flat Pilates Studio**,row77,+905368137953:tamtelefonaramasında@koraysrn Bu numaraylaeşleşiyor;profildephonegizli,bu sınırnotta. Önceboşsohbet/doğruOGgörseli;15:24Teslimedildi. Kanonikflat-pilates-studio-cankaya-68ac491798URLpostdemo+Mapsadı/tamadres/05368137953+Sheet/arama-alıcı/wa.mePASS. G/I/Mhemenişlendi,b686c49bSheeti.
+- Trio15:21gelenmesajıgerçeksohbetteokundu:ders/eğitimprogramısoranstandartkarşılama;fiyattalebideğil,otomatikliğibelirsiz. J74tammetinzaman+M74sınıflandırmaeskinotkorunarakhemeneklendi;e9378a16Sheeti. Yanıt/PDFgönderilmedi.
+
+- **6/25 Basel Pilates Studio Yaşamkent**,row79,+905071988638:önceboşsohbet/doğruOGgörseli;15:25Teslimedildi. Kanonikbasel-pilates-studio-yasamkent-cankaya-16dbde6d6aURLpostdemo+Mapsadı/tamadres/05071988638+Sheet/alıcı/wa.mePASS. EskiEtlikşubesifarklıtelefon.G/I/Mhemenişlendi,e23fc9f5Sheeti.
+
+- **7/25 Sendas Pilates**,row82,+905333397362:önceboşsohbet/doğruOGgörseli;15:26Teslimedildi. Kanoniksendas-pilates-cankaya-ae972c014dURLpostdemo+Mapsadı/tamadres/05333397362+Sheet/alıcı/wa.mePASS. G/I/Mhemenişlendi,4c07ef59Sheeti.
+
+- **8/25 Linya Pilates Studio**,row83,+905513722210:önceboşsohbet/doğruOGgörseli;15:27Teslimedildi. Kanoniklinya-pilates-studio-cankaya-61200f1517URLpostdemo+Mapsadı/tamadres/05513722210+Sheet/alıcı/wa.mePASS. G/I/Mhemenişlendi,f26446adSheeti.
+
+- **9/25 Özge Style Pilates Studio**,row84,+905526920608:önceboşsohbet/doğruOGgörseli;15:28Teslimedildi. Kanonikozge-style-pilates-studio-cankaya-2185da5101URLpostdemo+Mapsadı/tamadres/05526920608+Sheet/alıcı/wa.mePASS. G/I/Mhemenişlendi,7c2d2704Sheeti.
+
+- **10/25 Lora Pilates**,row87,+905459409918:önceboşsohbet/doğruOGgörseli;15:29Gönderildi(teslimiddiasıyok). Kanonik lora-pilates-sincan-caee2ecbc4URLpostdemo+Mapsadı/tamadres/05459409918+Sheet/alıcı/wa.mePASS. G/I/Mhemenişlendi,31193dd4Sheeti.
+
+- **11/25 Boon Pilates Studio**,row88,+905306566615:önceyalnızMetaAI/hizmetbildirimleri,insanmesajıyok/doğruOGgörseli;15:30Teslimedildi. Kanonikboon-pilates-studio-etimesgut-ced345bdfbURLpostdemo+Mapsadı/tamadres/05306566615+Sheet/alıcı/wa.mePASS. G/I/Mhemenişlendi,4ff3aafdSheeti.
+
+- **12/25 Ankyra Pilates**, row90, +905412833022: önce boş sohbet, doğru OG görseli; 15:31 Teslim edildi. Kanonik ankyra-pilates-etimesgut-09ec256b93 URL postdemo + Maps adı/tam adres/05412833022 + Sheet/alıcı/wa.me PASS. G/I/M hemen işlendi, e6bec5e4 Sheet çıktısı.
+
+- **13/25 No 4 Pilates Studio**, row96, +905456210402: önce boş sohbet, doğru OG görseli; 15:32 Teslim edildi. Kanonik no-4-pilates-studio-mamak-f375d25b05 URL postdemo + Maps adı/tam adres/05456210402 + Sheet/alıcı/wa.me PASS. G/I/M hemen işlendi, 6344da53 Sheet çıktısı.
+
+- **14/25 Pilates House**, row98, +905540256019: önce boş sohbet; @pilateshousecankaya kişi profilinde aynı telefon/tam adres görüldü. Doğru OG görseli; 15:33 Teslim edildi. Kanonik pilates-house-cankaya-160ae67c3e URL postdemo + Maps adı/tam adres/05540256019 + Sheet/alıcı/wa.me PASS. G/I/M hemen işlendi, daa5e4c2 Sheet çıktısı.
+
+- **15/25 Pilates Time Academy**, row99, +905061526959: önce boş sohbet. Kanonik genel kart geldi; taslak bir kez temizlenip aynı sluga ?v=20261211 eklenerek doğru OG görseli görüldü. Yalnız bir mesaj 15:35 Teslim edildi. Tam gönderilen URL pilates-time-academy-etimesgut-36b06fc759/?v=20261211 açıldı; Maps adı/tam adres/05061526959 + Sheet/alıcı/wa.me PASS. Kanonik F değişmedi. G/I/M hemen işlendi, 240c3b35 Sheet çıktısı.
+
+## WhatsApp oturum kesintisi — gönderim sürüyor
+
+- **15/25 kesinleşti**; son kabul edilen Sheet 240c3b35. **16. Petra Pilates**, row100,+905424750898: tam telefon aramasında @seymaerdogann_ için Bu numarayla eşleşiyor görüldü; profil telefonu gizli, önce insan mesajı yok. Doğru OG görseli görüldükten sonra Gönder düğmesine yalnız bir kez basıldı. Ardından WhatsApp Web oturumu kapandı/QR giriş ekranı geldi. Gerçek balon/durum/zaman görülmedi: gönderim kesinleşmedi, yeniden gönderilmedi; G100/I100 değiştirilmedi, M100 ayrıntılı belirsizlik notu hemen yazıldı. Son Sheet a30f0ea8-72b3-46af-9f61-1f3b83abe711.xlsx.
+- Petra için düğme sonrası kendi tam kanonik URL ana ekran/adres/tek wa.me+905424750898; Maps PETRA PILATES/tam Bellis Kule adresi/05424750898 eşleşti. T0 ve 7/30 günlük pencere yalnız gerçek mesaj doğrulanınca başlatılacak. Sonraki 9 işletmeye başlanmadı. Önceki35e yenidengönderim/PDF/yanıt yok.
+- Devam önceliği: kullanıcı QR ile yeniden bağlasın; önce Petra gerçek sohbet geçmişini aç, gönderilmişse tekrar etmeden gerçek dakika/durumu G/I/M kaydet. Gönderilmemiş olduğu kesinleşirse aynı onaylı ilk mesajı kontrol ederek bir kez gönder. Sonra FitPit→Boost kalan9. Kaynak/JSON/protokol/Git/hatırlatma final eşitlemesi henüz yapılmadı; hedef bitmedi.
+
+## Kesinti sırasında kayıt eşitlemesi
+
+- Önceki hedef turu ilerleme sağladı: 15 gerçek gönderim ve per-send Sheet kayıtları, Petra belirsizlik notu. Bu otomatik devamda manuel WhatsApp takeover hâlâ kullanıcı dönüşünü bekliyor; CUA çağrısı yapılmadı. İkinci ardışık engel turu; Goal tamamlanmadı/duraklatılmadı.
+- Bağımsız kesinti snapshot kabulü PASS: 240c→a30f yalnız M100; 15 gerçek gönderim/Trio J74, önceki35 ve 16 formül korunmuş. Seçki JSON ve protokol 15 kesin/1 belirsiz/9 başlanmamış, 50 toplam kesin gönderim olarak güncellendi. Kaynak a30f ihracı SHA256 8ca330e6e0f887f9a013bfe577874971f4d247706906179212bf38188236e2e7. İlk25 JSON değiştirilmedi.
+- İlk JSON eşitleme denemesi Excel seri tarihini string sandığı için assert ile yazmadan durdu; 1899-12-30 tabanından dakika dönüşümüyle düzeltildi. Gerçek T0’lar kontrol edildi, Sheet değiştirilmedi.
+
+- Mevcut tek kullanıcı hatırlatması 3d9259b9-5d9a-4bcf-b054-79bfe33e06fc aynı sohbette 18 Aralık16:00a güncellendi; doğrulanmış ikinci-grup15 T0 için yedi tam gün sonrası. İlk25 bağlamı korundu; Petra belirsiz/son9başlanmadı açıkça promptta. Daha geç gerçek T0lar tamamlanınca saat yeniden değerlendirilecek. Hiç otomatik müşteri mesajı veya Sheet yazımı yok. Araç update sonucu başarılı; config/view kontrolü yapılacak.
+
+- Hatırlatma güncellemesi tool view ve automation.toml ile doğrulandı: aynı id/aynı sohbet, ACTIVE, 18 Aralık16:00 tek çalıştırma. JSON15 gerçek T0 dakika kayıtları/13teslim2gönderildi/ilk25 HEAD byte koruması ve git diff --check PASS. İki repo fetch sonrası upstream0/0; ilgisiz kirli dosyalar korunuyor. Local kaynak aktarımı ve bağımsız partial kabulü sürüyor.
+
+- Bağımsız Studio partial kabulü PASS:15 T0/13 teslim2 gönderildi/tam URL/ilk25 byte koruması, Petra uncertain/history kapısı/son9 null T0, kayıt yetkisi granted ve yalnız authentication bekleme, aynı tek otomasyon16:00 kapsamı doğrulandı. Local importer 47 raw takip farkını (45GIM+J74+M100) aldı;690 public ve565 generatediçeriği(sourcehashharici) ile manifest60/16formül korundu. partial-source-check.json kanıtı mevcut; README/pointer ve bağımsız Local kontrolü bekleniyor.
+
+- Local README/pointer tamamlandı ve bağımsız partial kabul PASS: JSON/protokol/snapshot/katalog/565generatedmetadata/README/pointer 15kesin/1belirsiz/9başlanmamış ayrımında aynı. 47 izinli hücre,690 public/manifest60/16formül korundu; uygulama kodu/public veri değişmediği için build/deploy ve önce geçen uygulama testleri tekrar edilmedi. Git scoped kaydı [skip netlify] ile alınacak; bu iş tamamlandı iddiası yok.

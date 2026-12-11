@@ -6,7 +6,7 @@
   "targetCount": 25,
   "source": "Ana Google Sheets İşletmeler; 11 Aralık güncel ihracı ve kendi Maps ftid doğrulamaları",
   "measurement": {
-    "startsAt": "Her işletmenin doğrulanmış ilk gerçek gönderimi; henüz gönderim yapılmadı",
+    "startsAt": "Her işletmenin doğrulanmış ilk gerçek gönderimi; belirsiz veya gönderilmeyenlerin süresi başlamaz",
     "priceRequestWindowDays": 7,
     "firstPaymentWindowDays": 30
   },
@@ -19,9 +19,13 @@
       "sourceRow": 71,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/eda-yargic-cankaya-1a699c4a67/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:19:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/eda-yargic-cankaya-1a699c4a67/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 2,
@@ -31,9 +35,13 @@
       "sourceRow": 72,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/cool-pilates-studio-cankaya-8a98c2f37f/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:20:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/cool-pilates-studio-cankaya-8a98c2f37f/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 3,
@@ -43,9 +51,19 @@
       "sourceRow": 74,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/trio-pilates-yoga-studio-etimesgut-633a4c12fd/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:21:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/trio-pilates-yoga-studio-etimesgut-633a4c12fd/",
+      "lastObservedWhatsAppStatus": "Teslim edildi",
+      "lastObservedReply": {
+        "at": "2026-12-11T15:21:00+03:00",
+        "text": "Merhaba, Mesajınız için teşekkür ederim. İlgilendiğiniz ders veya eğitim programını belirtirseniz size daha hızlı yardımcı olabilirim. En kısa sürede size dönüş sağlayacağım. Trio Pilates&Yoga",
+        "classification": "standart karşılama; fiyat veya satın alma talebi değil",
+        "automated": null
+      }
     },
     {
       "order": 4,
@@ -55,9 +73,13 @@
       "sourceRow": 76,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/nb-fit-pilates-reformer-studio-cankaya-e476c708d2/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:22:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/nb-fit-pilates-reformer-studio-cankaya-e476c708d2/",
+      "lastObservedWhatsAppStatus": "Gönderildi"
     },
     {
       "order": 5,
@@ -67,9 +89,13 @@
       "sourceRow": 77,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/flat-pilates-studio-cankaya-68ac491798/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:24:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/flat-pilates-studio-cankaya-68ac491798/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 6,
@@ -79,9 +105,13 @@
       "sourceRow": 79,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/basel-pilates-studio-yasamkent-cankaya-16dbde6d6a/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:25:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/basel-pilates-studio-yasamkent-cankaya-16dbde6d6a/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 7,
@@ -91,9 +121,13 @@
       "sourceRow": 82,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/sendas-pilates-cankaya-ae972c014d/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:26:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/sendas-pilates-cankaya-ae972c014d/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 8,
@@ -103,9 +137,13 @@
       "sourceRow": 83,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/linya-pilates-studio-cankaya-61200f1517/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:27:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/linya-pilates-studio-cankaya-61200f1517/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 9,
@@ -115,9 +153,13 @@
       "sourceRow": 84,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/ozge-style-pilates-studio-cankaya-2185da5101/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:28:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/ozge-style-pilates-studio-cankaya-2185da5101/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 10,
@@ -127,9 +169,13 @@
       "sourceRow": 87,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/lora-pilates-sincan-caee2ecbc4/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:29:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/lora-pilates-sincan-caee2ecbc4/",
+      "lastObservedWhatsAppStatus": "Gönderildi"
     },
     {
       "order": 11,
@@ -139,9 +185,13 @@
       "sourceRow": 88,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/boon-pilates-studio-etimesgut-ced345bdfb/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:30:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/boon-pilates-studio-etimesgut-ced345bdfb/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 12,
@@ -151,9 +201,13 @@
       "sourceRow": 90,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/ankyra-pilates-etimesgut-09ec256b93/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:31:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/ankyra-pilates-etimesgut-09ec256b93/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 13,
@@ -163,9 +217,13 @@
       "sourceRow": 96,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/no-4-pilates-studio-mamak-f375d25b05/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:32:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/no-4-pilates-studio-mamak-f375d25b05/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 14,
@@ -175,9 +233,13 @@
       "sourceRow": 98,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/pilates-house-cankaya-160ae67c3e/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:33:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/pilates-house-cankaya-160ae67c3e/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 15,
@@ -187,9 +249,13 @@
       "sourceRow": 99,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/pilates-time-academy-etimesgut-36b06fc759/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T15:35:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/pilates-time-academy-etimesgut-36b06fc759/?v=20261211",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 16,
@@ -201,7 +267,14 @@
       "demoUrl": "https://demo.agensstudio.com/pilates/petra-pilates-kecioren-d0eddc122a/",
       "sendStatus": "Gönderilmedi",
       "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "consentStatus": "Belirsiz",
+      "sendVerification": {
+        "state": "uncertain",
+        "sendButtonClickedOnce": true,
+        "reason": "Gönder düğmesi ardından WhatsApp oturumu kapandı; gerçek balon, durum ve T0 doğrulanamadı.",
+        "draftDemoUrl": "https://demo.agensstudio.com/pilates/petra-pilates-kecioren-d0eddc122a/",
+        "resendRequiresHistoryCheck": true
+      }
     },
     {
       "order": 17,
@@ -311,5 +384,19 @@
       "firstSentAt": null,
       "consentStatus": "Belirsiz"
     }
-  ]
+  ],
+  "sendAuthorization": {
+    "granted": true,
+    "scope": "Bu ikinci seçkideki 25 işletmeye onaylı ilk mesajı birer kez gönderme",
+    "state": "waiting_for_whatsapp_authentication",
+    "newSendApprovalRequiredToResume": false,
+    "resumeGate": "Önce Petra gerçek sohbet geçmişini kontrol et; belirsiz gönderimi kör tekrar etme."
+  },
+  "progress": {
+    "confirmedSent": 15,
+    "uncertainSend": 1,
+    "notStarted": 9,
+    "completed": false
+  },
+  "sourceSnapshotSha256": "8ca330e6e0f887f9a013bfe577874971f4d247706906179212bf38188236e2e7"
 }
