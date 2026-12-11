@@ -4,6 +4,12 @@ Bu protokol ilk demo paylaşımını ve ilgilenen müşteriye paket PDF'si gönd
 
 **Güncel gönderim durumu (10 Aralık 2026): Mevcut 10 yayındaki işletmenin ilk gönderimi tamamlandı.** İlk üçten sonra kullanıcı talimatıyla kalan Reviva, Flow.8, ZG, Peony, Harmoni, Basel ve Pia’ya kendi demo bağlantılarıyla birer kez gönderildi; durum/tarih/kontrol notları ana tabloya işlendi. Bu kayıtlar yeniden ilk mesaj almaz. Yeni işletme veya takip/PDF gönderimi yeni kullanıcı talimatına bağlıdır. Kullanıcının test numarasıyla yapılan denemeler işletme gönderimi sayılmaz.
 
+## Demo hazırlama ve yayın yetkisi
+
+- **11 Aralık 2026 kalıcı kullanıcı tercihi:** İşletme demosu için “hazırla” talimatı; uygun işletmeleri seçme, demo ve OG görselini üretme, mevcut demo altyapısına entegre ederek canlıya alma, HTTPS bağlantılarını doğrulama ve ana tablonun ilgili demo alanlarını güncellemeyi kapsar. Yerel hazırlıktan sonra ayrıca yayın onayı isteme; işi doğrulanmış, paylaşılabilir canlı bağlantılarla tamamla.
+- Kullanıcı açıkça “yalnız yerelde”, “yayınlama” veya benzeri bir sınır koyarsa o talimatta kal. Bu tercih mevcut demo altyapısındaki işletme önizlemeleri içindir; yeni altyapı/ücretli hizmet kurma veya müşteri sitesini kendi alan adına taşıma yetkisi sağlamaz. Ana siteyi, önceki demoları ve işletme verisi izolasyonunu koru; noindex, OG ve iletişim kontrollerini sürdür. Yayın başarısızsa kaydı Yayında yapma; gerçek durumu ve engeli bildir.
+- “Şimdilik mesaj gönderme” demo hazırlığını ve yayınını durdurmaz. İlk mesaj, takip mesajı, PDF veya başka müşteri iletişimi için kullanıcının ayrıca açık gönderim talimatını bekle. Yayın, `Gönderim durumu`, `Son gönderim tarihi`, `Son yanıt` veya 7/30 günlük T0 başlangıcı oluşturmaz.
+
 ## Kullanıcının test numarası
 
 - Kullanıcının kendi numarası: `0507 469 96 92`, uluslararası `+90 507 469 96 92`, WhatsApp hedefi `905074699692`. Kullanıcı bunun test alıcısı olarak protokole kaydedilmesini açıkça istedi. Agens'in müşteriye gösterilen işletme numarasıyla karıştırma.
