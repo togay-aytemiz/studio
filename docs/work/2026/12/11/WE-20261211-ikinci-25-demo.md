@@ -117,3 +117,9 @@
 - Local README/pointer tamamlandı ve bağımsız partial kabul PASS: JSON/protokol/snapshot/katalog/565generatedmetadata/README/pointer 15kesin/1belirsiz/9başlanmamış ayrımında aynı. 47 izinli hücre,690 public/manifest60/16formül korundu; uygulama kodu/public veri değişmediği için build/deploy ve önce geçen uygulama testleri tekrar edilmedi. Git scoped kaydı [skip netlify] ile alınacak; bu iş tamamlandı iddiası yok.
 
 - Kısmi ilerleme Git ile korundu: Local `a9df0c3`, Studio `2f141ef` origin/main push başarılı; iki upstream farkı0/0. Yalnız görev kapsamındaki kaynakmetadata/README/pointer/seçki/protokol/ana kayıt commitlendi, ilgisiz kirli dosyalar korunuyor. İkisinde [skip netlify] var, build/deploy başlatılmadı. Sonraki adım hâlâ kullanıcı QR giriş dönüşü; bu turda hiçbir CUA çağrısı veya yeni müşteri mesajı yapılmadı.
+
+## Giriş bağımlılığı için engel kabulü
+
+- Önceki hedef turu ilerlemeydi: kısmi Sheet/source/JSON/protokol/README/pointer eşitlendi, bağımsız kabul ve scoped Git push tamamlandı, mevcut kullanıcı hatırlatması gerçek T0lara göre güncellendi.
+- Aynı WhatsApp authentication engeli ilk kesinti turu ve iki otomatik devamla üç ardışık hedef turunda sürdü. Manuel takeover isteğinden sonra kullanıcı geri dönmedi; bu nedenle CUA çağrısıyla kontrol geri alınmadı. Bu tur gerçek WhatsApp ekranı yeniden gözlenmiş veya oturum açık/kapalı yeniden doğrulanmış iddiası yok. Giriş dışında bağımsız gerekli iş kalmadı; kısmi kayıt/Git0-0 ve JSON15kesin/1belirsiz/9başlanmamış durumu yeniden okundu.
+- Hedef tamamlanmadı. Kullanıcı QR girişini tamamlayıp kontrolü geri vermeden güvenli ilerleme mümkün değil; Goal engelli olarak işaretlenecek. Yeniden devamda önce taze Sheet ve Petra gerçek WhatsApp geçmişi kontrol edilecek, belirsiz girişim kör tekrarlanmayacak; mevcut25ilkmesajyetkisi korunur. Kalan9 ve final yeniden eşitleme/Git/hatırlatma kabulü daha sonra tamamlanacak.
