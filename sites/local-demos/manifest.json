@@ -181,18 +181,48 @@
       "name": "Merifiz Pilates ve Hamak Yoga Stüdyosu",
       "district": "Gölbaşı",
       "city": "Ankara"
+    },
+    {
+      "slug": "srp-pilates-cankaya-ec40c72606",
+      "name": "SRP Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "fly-pilates-tunali-cankaya-0603fe6fb4",
+      "name": "Fly Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "sihirli-cember-pilates-cankaya-8cc07e6753",
+      "name": "Sihirli Çember Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "take-care-pilates-studyo-cankaya-c39d83efb9",
+      "name": "Take Care Pilates Stüdyo",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "lock-pilates-ufuktepe-kecioren-d94d95bc08",
+      "name": "Lock Pilates",
+      "district": "Keçiören",
+      "city": "Ankara"
     }
   ],
   "files": [
     {
       "path": "/demos.json",
-      "size": 5010,
-      "sha256": "2bc7582fc43cf568234908e1dedf7aa274430334fa5b3b4e94dcf4126da9eb2e"
+      "size": 5799,
+      "sha256": "649cf7b299993cc1fe01614a38698eda9b95ff95c45aee715764ccbf9028ab65"
     },
     {
       "path": "/index.html",
-      "size": 7164,
-      "sha256": "f675e5d3dab623113b51ba0be097430b1bddd19e774efad47acb7531602059ac"
+      "size": 8096,
+      "sha256": "77b956101b6abf264619aebfc9f95e839c75f98cfdb596a6a1eae9f50ee8772c"
     },
     {
       "path": "/pilates/alka-pilates-studyo-mamak-ankara-mamak-198434203b/assets/index-D39TJ41A.js",
@@ -6915,6 +6945,566 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/assets/index-BnKIUMEc.js",
+      "size": 354867,
+      "sha256": "c8216a42d097e275a7749f0fd51b12cd85d43c1e3cc854f75349438e55bc706b"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/assets/index-Q4tZTtLY.css",
+      "size": 60441,
+      "sha256": "2b0f28ebc4180ecf27170df6d5224bb327e0b6c95fe6e85cd560739469ecc26e"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/assets/mark-05-O_IZbEAV.webp",
+      "size": 124402,
+      "sha256": "579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/brand/pilates/apple-touch-icon-05.png",
+      "size": 14050,
+      "sha256": "ebb1916eae3d075f58b7d17d1b8c854f20630eccc73008d9dd6cb195071d2e81"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/brand/pilates/favicon-05-32.png",
+      "size": 1384,
+      "sha256": "a31d3ee2011e132eee1d4b14a48d19a1d16198d107506beeab726b0004269a71"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/brand/pilates/favicon-05.svg",
+      "size": 21307,
+      "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/brand/pilates/og-92c8eca5423ef9054611.jpg",
+      "size": 195304,
+      "sha256": "61e003513fe4d430d32bb001a71cdd4bfd740e25353aaca765ae8e5ae3b2af12"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/brand/pilates/og-reformer.jpg",
+      "size": 123830,
+      "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/CREDITS.md",
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
+      "size": 44498,
+      "sha256": "bc3f646d1139038ee45be70cf9324e1d1a2a58ab02837740c3bb1d1886263ecd"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
+      "size": 79192,
+      "sha256": "af557bb5a6470388610562e60f6b8d6daf4eab7a1f4ec7f31b1a4830a3cbf267"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
+      "size": 6756,
+      "sha256": "442325ff7d41285df50a3d4736da0578087107e6aa8efc3a0b2b169dd8833302"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
+      "size": 12018,
+      "sha256": "6715eaf1f4c3b0590e9f2bc2f935db79b7a3e547c4bdc4a5ebbb40b5956af42a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
+      "size": 18251,
+      "sha256": "c6fe4e8ddc11a482f05ee80f57d36184d7d07821716f74a134cf821a074b8406"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
+      "size": 31780,
+      "sha256": "d5d92bb5610968d5380b39db4234b533505eb649346f6ecf08fc178c5d70a27a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
+      "size": 32775,
+      "sha256": "9a8abe74bf16f36b70c8227394f89d194dde9030116e2d6c3d193eeddb34991a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
+      "size": 57046,
+      "sha256": "6d994a6bb75cf1b3a3cdc2983d065a99572d8e31f2bf98b135113c16a4bbf8fd"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
+      "size": 45896,
+      "sha256": "ee2170e5c74b6d68b5a8d934e111dbcede551a6b8415d09124f204195ed8d0f6"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
+      "size": 80716,
+      "sha256": "cb976c4e97afdce6630f2382818155fc5fa0360b8d5ff56f2894b9bf2426c4a6"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
+      "size": 7486,
+      "sha256": "030e07929bfcab0ce9857fda3f901918234758426f6727bc75de8e86890d9dd2"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
+      "size": 13274,
+      "sha256": "d05a4f7d8fb0ac651ee19aa7c1aab6fdddde85e4e1960f431e365c1b32165404"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
+      "size": 19289,
+      "sha256": "3e3944e162e51c7c739d27a6c62e492687312f858c4b45776e15e936679d732c"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
+      "size": 34316,
+      "sha256": "244a5858c5f900cc411f2c76a757bee839455059265e186c388503f7d0b1890d"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
+      "size": 33374,
+      "sha256": "de304c9d7fe6d8f893ce5f1e9b5e6dacb7ea731dea2c51b3c18984237514acbc"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
+      "size": 57998,
+      "sha256": "1164b4690209e0444d29af622641a11202f0fbc8336b9fb73251807d425f1609"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
+      "size": 41137,
+      "sha256": "b47100b9a5b908454aa95096aaf0f0c3c189cbd74de5347b939b375f4c830b0b"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
+      "size": 4475,
+      "sha256": "aff75b82eb1a87a6c95e66c30778932781f85869e736e7665effc2e2df0a6fae"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
+      "size": 7540,
+      "sha256": "327c4ae74d3e58c8adccf6e30f8da7c0ca92840bc7271a3efdfcae635ddb6807"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
+      "size": 14809,
+      "sha256": "7f6bf1f8df32c3a44fae2fdc8c3ed5dfa451e0d77ea60d0b6e115b188946e721"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
+      "size": 24558,
+      "sha256": "f92d669f27affbb987e1cf766246340d936f6282978a52e96c97be022268d95a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
+      "size": 28733,
+      "sha256": "304d7cc6540e4a4fbe4624e74a23a1d12fc7f9d921c968cbdbafce5e0e7f0c2e"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
+      "size": 48670,
+      "sha256": "2279e1c8a2de8061772f370bc9935a3b7850e41919f912e1a8c1c3716dfb2279"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
+      "size": 50095,
+      "sha256": "e52a5963046f3c7f0212079aeb5948145cea9d8d1aa1ac5355c52dcf599e689a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
+      "size": 4920,
+      "sha256": "684702d16eb005b112280f043dbd879251fb441795f9231e03afc428f84098b5"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
+      "size": 8334,
+      "sha256": "8191ff4da6d05039c8102d4f056febcf52b62d293ac07cd739ed037235dfe18e"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
+      "size": 14826,
+      "sha256": "19f9a068f3cb34720e2d65093fef7652aece78f47bfa3ffd67c31fa8f90870e5"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
+      "size": 26116,
+      "sha256": "bbdd609cf5bdc4a09ca87660d4b569e7758a44fd25c8c52b1163dc4ccc59f2d3"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
+      "size": 28368,
+      "sha256": "2781f1a3eef62010cc337c586739f612731ab809d540c9f5d3abc35d330ab6ba"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
+      "size": 51044,
+      "sha256": "273de083a606933057343c5ed7c02b4ea7f1aa46643525f1bff370ffe9d593ac"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
+      "size": 38529,
+      "sha256": "36cc4938737224243b4d43ddeab38e195e06bc957877155b118dfe67433e3271"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
+      "size": 4690,
+      "sha256": "458512310136a610110200f05ef4ffc30caa1439311fad304a3e52ce3561ef71"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
+      "size": 7486,
+      "sha256": "c9188d6d822b18e1d06fe9c268eb778c168e8f5b84a3d0e17031c0de0549d16f"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
+      "size": 13697,
+      "sha256": "dd250b430797c6790c84beeca450af085370e0ea73f055ff77cb64a0f3bdbe7b"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
+      "size": 23266,
+      "sha256": "7280aee68a4cda029d21dc023f895898aa66fac6c2e660a5ace3b3dee1cec4f0"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
+      "size": 27275,
+      "sha256": "721a7291eeea0bf234048da51c014168b37efd3fac9a63725266489f6832320e"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
+      "size": 46668,
+      "sha256": "ae9427d9e18ba215ea77be44ee1c98f62fa909d576411356ddf0bbc869494ba1"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
+      "size": 46759,
+      "sha256": "e597fc37ef4598af15fe16027a6f99923823269acad6a2b7324eb1bfe64826bd"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
+      "size": 5557,
+      "sha256": "8670b0d7722276d2331cff508929bf9213e1d3d3f9e884cc5607aa46a029de2a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
+      "size": 9870,
+      "sha256": "29dc06ca5cf01610d89d0a1ce6328d644e5f9e5ec6c6fb5994d32e0e42a5a4c6"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
+      "size": 16485,
+      "sha256": "6aada321db657e7e86a3a4cb2d2bd467408e20b9f8ca037b0a5414d81c810ec8"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
+      "size": 29244,
+      "sha256": "f83e630bebe7a0f493ecc1222233cba64db5bd252e9212ae99e9b8676caab9b0"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
+      "size": 32283,
+      "sha256": "d77ad01fb4ae1dd68acdc5bdfc5e37df3802b7d538df7fefe603a8145f084808"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
+      "size": 56102,
+      "sha256": "5ccea649ea072905ea4b0d45f11a1b5be9e20fb54a2e095b05d2f00a2353138c"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
+      "size": 64147,
+      "sha256": "559fdd1f24b6ab1a263b6da740f51a2dc589dd6a634739533c5f9920c4d3d3a8"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
+      "size": 5753,
+      "sha256": "14ad98cd2e2bde082088568478e3f808d2d7113ad94eb89ff6239dc51484973f"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
+      "size": 10538,
+      "sha256": "7e1bf99d0c35883ff7316ec87ed533ca58b99a530b4dd248bba99e12d59c6825"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
+      "size": 24013,
+      "sha256": "b8f1eda1d49cb9a3078d55325f7c32f860974ca4ac68074b6fb8668dfd1c6c0f"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
+      "size": 47824,
+      "sha256": "0f6b3058bf93b650a7021308f61222167674c16bf69133930637fda07b2a8977"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
+      "size": 57178,
+      "sha256": "f6aca768e7f1f870a1e0397a981677da3f3cf1b6d19e817177bb4cd74e8188aa"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
+      "size": 105418,
+      "sha256": "8843604ef009981963a90462bb0f6d4830f2fe03346c50538117b55b24a11a9c"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
+      "size": 44784,
+      "sha256": "933c4740c0a2f30fb261c7a2ebe621a31c9cd949b60df53f3bfbcc5a817a3163"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
+      "size": 82604,
+      "sha256": "b54ae4ee9019efc9cf26592d13bb2658b5b7dec279758563e3c91ce01aba82fe"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
+      "size": 7330,
+      "sha256": "a6427826572c0c729ff0a768a64b5285edd206eb457079e0a01b1175ab5be40d"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
+      "size": 14026,
+      "sha256": "4a60c3ebf6b45fe24d8ad3771acdf86a26c57004af010e98c1ed071164a81617"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
+      "size": 22331,
+      "sha256": "5bbef7d0190d13705b54aa90029c35a5e8bda0ee7597ffdb47dfdef485834b7a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
+      "size": 42648,
+      "sha256": "abea33207b51ea854cd66adc9fa1aee3d8a9ee56221005ea6d37acfda0a44e50"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
+      "size": 40487,
+      "sha256": "0cf1424f8499df2050a2b74d185dac70279a131cccf58fa16f4d9be7a82a7550"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
+      "size": 73914,
+      "sha256": "379a2d54d4115cd81f311718be853e0e1ece3c39c6d99536d8a4f4768f3fee51"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
+      "size": 49126,
+      "sha256": "e330be18c5e5cf32b2e4888fca9755ced3d900fee48b1b3e0ee4fc0bea97baf7"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
+      "size": 90858,
+      "sha256": "2c17566679fb11f44c3abbe4d842d4086e2c2eed786d66520ccb5a087385cc0b"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
+      "size": 7868,
+      "sha256": "b14b1225db2eaab0db9478a7a92a72528b76195122b92a8a0393fb77d1bdd601"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
+      "size": 14756,
+      "sha256": "545fc4f66e1b011e19b46ba034c03a389afd77713f57bae3ed1e7ce913ac4df4"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
+      "size": 24406,
+      "sha256": "d92544cfac64eaeb4b03a108529fb206ea3d1f5843cae1872a4a531a9c8eb204"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
+      "size": 44830,
+      "sha256": "51978d7a3e0adb31c7a30eb9f05d89b7d7bd4a5410791ca42ee919285429500a"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
+      "size": 44538,
+      "sha256": "5527e7cd26558af4b1269ad0058c73b5a660dafb5be748c8656de4b9925bdd12"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
+      "size": 80584,
+      "sha256": "2600b7b85cdbe5c5a24b14d876b132158ce4396048d55f8525b21c7e69cc9057"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
+      "size": 9773,
+      "sha256": "4febdb5fa136452759fa40edaad2b99701d2e2fca5c12104d0e35310c1715881"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
+      "size": 17620,
+      "sha256": "5d0b203afd9260b0fe2634ee36d1be0996bf33c30845c91dbae4f285f8266ab3"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
+      "size": 33311,
+      "sha256": "239be07720bfd3e0cb3762c3df8959bcb6e6d60e5fa0ba84f3eefcf605b59142"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
+      "size": 60964,
+      "sha256": "284ee4770a1c39718e5015607ae2d78b319b2abf55fd6740ed197e2d26110c28"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
+      "size": 57864,
+      "sha256": "2cae1ac4b52f697d32be6876f8d346122169323d10c6c37ccd83f3ff0aefb9e8"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
+      "size": 110178,
+      "sha256": "924aa6fd43c165fa5140a1bb523b08c2bdd6af4d25823228de28c4d9922e48a7"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
+      "size": 48912,
+      "sha256": "298383743d2c4308b80c08ab9e086038d459a8b6571f3b8170b529cf7be5cb19"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
+      "size": 84858,
+      "sha256": "4c047ab6e33ac897d770f5be2e2b00cdc533c4f018fffeefbcb144f22ed60f50"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
+      "size": 10389,
+      "sha256": "43be81552f5e5d5c022420ffce6e04b38102bb8e2402db56ad1205115e37e70e"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
+      "size": 16402,
+      "sha256": "a9716b0da4d92084adbd319fed9a148620ff49b886cea55d1dac9870337d789c"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
+      "size": 25242,
+      "sha256": "dcf6af4b031453dcbb260616142967dede3e3f6a5ea3f8c6cf6b26672701ca8c"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
+      "size": 41602,
+      "sha256": "8125239d0695ad7d945c08b4a7701424d001ce7cc42d952bd6d6aa4d292e508f"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
+      "size": 45139,
+      "sha256": "0e578776be53dfe3bc449f3b5808c2d898e1058814ca8f6ed0791a2132d21f8c"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
+      "size": 74118,
+      "sha256": "9483411b0922ae00f86da6e184e75768c9b0768c51c5860d935c92c70fcba165"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
+      "size": 10398,
+      "sha256": "e83dd50de9ca2598283c0b52fad6ded52e80466b8cdd03f56a1577b900b1d51e"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
+      "size": 19066,
+      "sha256": "1a8665691dd68d400877c88f0187beb93e4ab83a4394df8a004f0d37a4c4a927"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
+      "size": 26280,
+      "sha256": "62d712afbe170ccb851e4e3a8f5fec28849953d2c391c25b47f0179fbb56e8bc"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
+      "size": 45764,
+      "sha256": "482cb4c7e16b4030d1a75da30ef96d4820d019fa6c127b790aa77b740d638827"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
+      "size": 40826,
+      "sha256": "f7230be328a6568314a3d21d0757f71253bb4b38fe3e6ea103324e577ca5b273"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
+      "size": 70546,
+      "sha256": "76dc29fe31c2e13b493ecdca5bbaddfa1b12447ca469c0f902bfb839b9432c9d"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
+      "size": 10538,
+      "sha256": "93cb10eddc0eb7a6e736b414e97a0da7c34dd15e0aad51bb06071bbbfc8c8cb7"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
+      "size": 18962,
+      "sha256": "12250a1a6aceac8c85bdae738dc82231685ded7b9849b941af39647e56a06f27"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
+      "size": 27587,
+      "sha256": "81d8185a8f5555dee854875111295694e6ab2530ed5f190d91bacf61dafa65dc"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
+      "size": 49394,
+      "sha256": "fb8372dc32d01565cbfc4711f72cef0d9fe716ec22c65e71478e25b9be8a43bb"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
+      "size": 45297,
+      "sha256": "037fe7dcf3cdf31872c9cded5730c1eb20ea7d5be39a17b24b63923d32ccf805"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
+      "size": 85102,
+      "sha256": "bc9da2ebb815ec0e8a2c356a24249bc23b7cc81ce353c3835dbe4a5da55554aa"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/index.html",
+      "size": 34643,
+      "sha256": "664cba7fd2d09c3e6e8e773b12e7d5f6898e488ba4a2a2c337bb09e39d891128"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/kvkk.html",
+      "size": 4320,
+      "sha256": "49d0093af2403c2a6859cab4d7d7981331e3fd9485b5d97a077ac2a3f5d58bb7"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/robots.txt",
+      "size": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "/pilates/fly-pilates-tunali-cankaya-0603fe6fb4/sitemap.xml",
+      "size": 109,
+      "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
+    },
+    {
       "path": "/pilates/harmoni-pilates-studio-pursaklar-885c82a138/assets/index-B6-WzCra.js",
       "size": 354945,
       "sha256": "77dad48cda4ae3bdaf298580b4b825bb66613b965a4ceca4713ef248e2f5b17a"
@@ -9711,6 +10301,566 @@
     },
     {
       "path": "/pilates/lena-pilates-studio-cankaya-a08c211217/sitemap.xml",
+      "size": 109,
+      "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/assets/index-C9FVnh1Y.js",
+      "size": 354900,
+      "sha256": "bbbbee10df9a1f8e7d7324fa6ddc9e801e54ffa9dd9571318b27cf4c0ae95d02"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/assets/index-Q4tZTtLY.css",
+      "size": 60441,
+      "sha256": "2b0f28ebc4180ecf27170df6d5224bb327e0b6c95fe6e85cd560739469ecc26e"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/assets/mark-05-O_IZbEAV.webp",
+      "size": 124402,
+      "sha256": "579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/brand/pilates/apple-touch-icon-05.png",
+      "size": 14050,
+      "sha256": "ebb1916eae3d075f58b7d17d1b8c854f20630eccc73008d9dd6cb195071d2e81"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/brand/pilates/favicon-05-32.png",
+      "size": 1384,
+      "sha256": "a31d3ee2011e132eee1d4b14a48d19a1d16198d107506beeab726b0004269a71"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/brand/pilates/favicon-05.svg",
+      "size": 21307,
+      "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/brand/pilates/og-3d0911292ecf0bb172ad.jpg",
+      "size": 200348,
+      "sha256": "363f95406b308cf0ae05217a5279fc97b7231d8d1c39c55c6294178fc0bbd0b7"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/brand/pilates/og-reformer.jpg",
+      "size": 123830,
+      "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/CREDITS.md",
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
+      "size": 44498,
+      "sha256": "bc3f646d1139038ee45be70cf9324e1d1a2a58ab02837740c3bb1d1886263ecd"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
+      "size": 79192,
+      "sha256": "af557bb5a6470388610562e60f6b8d6daf4eab7a1f4ec7f31b1a4830a3cbf267"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
+      "size": 6756,
+      "sha256": "442325ff7d41285df50a3d4736da0578087107e6aa8efc3a0b2b169dd8833302"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
+      "size": 12018,
+      "sha256": "6715eaf1f4c3b0590e9f2bc2f935db79b7a3e547c4bdc4a5ebbb40b5956af42a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
+      "size": 18251,
+      "sha256": "c6fe4e8ddc11a482f05ee80f57d36184d7d07821716f74a134cf821a074b8406"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
+      "size": 31780,
+      "sha256": "d5d92bb5610968d5380b39db4234b533505eb649346f6ecf08fc178c5d70a27a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
+      "size": 32775,
+      "sha256": "9a8abe74bf16f36b70c8227394f89d194dde9030116e2d6c3d193eeddb34991a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
+      "size": 57046,
+      "sha256": "6d994a6bb75cf1b3a3cdc2983d065a99572d8e31f2bf98b135113c16a4bbf8fd"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
+      "size": 45896,
+      "sha256": "ee2170e5c74b6d68b5a8d934e111dbcede551a6b8415d09124f204195ed8d0f6"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
+      "size": 80716,
+      "sha256": "cb976c4e97afdce6630f2382818155fc5fa0360b8d5ff56f2894b9bf2426c4a6"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
+      "size": 7486,
+      "sha256": "030e07929bfcab0ce9857fda3f901918234758426f6727bc75de8e86890d9dd2"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
+      "size": 13274,
+      "sha256": "d05a4f7d8fb0ac651ee19aa7c1aab6fdddde85e4e1960f431e365c1b32165404"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
+      "size": 19289,
+      "sha256": "3e3944e162e51c7c739d27a6c62e492687312f858c4b45776e15e936679d732c"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
+      "size": 34316,
+      "sha256": "244a5858c5f900cc411f2c76a757bee839455059265e186c388503f7d0b1890d"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
+      "size": 33374,
+      "sha256": "de304c9d7fe6d8f893ce5f1e9b5e6dacb7ea731dea2c51b3c18984237514acbc"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
+      "size": 57998,
+      "sha256": "1164b4690209e0444d29af622641a11202f0fbc8336b9fb73251807d425f1609"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
+      "size": 41137,
+      "sha256": "b47100b9a5b908454aa95096aaf0f0c3c189cbd74de5347b939b375f4c830b0b"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
+      "size": 4475,
+      "sha256": "aff75b82eb1a87a6c95e66c30778932781f85869e736e7665effc2e2df0a6fae"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
+      "size": 7540,
+      "sha256": "327c4ae74d3e58c8adccf6e30f8da7c0ca92840bc7271a3efdfcae635ddb6807"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
+      "size": 14809,
+      "sha256": "7f6bf1f8df32c3a44fae2fdc8c3ed5dfa451e0d77ea60d0b6e115b188946e721"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
+      "size": 24558,
+      "sha256": "f92d669f27affbb987e1cf766246340d936f6282978a52e96c97be022268d95a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
+      "size": 28733,
+      "sha256": "304d7cc6540e4a4fbe4624e74a23a1d12fc7f9d921c968cbdbafce5e0e7f0c2e"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
+      "size": 48670,
+      "sha256": "2279e1c8a2de8061772f370bc9935a3b7850e41919f912e1a8c1c3716dfb2279"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
+      "size": 50095,
+      "sha256": "e52a5963046f3c7f0212079aeb5948145cea9d8d1aa1ac5355c52dcf599e689a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
+      "size": 4920,
+      "sha256": "684702d16eb005b112280f043dbd879251fb441795f9231e03afc428f84098b5"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
+      "size": 8334,
+      "sha256": "8191ff4da6d05039c8102d4f056febcf52b62d293ac07cd739ed037235dfe18e"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
+      "size": 14826,
+      "sha256": "19f9a068f3cb34720e2d65093fef7652aece78f47bfa3ffd67c31fa8f90870e5"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
+      "size": 26116,
+      "sha256": "bbdd609cf5bdc4a09ca87660d4b569e7758a44fd25c8c52b1163dc4ccc59f2d3"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
+      "size": 28368,
+      "sha256": "2781f1a3eef62010cc337c586739f612731ab809d540c9f5d3abc35d330ab6ba"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
+      "size": 51044,
+      "sha256": "273de083a606933057343c5ed7c02b4ea7f1aa46643525f1bff370ffe9d593ac"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
+      "size": 38529,
+      "sha256": "36cc4938737224243b4d43ddeab38e195e06bc957877155b118dfe67433e3271"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
+      "size": 4690,
+      "sha256": "458512310136a610110200f05ef4ffc30caa1439311fad304a3e52ce3561ef71"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
+      "size": 7486,
+      "sha256": "c9188d6d822b18e1d06fe9c268eb778c168e8f5b84a3d0e17031c0de0549d16f"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
+      "size": 13697,
+      "sha256": "dd250b430797c6790c84beeca450af085370e0ea73f055ff77cb64a0f3bdbe7b"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
+      "size": 23266,
+      "sha256": "7280aee68a4cda029d21dc023f895898aa66fac6c2e660a5ace3b3dee1cec4f0"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
+      "size": 27275,
+      "sha256": "721a7291eeea0bf234048da51c014168b37efd3fac9a63725266489f6832320e"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
+      "size": 46668,
+      "sha256": "ae9427d9e18ba215ea77be44ee1c98f62fa909d576411356ddf0bbc869494ba1"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
+      "size": 46759,
+      "sha256": "e597fc37ef4598af15fe16027a6f99923823269acad6a2b7324eb1bfe64826bd"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
+      "size": 5557,
+      "sha256": "8670b0d7722276d2331cff508929bf9213e1d3d3f9e884cc5607aa46a029de2a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
+      "size": 9870,
+      "sha256": "29dc06ca5cf01610d89d0a1ce6328d644e5f9e5ec6c6fb5994d32e0e42a5a4c6"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
+      "size": 16485,
+      "sha256": "6aada321db657e7e86a3a4cb2d2bd467408e20b9f8ca037b0a5414d81c810ec8"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
+      "size": 29244,
+      "sha256": "f83e630bebe7a0f493ecc1222233cba64db5bd252e9212ae99e9b8676caab9b0"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
+      "size": 32283,
+      "sha256": "d77ad01fb4ae1dd68acdc5bdfc5e37df3802b7d538df7fefe603a8145f084808"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
+      "size": 56102,
+      "sha256": "5ccea649ea072905ea4b0d45f11a1b5be9e20fb54a2e095b05d2f00a2353138c"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
+      "size": 64147,
+      "sha256": "559fdd1f24b6ab1a263b6da740f51a2dc589dd6a634739533c5f9920c4d3d3a8"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
+      "size": 5753,
+      "sha256": "14ad98cd2e2bde082088568478e3f808d2d7113ad94eb89ff6239dc51484973f"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
+      "size": 10538,
+      "sha256": "7e1bf99d0c35883ff7316ec87ed533ca58b99a530b4dd248bba99e12d59c6825"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
+      "size": 24013,
+      "sha256": "b8f1eda1d49cb9a3078d55325f7c32f860974ca4ac68074b6fb8668dfd1c6c0f"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
+      "size": 47824,
+      "sha256": "0f6b3058bf93b650a7021308f61222167674c16bf69133930637fda07b2a8977"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
+      "size": 57178,
+      "sha256": "f6aca768e7f1f870a1e0397a981677da3f3cf1b6d19e817177bb4cd74e8188aa"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
+      "size": 105418,
+      "sha256": "8843604ef009981963a90462bb0f6d4830f2fe03346c50538117b55b24a11a9c"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
+      "size": 44784,
+      "sha256": "933c4740c0a2f30fb261c7a2ebe621a31c9cd949b60df53f3bfbcc5a817a3163"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
+      "size": 82604,
+      "sha256": "b54ae4ee9019efc9cf26592d13bb2658b5b7dec279758563e3c91ce01aba82fe"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
+      "size": 7330,
+      "sha256": "a6427826572c0c729ff0a768a64b5285edd206eb457079e0a01b1175ab5be40d"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
+      "size": 14026,
+      "sha256": "4a60c3ebf6b45fe24d8ad3771acdf86a26c57004af010e98c1ed071164a81617"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
+      "size": 22331,
+      "sha256": "5bbef7d0190d13705b54aa90029c35a5e8bda0ee7597ffdb47dfdef485834b7a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
+      "size": 42648,
+      "sha256": "abea33207b51ea854cd66adc9fa1aee3d8a9ee56221005ea6d37acfda0a44e50"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
+      "size": 40487,
+      "sha256": "0cf1424f8499df2050a2b74d185dac70279a131cccf58fa16f4d9be7a82a7550"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
+      "size": 73914,
+      "sha256": "379a2d54d4115cd81f311718be853e0e1ece3c39c6d99536d8a4f4768f3fee51"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
+      "size": 49126,
+      "sha256": "e330be18c5e5cf32b2e4888fca9755ced3d900fee48b1b3e0ee4fc0bea97baf7"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
+      "size": 90858,
+      "sha256": "2c17566679fb11f44c3abbe4d842d4086e2c2eed786d66520ccb5a087385cc0b"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
+      "size": 7868,
+      "sha256": "b14b1225db2eaab0db9478a7a92a72528b76195122b92a8a0393fb77d1bdd601"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
+      "size": 14756,
+      "sha256": "545fc4f66e1b011e19b46ba034c03a389afd77713f57bae3ed1e7ce913ac4df4"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
+      "size": 24406,
+      "sha256": "d92544cfac64eaeb4b03a108529fb206ea3d1f5843cae1872a4a531a9c8eb204"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
+      "size": 44830,
+      "sha256": "51978d7a3e0adb31c7a30eb9f05d89b7d7bd4a5410791ca42ee919285429500a"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
+      "size": 44538,
+      "sha256": "5527e7cd26558af4b1269ad0058c73b5a660dafb5be748c8656de4b9925bdd12"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
+      "size": 80584,
+      "sha256": "2600b7b85cdbe5c5a24b14d876b132158ce4396048d55f8525b21c7e69cc9057"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
+      "size": 9773,
+      "sha256": "4febdb5fa136452759fa40edaad2b99701d2e2fca5c12104d0e35310c1715881"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
+      "size": 17620,
+      "sha256": "5d0b203afd9260b0fe2634ee36d1be0996bf33c30845c91dbae4f285f8266ab3"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
+      "size": 33311,
+      "sha256": "239be07720bfd3e0cb3762c3df8959bcb6e6d60e5fa0ba84f3eefcf605b59142"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
+      "size": 60964,
+      "sha256": "284ee4770a1c39718e5015607ae2d78b319b2abf55fd6740ed197e2d26110c28"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
+      "size": 57864,
+      "sha256": "2cae1ac4b52f697d32be6876f8d346122169323d10c6c37ccd83f3ff0aefb9e8"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
+      "size": 110178,
+      "sha256": "924aa6fd43c165fa5140a1bb523b08c2bdd6af4d25823228de28c4d9922e48a7"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
+      "size": 48912,
+      "sha256": "298383743d2c4308b80c08ab9e086038d459a8b6571f3b8170b529cf7be5cb19"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
+      "size": 84858,
+      "sha256": "4c047ab6e33ac897d770f5be2e2b00cdc533c4f018fffeefbcb144f22ed60f50"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
+      "size": 10389,
+      "sha256": "43be81552f5e5d5c022420ffce6e04b38102bb8e2402db56ad1205115e37e70e"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
+      "size": 16402,
+      "sha256": "a9716b0da4d92084adbd319fed9a148620ff49b886cea55d1dac9870337d789c"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
+      "size": 25242,
+      "sha256": "dcf6af4b031453dcbb260616142967dede3e3f6a5ea3f8c6cf6b26672701ca8c"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
+      "size": 41602,
+      "sha256": "8125239d0695ad7d945c08b4a7701424d001ce7cc42d952bd6d6aa4d292e508f"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
+      "size": 45139,
+      "sha256": "0e578776be53dfe3bc449f3b5808c2d898e1058814ca8f6ed0791a2132d21f8c"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
+      "size": 74118,
+      "sha256": "9483411b0922ae00f86da6e184e75768c9b0768c51c5860d935c92c70fcba165"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
+      "size": 10398,
+      "sha256": "e83dd50de9ca2598283c0b52fad6ded52e80466b8cdd03f56a1577b900b1d51e"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
+      "size": 19066,
+      "sha256": "1a8665691dd68d400877c88f0187beb93e4ab83a4394df8a004f0d37a4c4a927"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
+      "size": 26280,
+      "sha256": "62d712afbe170ccb851e4e3a8f5fec28849953d2c391c25b47f0179fbb56e8bc"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
+      "size": 45764,
+      "sha256": "482cb4c7e16b4030d1a75da30ef96d4820d019fa6c127b790aa77b740d638827"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
+      "size": 40826,
+      "sha256": "f7230be328a6568314a3d21d0757f71253bb4b38fe3e6ea103324e577ca5b273"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
+      "size": 70546,
+      "sha256": "76dc29fe31c2e13b493ecdca5bbaddfa1b12447ca469c0f902bfb839b9432c9d"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
+      "size": 10538,
+      "sha256": "93cb10eddc0eb7a6e736b414e97a0da7c34dd15e0aad51bb06071bbbfc8c8cb7"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
+      "size": 18962,
+      "sha256": "12250a1a6aceac8c85bdae738dc82231685ded7b9849b941af39647e56a06f27"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
+      "size": 27587,
+      "sha256": "81d8185a8f5555dee854875111295694e6ab2530ed5f190d91bacf61dafa65dc"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
+      "size": 49394,
+      "sha256": "fb8372dc32d01565cbfc4711f72cef0d9fe716ec22c65e71478e25b9be8a43bb"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
+      "size": 45297,
+      "sha256": "037fe7dcf3cdf31872c9cded5730c1eb20ea7d5be39a17b24b63923d32ccf805"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
+      "size": 85102,
+      "sha256": "bc9da2ebb815ec0e8a2c356a24249bc23b7cc81ce353c3835dbe4a5da55554aa"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/index.html",
+      "size": 34709,
+      "sha256": "38f1d92c4c6d84336532aaba79b76ef65ef4053677f2a4cab5c5d5b00af04ea9"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/kvkk.html",
+      "size": 4323,
+      "sha256": "b7b3abf62bd51c9666d66eebca09d14f779e497bd4bbd228a7cffba661383d32"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/robots.txt",
+      "size": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "/pilates/lock-pilates-ufuktepe-kecioren-d94d95bc08/sitemap.xml",
       "size": 109,
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
@@ -15875,6 +17025,1126 @@
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
     {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/assets/index-DvV_XPdM.js",
+      "size": 355003,
+      "sha256": "5cda6ecedff7751d8f620a5831b877268f2402ce28340e6d0f4586dcdf1fd6b1"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/assets/index-Q4tZTtLY.css",
+      "size": 60441,
+      "sha256": "2b0f28ebc4180ecf27170df6d5224bb327e0b6c95fe6e85cd560739469ecc26e"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/assets/mark-05-O_IZbEAV.webp",
+      "size": 124402,
+      "sha256": "579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/brand/pilates/apple-touch-icon-05.png",
+      "size": 14050,
+      "sha256": "ebb1916eae3d075f58b7d17d1b8c854f20630eccc73008d9dd6cb195071d2e81"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/brand/pilates/favicon-05-32.png",
+      "size": 1384,
+      "sha256": "a31d3ee2011e132eee1d4b14a48d19a1d16198d107506beeab726b0004269a71"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/brand/pilates/favicon-05.svg",
+      "size": 21307,
+      "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/brand/pilates/og-cf29d22228e410fd7315.jpg",
+      "size": 209338,
+      "sha256": "0feaac508d78ee6fd521eec090020e980c9e437467c334728c6a79e27de064c1"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/brand/pilates/og-reformer.jpg",
+      "size": 123830,
+      "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/CREDITS.md",
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
+      "size": 44498,
+      "sha256": "bc3f646d1139038ee45be70cf9324e1d1a2a58ab02837740c3bb1d1886263ecd"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
+      "size": 79192,
+      "sha256": "af557bb5a6470388610562e60f6b8d6daf4eab7a1f4ec7f31b1a4830a3cbf267"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
+      "size": 6756,
+      "sha256": "442325ff7d41285df50a3d4736da0578087107e6aa8efc3a0b2b169dd8833302"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
+      "size": 12018,
+      "sha256": "6715eaf1f4c3b0590e9f2bc2f935db79b7a3e547c4bdc4a5ebbb40b5956af42a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
+      "size": 18251,
+      "sha256": "c6fe4e8ddc11a482f05ee80f57d36184d7d07821716f74a134cf821a074b8406"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
+      "size": 31780,
+      "sha256": "d5d92bb5610968d5380b39db4234b533505eb649346f6ecf08fc178c5d70a27a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
+      "size": 32775,
+      "sha256": "9a8abe74bf16f36b70c8227394f89d194dde9030116e2d6c3d193eeddb34991a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
+      "size": 57046,
+      "sha256": "6d994a6bb75cf1b3a3cdc2983d065a99572d8e31f2bf98b135113c16a4bbf8fd"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
+      "size": 45896,
+      "sha256": "ee2170e5c74b6d68b5a8d934e111dbcede551a6b8415d09124f204195ed8d0f6"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
+      "size": 80716,
+      "sha256": "cb976c4e97afdce6630f2382818155fc5fa0360b8d5ff56f2894b9bf2426c4a6"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
+      "size": 7486,
+      "sha256": "030e07929bfcab0ce9857fda3f901918234758426f6727bc75de8e86890d9dd2"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
+      "size": 13274,
+      "sha256": "d05a4f7d8fb0ac651ee19aa7c1aab6fdddde85e4e1960f431e365c1b32165404"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
+      "size": 19289,
+      "sha256": "3e3944e162e51c7c739d27a6c62e492687312f858c4b45776e15e936679d732c"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
+      "size": 34316,
+      "sha256": "244a5858c5f900cc411f2c76a757bee839455059265e186c388503f7d0b1890d"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
+      "size": 33374,
+      "sha256": "de304c9d7fe6d8f893ce5f1e9b5e6dacb7ea731dea2c51b3c18984237514acbc"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
+      "size": 57998,
+      "sha256": "1164b4690209e0444d29af622641a11202f0fbc8336b9fb73251807d425f1609"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
+      "size": 41137,
+      "sha256": "b47100b9a5b908454aa95096aaf0f0c3c189cbd74de5347b939b375f4c830b0b"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
+      "size": 4475,
+      "sha256": "aff75b82eb1a87a6c95e66c30778932781f85869e736e7665effc2e2df0a6fae"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
+      "size": 7540,
+      "sha256": "327c4ae74d3e58c8adccf6e30f8da7c0ca92840bc7271a3efdfcae635ddb6807"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
+      "size": 14809,
+      "sha256": "7f6bf1f8df32c3a44fae2fdc8c3ed5dfa451e0d77ea60d0b6e115b188946e721"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
+      "size": 24558,
+      "sha256": "f92d669f27affbb987e1cf766246340d936f6282978a52e96c97be022268d95a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
+      "size": 28733,
+      "sha256": "304d7cc6540e4a4fbe4624e74a23a1d12fc7f9d921c968cbdbafce5e0e7f0c2e"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
+      "size": 48670,
+      "sha256": "2279e1c8a2de8061772f370bc9935a3b7850e41919f912e1a8c1c3716dfb2279"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
+      "size": 50095,
+      "sha256": "e52a5963046f3c7f0212079aeb5948145cea9d8d1aa1ac5355c52dcf599e689a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
+      "size": 4920,
+      "sha256": "684702d16eb005b112280f043dbd879251fb441795f9231e03afc428f84098b5"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
+      "size": 8334,
+      "sha256": "8191ff4da6d05039c8102d4f056febcf52b62d293ac07cd739ed037235dfe18e"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
+      "size": 14826,
+      "sha256": "19f9a068f3cb34720e2d65093fef7652aece78f47bfa3ffd67c31fa8f90870e5"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
+      "size": 26116,
+      "sha256": "bbdd609cf5bdc4a09ca87660d4b569e7758a44fd25c8c52b1163dc4ccc59f2d3"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
+      "size": 28368,
+      "sha256": "2781f1a3eef62010cc337c586739f612731ab809d540c9f5d3abc35d330ab6ba"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
+      "size": 51044,
+      "sha256": "273de083a606933057343c5ed7c02b4ea7f1aa46643525f1bff370ffe9d593ac"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
+      "size": 38529,
+      "sha256": "36cc4938737224243b4d43ddeab38e195e06bc957877155b118dfe67433e3271"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
+      "size": 4690,
+      "sha256": "458512310136a610110200f05ef4ffc30caa1439311fad304a3e52ce3561ef71"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
+      "size": 7486,
+      "sha256": "c9188d6d822b18e1d06fe9c268eb778c168e8f5b84a3d0e17031c0de0549d16f"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
+      "size": 13697,
+      "sha256": "dd250b430797c6790c84beeca450af085370e0ea73f055ff77cb64a0f3bdbe7b"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
+      "size": 23266,
+      "sha256": "7280aee68a4cda029d21dc023f895898aa66fac6c2e660a5ace3b3dee1cec4f0"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
+      "size": 27275,
+      "sha256": "721a7291eeea0bf234048da51c014168b37efd3fac9a63725266489f6832320e"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
+      "size": 46668,
+      "sha256": "ae9427d9e18ba215ea77be44ee1c98f62fa909d576411356ddf0bbc869494ba1"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
+      "size": 46759,
+      "sha256": "e597fc37ef4598af15fe16027a6f99923823269acad6a2b7324eb1bfe64826bd"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
+      "size": 5557,
+      "sha256": "8670b0d7722276d2331cff508929bf9213e1d3d3f9e884cc5607aa46a029de2a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
+      "size": 9870,
+      "sha256": "29dc06ca5cf01610d89d0a1ce6328d644e5f9e5ec6c6fb5994d32e0e42a5a4c6"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
+      "size": 16485,
+      "sha256": "6aada321db657e7e86a3a4cb2d2bd467408e20b9f8ca037b0a5414d81c810ec8"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
+      "size": 29244,
+      "sha256": "f83e630bebe7a0f493ecc1222233cba64db5bd252e9212ae99e9b8676caab9b0"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
+      "size": 32283,
+      "sha256": "d77ad01fb4ae1dd68acdc5bdfc5e37df3802b7d538df7fefe603a8145f084808"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
+      "size": 56102,
+      "sha256": "5ccea649ea072905ea4b0d45f11a1b5be9e20fb54a2e095b05d2f00a2353138c"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
+      "size": 64147,
+      "sha256": "559fdd1f24b6ab1a263b6da740f51a2dc589dd6a634739533c5f9920c4d3d3a8"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
+      "size": 5753,
+      "sha256": "14ad98cd2e2bde082088568478e3f808d2d7113ad94eb89ff6239dc51484973f"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
+      "size": 10538,
+      "sha256": "7e1bf99d0c35883ff7316ec87ed533ca58b99a530b4dd248bba99e12d59c6825"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
+      "size": 24013,
+      "sha256": "b8f1eda1d49cb9a3078d55325f7c32f860974ca4ac68074b6fb8668dfd1c6c0f"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
+      "size": 47824,
+      "sha256": "0f6b3058bf93b650a7021308f61222167674c16bf69133930637fda07b2a8977"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
+      "size": 57178,
+      "sha256": "f6aca768e7f1f870a1e0397a981677da3f3cf1b6d19e817177bb4cd74e8188aa"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
+      "size": 105418,
+      "sha256": "8843604ef009981963a90462bb0f6d4830f2fe03346c50538117b55b24a11a9c"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
+      "size": 44784,
+      "sha256": "933c4740c0a2f30fb261c7a2ebe621a31c9cd949b60df53f3bfbcc5a817a3163"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
+      "size": 82604,
+      "sha256": "b54ae4ee9019efc9cf26592d13bb2658b5b7dec279758563e3c91ce01aba82fe"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
+      "size": 7330,
+      "sha256": "a6427826572c0c729ff0a768a64b5285edd206eb457079e0a01b1175ab5be40d"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
+      "size": 14026,
+      "sha256": "4a60c3ebf6b45fe24d8ad3771acdf86a26c57004af010e98c1ed071164a81617"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
+      "size": 22331,
+      "sha256": "5bbef7d0190d13705b54aa90029c35a5e8bda0ee7597ffdb47dfdef485834b7a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
+      "size": 42648,
+      "sha256": "abea33207b51ea854cd66adc9fa1aee3d8a9ee56221005ea6d37acfda0a44e50"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
+      "size": 40487,
+      "sha256": "0cf1424f8499df2050a2b74d185dac70279a131cccf58fa16f4d9be7a82a7550"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
+      "size": 73914,
+      "sha256": "379a2d54d4115cd81f311718be853e0e1ece3c39c6d99536d8a4f4768f3fee51"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
+      "size": 49126,
+      "sha256": "e330be18c5e5cf32b2e4888fca9755ced3d900fee48b1b3e0ee4fc0bea97baf7"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
+      "size": 90858,
+      "sha256": "2c17566679fb11f44c3abbe4d842d4086e2c2eed786d66520ccb5a087385cc0b"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
+      "size": 7868,
+      "sha256": "b14b1225db2eaab0db9478a7a92a72528b76195122b92a8a0393fb77d1bdd601"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
+      "size": 14756,
+      "sha256": "545fc4f66e1b011e19b46ba034c03a389afd77713f57bae3ed1e7ce913ac4df4"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
+      "size": 24406,
+      "sha256": "d92544cfac64eaeb4b03a108529fb206ea3d1f5843cae1872a4a531a9c8eb204"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
+      "size": 44830,
+      "sha256": "51978d7a3e0adb31c7a30eb9f05d89b7d7bd4a5410791ca42ee919285429500a"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
+      "size": 44538,
+      "sha256": "5527e7cd26558af4b1269ad0058c73b5a660dafb5be748c8656de4b9925bdd12"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
+      "size": 80584,
+      "sha256": "2600b7b85cdbe5c5a24b14d876b132158ce4396048d55f8525b21c7e69cc9057"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
+      "size": 9773,
+      "sha256": "4febdb5fa136452759fa40edaad2b99701d2e2fca5c12104d0e35310c1715881"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
+      "size": 17620,
+      "sha256": "5d0b203afd9260b0fe2634ee36d1be0996bf33c30845c91dbae4f285f8266ab3"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
+      "size": 33311,
+      "sha256": "239be07720bfd3e0cb3762c3df8959bcb6e6d60e5fa0ba84f3eefcf605b59142"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
+      "size": 60964,
+      "sha256": "284ee4770a1c39718e5015607ae2d78b319b2abf55fd6740ed197e2d26110c28"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
+      "size": 57864,
+      "sha256": "2cae1ac4b52f697d32be6876f8d346122169323d10c6c37ccd83f3ff0aefb9e8"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
+      "size": 110178,
+      "sha256": "924aa6fd43c165fa5140a1bb523b08c2bdd6af4d25823228de28c4d9922e48a7"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
+      "size": 48912,
+      "sha256": "298383743d2c4308b80c08ab9e086038d459a8b6571f3b8170b529cf7be5cb19"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
+      "size": 84858,
+      "sha256": "4c047ab6e33ac897d770f5be2e2b00cdc533c4f018fffeefbcb144f22ed60f50"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
+      "size": 10389,
+      "sha256": "43be81552f5e5d5c022420ffce6e04b38102bb8e2402db56ad1205115e37e70e"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
+      "size": 16402,
+      "sha256": "a9716b0da4d92084adbd319fed9a148620ff49b886cea55d1dac9870337d789c"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
+      "size": 25242,
+      "sha256": "dcf6af4b031453dcbb260616142967dede3e3f6a5ea3f8c6cf6b26672701ca8c"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
+      "size": 41602,
+      "sha256": "8125239d0695ad7d945c08b4a7701424d001ce7cc42d952bd6d6aa4d292e508f"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
+      "size": 45139,
+      "sha256": "0e578776be53dfe3bc449f3b5808c2d898e1058814ca8f6ed0791a2132d21f8c"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
+      "size": 74118,
+      "sha256": "9483411b0922ae00f86da6e184e75768c9b0768c51c5860d935c92c70fcba165"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
+      "size": 10398,
+      "sha256": "e83dd50de9ca2598283c0b52fad6ded52e80466b8cdd03f56a1577b900b1d51e"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
+      "size": 19066,
+      "sha256": "1a8665691dd68d400877c88f0187beb93e4ab83a4394df8a004f0d37a4c4a927"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
+      "size": 26280,
+      "sha256": "62d712afbe170ccb851e4e3a8f5fec28849953d2c391c25b47f0179fbb56e8bc"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
+      "size": 45764,
+      "sha256": "482cb4c7e16b4030d1a75da30ef96d4820d019fa6c127b790aa77b740d638827"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
+      "size": 40826,
+      "sha256": "f7230be328a6568314a3d21d0757f71253bb4b38fe3e6ea103324e577ca5b273"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
+      "size": 70546,
+      "sha256": "76dc29fe31c2e13b493ecdca5bbaddfa1b12447ca469c0f902bfb839b9432c9d"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
+      "size": 10538,
+      "sha256": "93cb10eddc0eb7a6e736b414e97a0da7c34dd15e0aad51bb06071bbbfc8c8cb7"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
+      "size": 18962,
+      "sha256": "12250a1a6aceac8c85bdae738dc82231685ded7b9849b941af39647e56a06f27"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
+      "size": 27587,
+      "sha256": "81d8185a8f5555dee854875111295694e6ab2530ed5f190d91bacf61dafa65dc"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
+      "size": 49394,
+      "sha256": "fb8372dc32d01565cbfc4711f72cef0d9fe716ec22c65e71478e25b9be8a43bb"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
+      "size": 45297,
+      "sha256": "037fe7dcf3cdf31872c9cded5730c1eb20ea7d5be39a17b24b63923d32ccf805"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
+      "size": 85102,
+      "sha256": "bc9da2ebb815ec0e8a2c356a24249bc23b7cc81ce353c3835dbe4a5da55554aa"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/index.html",
+      "size": 34904,
+      "sha256": "7c5d22dc33a6991f22e33e61214df1bde72b215e6b835b11bde3ea989cebe8b8"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/kvkk.html",
+      "size": 4389,
+      "sha256": "b2fde139a1038e787ed8aade5e6c7f01bf0fc0aa5ed49ef7ff5b6efbd7cdcaef"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/robots.txt",
+      "size": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "/pilates/sihirli-cember-pilates-cankaya-8cc07e6753/sitemap.xml",
+      "size": 109,
+      "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/assets/index-Cux9JvTt.js",
+      "size": 354820,
+      "sha256": "0b8394e12ff57468b3220cc3b3cd07b788734ff86edf4711ec9acf851642e4c2"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/assets/index-Q4tZTtLY.css",
+      "size": 60441,
+      "sha256": "2b0f28ebc4180ecf27170df6d5224bb327e0b6c95fe6e85cd560739469ecc26e"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/assets/mark-05-O_IZbEAV.webp",
+      "size": 124402,
+      "sha256": "579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/brand/pilates/apple-touch-icon-05.png",
+      "size": 14050,
+      "sha256": "ebb1916eae3d075f58b7d17d1b8c854f20630eccc73008d9dd6cb195071d2e81"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/brand/pilates/favicon-05-32.png",
+      "size": 1384,
+      "sha256": "a31d3ee2011e132eee1d4b14a48d19a1d16198d107506beeab726b0004269a71"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/brand/pilates/favicon-05.svg",
+      "size": 21307,
+      "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/brand/pilates/og-771d8b0a17c004924acb.jpg",
+      "size": 200646,
+      "sha256": "9b5e77faee4edba679d97cbaed05f03a8fb6aef60fccd291e50366e0432cb86d"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/brand/pilates/og-reformer.jpg",
+      "size": 123830,
+      "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/CREDITS.md",
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
+      "size": 44498,
+      "sha256": "bc3f646d1139038ee45be70cf9324e1d1a2a58ab02837740c3bb1d1886263ecd"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
+      "size": 79192,
+      "sha256": "af557bb5a6470388610562e60f6b8d6daf4eab7a1f4ec7f31b1a4830a3cbf267"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
+      "size": 6756,
+      "sha256": "442325ff7d41285df50a3d4736da0578087107e6aa8efc3a0b2b169dd8833302"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
+      "size": 12018,
+      "sha256": "6715eaf1f4c3b0590e9f2bc2f935db79b7a3e547c4bdc4a5ebbb40b5956af42a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
+      "size": 18251,
+      "sha256": "c6fe4e8ddc11a482f05ee80f57d36184d7d07821716f74a134cf821a074b8406"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
+      "size": 31780,
+      "sha256": "d5d92bb5610968d5380b39db4234b533505eb649346f6ecf08fc178c5d70a27a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
+      "size": 32775,
+      "sha256": "9a8abe74bf16f36b70c8227394f89d194dde9030116e2d6c3d193eeddb34991a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
+      "size": 57046,
+      "sha256": "6d994a6bb75cf1b3a3cdc2983d065a99572d8e31f2bf98b135113c16a4bbf8fd"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
+      "size": 45896,
+      "sha256": "ee2170e5c74b6d68b5a8d934e111dbcede551a6b8415d09124f204195ed8d0f6"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
+      "size": 80716,
+      "sha256": "cb976c4e97afdce6630f2382818155fc5fa0360b8d5ff56f2894b9bf2426c4a6"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
+      "size": 7486,
+      "sha256": "030e07929bfcab0ce9857fda3f901918234758426f6727bc75de8e86890d9dd2"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
+      "size": 13274,
+      "sha256": "d05a4f7d8fb0ac651ee19aa7c1aab6fdddde85e4e1960f431e365c1b32165404"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
+      "size": 19289,
+      "sha256": "3e3944e162e51c7c739d27a6c62e492687312f858c4b45776e15e936679d732c"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
+      "size": 34316,
+      "sha256": "244a5858c5f900cc411f2c76a757bee839455059265e186c388503f7d0b1890d"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
+      "size": 33374,
+      "sha256": "de304c9d7fe6d8f893ce5f1e9b5e6dacb7ea731dea2c51b3c18984237514acbc"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
+      "size": 57998,
+      "sha256": "1164b4690209e0444d29af622641a11202f0fbc8336b9fb73251807d425f1609"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
+      "size": 41137,
+      "sha256": "b47100b9a5b908454aa95096aaf0f0c3c189cbd74de5347b939b375f4c830b0b"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
+      "size": 4475,
+      "sha256": "aff75b82eb1a87a6c95e66c30778932781f85869e736e7665effc2e2df0a6fae"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
+      "size": 7540,
+      "sha256": "327c4ae74d3e58c8adccf6e30f8da7c0ca92840bc7271a3efdfcae635ddb6807"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
+      "size": 14809,
+      "sha256": "7f6bf1f8df32c3a44fae2fdc8c3ed5dfa451e0d77ea60d0b6e115b188946e721"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
+      "size": 24558,
+      "sha256": "f92d669f27affbb987e1cf766246340d936f6282978a52e96c97be022268d95a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
+      "size": 28733,
+      "sha256": "304d7cc6540e4a4fbe4624e74a23a1d12fc7f9d921c968cbdbafce5e0e7f0c2e"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
+      "size": 48670,
+      "sha256": "2279e1c8a2de8061772f370bc9935a3b7850e41919f912e1a8c1c3716dfb2279"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
+      "size": 50095,
+      "sha256": "e52a5963046f3c7f0212079aeb5948145cea9d8d1aa1ac5355c52dcf599e689a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
+      "size": 4920,
+      "sha256": "684702d16eb005b112280f043dbd879251fb441795f9231e03afc428f84098b5"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
+      "size": 8334,
+      "sha256": "8191ff4da6d05039c8102d4f056febcf52b62d293ac07cd739ed037235dfe18e"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
+      "size": 14826,
+      "sha256": "19f9a068f3cb34720e2d65093fef7652aece78f47bfa3ffd67c31fa8f90870e5"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
+      "size": 26116,
+      "sha256": "bbdd609cf5bdc4a09ca87660d4b569e7758a44fd25c8c52b1163dc4ccc59f2d3"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
+      "size": 28368,
+      "sha256": "2781f1a3eef62010cc337c586739f612731ab809d540c9f5d3abc35d330ab6ba"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
+      "size": 51044,
+      "sha256": "273de083a606933057343c5ed7c02b4ea7f1aa46643525f1bff370ffe9d593ac"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
+      "size": 38529,
+      "sha256": "36cc4938737224243b4d43ddeab38e195e06bc957877155b118dfe67433e3271"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
+      "size": 4690,
+      "sha256": "458512310136a610110200f05ef4ffc30caa1439311fad304a3e52ce3561ef71"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
+      "size": 7486,
+      "sha256": "c9188d6d822b18e1d06fe9c268eb778c168e8f5b84a3d0e17031c0de0549d16f"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
+      "size": 13697,
+      "sha256": "dd250b430797c6790c84beeca450af085370e0ea73f055ff77cb64a0f3bdbe7b"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
+      "size": 23266,
+      "sha256": "7280aee68a4cda029d21dc023f895898aa66fac6c2e660a5ace3b3dee1cec4f0"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
+      "size": 27275,
+      "sha256": "721a7291eeea0bf234048da51c014168b37efd3fac9a63725266489f6832320e"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
+      "size": 46668,
+      "sha256": "ae9427d9e18ba215ea77be44ee1c98f62fa909d576411356ddf0bbc869494ba1"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
+      "size": 46759,
+      "sha256": "e597fc37ef4598af15fe16027a6f99923823269acad6a2b7324eb1bfe64826bd"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
+      "size": 5557,
+      "sha256": "8670b0d7722276d2331cff508929bf9213e1d3d3f9e884cc5607aa46a029de2a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
+      "size": 9870,
+      "sha256": "29dc06ca5cf01610d89d0a1ce6328d644e5f9e5ec6c6fb5994d32e0e42a5a4c6"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
+      "size": 16485,
+      "sha256": "6aada321db657e7e86a3a4cb2d2bd467408e20b9f8ca037b0a5414d81c810ec8"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
+      "size": 29244,
+      "sha256": "f83e630bebe7a0f493ecc1222233cba64db5bd252e9212ae99e9b8676caab9b0"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
+      "size": 32283,
+      "sha256": "d77ad01fb4ae1dd68acdc5bdfc5e37df3802b7d538df7fefe603a8145f084808"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
+      "size": 56102,
+      "sha256": "5ccea649ea072905ea4b0d45f11a1b5be9e20fb54a2e095b05d2f00a2353138c"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
+      "size": 64147,
+      "sha256": "559fdd1f24b6ab1a263b6da740f51a2dc589dd6a634739533c5f9920c4d3d3a8"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
+      "size": 5753,
+      "sha256": "14ad98cd2e2bde082088568478e3f808d2d7113ad94eb89ff6239dc51484973f"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
+      "size": 10538,
+      "sha256": "7e1bf99d0c35883ff7316ec87ed533ca58b99a530b4dd248bba99e12d59c6825"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
+      "size": 24013,
+      "sha256": "b8f1eda1d49cb9a3078d55325f7c32f860974ca4ac68074b6fb8668dfd1c6c0f"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
+      "size": 47824,
+      "sha256": "0f6b3058bf93b650a7021308f61222167674c16bf69133930637fda07b2a8977"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
+      "size": 57178,
+      "sha256": "f6aca768e7f1f870a1e0397a981677da3f3cf1b6d19e817177bb4cd74e8188aa"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
+      "size": 105418,
+      "sha256": "8843604ef009981963a90462bb0f6d4830f2fe03346c50538117b55b24a11a9c"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
+      "size": 44784,
+      "sha256": "933c4740c0a2f30fb261c7a2ebe621a31c9cd949b60df53f3bfbcc5a817a3163"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
+      "size": 82604,
+      "sha256": "b54ae4ee9019efc9cf26592d13bb2658b5b7dec279758563e3c91ce01aba82fe"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
+      "size": 7330,
+      "sha256": "a6427826572c0c729ff0a768a64b5285edd206eb457079e0a01b1175ab5be40d"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
+      "size": 14026,
+      "sha256": "4a60c3ebf6b45fe24d8ad3771acdf86a26c57004af010e98c1ed071164a81617"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
+      "size": 22331,
+      "sha256": "5bbef7d0190d13705b54aa90029c35a5e8bda0ee7597ffdb47dfdef485834b7a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
+      "size": 42648,
+      "sha256": "abea33207b51ea854cd66adc9fa1aee3d8a9ee56221005ea6d37acfda0a44e50"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
+      "size": 40487,
+      "sha256": "0cf1424f8499df2050a2b74d185dac70279a131cccf58fa16f4d9be7a82a7550"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
+      "size": 73914,
+      "sha256": "379a2d54d4115cd81f311718be853e0e1ece3c39c6d99536d8a4f4768f3fee51"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
+      "size": 49126,
+      "sha256": "e330be18c5e5cf32b2e4888fca9755ced3d900fee48b1b3e0ee4fc0bea97baf7"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
+      "size": 90858,
+      "sha256": "2c17566679fb11f44c3abbe4d842d4086e2c2eed786d66520ccb5a087385cc0b"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
+      "size": 7868,
+      "sha256": "b14b1225db2eaab0db9478a7a92a72528b76195122b92a8a0393fb77d1bdd601"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
+      "size": 14756,
+      "sha256": "545fc4f66e1b011e19b46ba034c03a389afd77713f57bae3ed1e7ce913ac4df4"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
+      "size": 24406,
+      "sha256": "d92544cfac64eaeb4b03a108529fb206ea3d1f5843cae1872a4a531a9c8eb204"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
+      "size": 44830,
+      "sha256": "51978d7a3e0adb31c7a30eb9f05d89b7d7bd4a5410791ca42ee919285429500a"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
+      "size": 44538,
+      "sha256": "5527e7cd26558af4b1269ad0058c73b5a660dafb5be748c8656de4b9925bdd12"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
+      "size": 80584,
+      "sha256": "2600b7b85cdbe5c5a24b14d876b132158ce4396048d55f8525b21c7e69cc9057"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
+      "size": 9773,
+      "sha256": "4febdb5fa136452759fa40edaad2b99701d2e2fca5c12104d0e35310c1715881"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
+      "size": 17620,
+      "sha256": "5d0b203afd9260b0fe2634ee36d1be0996bf33c30845c91dbae4f285f8266ab3"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
+      "size": 33311,
+      "sha256": "239be07720bfd3e0cb3762c3df8959bcb6e6d60e5fa0ba84f3eefcf605b59142"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
+      "size": 60964,
+      "sha256": "284ee4770a1c39718e5015607ae2d78b319b2abf55fd6740ed197e2d26110c28"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
+      "size": 57864,
+      "sha256": "2cae1ac4b52f697d32be6876f8d346122169323d10c6c37ccd83f3ff0aefb9e8"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
+      "size": 110178,
+      "sha256": "924aa6fd43c165fa5140a1bb523b08c2bdd6af4d25823228de28c4d9922e48a7"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
+      "size": 48912,
+      "sha256": "298383743d2c4308b80c08ab9e086038d459a8b6571f3b8170b529cf7be5cb19"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
+      "size": 84858,
+      "sha256": "4c047ab6e33ac897d770f5be2e2b00cdc533c4f018fffeefbcb144f22ed60f50"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
+      "size": 10389,
+      "sha256": "43be81552f5e5d5c022420ffce6e04b38102bb8e2402db56ad1205115e37e70e"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
+      "size": 16402,
+      "sha256": "a9716b0da4d92084adbd319fed9a148620ff49b886cea55d1dac9870337d789c"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
+      "size": 25242,
+      "sha256": "dcf6af4b031453dcbb260616142967dede3e3f6a5ea3f8c6cf6b26672701ca8c"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
+      "size": 41602,
+      "sha256": "8125239d0695ad7d945c08b4a7701424d001ce7cc42d952bd6d6aa4d292e508f"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
+      "size": 45139,
+      "sha256": "0e578776be53dfe3bc449f3b5808c2d898e1058814ca8f6ed0791a2132d21f8c"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
+      "size": 74118,
+      "sha256": "9483411b0922ae00f86da6e184e75768c9b0768c51c5860d935c92c70fcba165"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
+      "size": 10398,
+      "sha256": "e83dd50de9ca2598283c0b52fad6ded52e80466b8cdd03f56a1577b900b1d51e"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
+      "size": 19066,
+      "sha256": "1a8665691dd68d400877c88f0187beb93e4ab83a4394df8a004f0d37a4c4a927"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
+      "size": 26280,
+      "sha256": "62d712afbe170ccb851e4e3a8f5fec28849953d2c391c25b47f0179fbb56e8bc"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
+      "size": 45764,
+      "sha256": "482cb4c7e16b4030d1a75da30ef96d4820d019fa6c127b790aa77b740d638827"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
+      "size": 40826,
+      "sha256": "f7230be328a6568314a3d21d0757f71253bb4b38fe3e6ea103324e577ca5b273"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
+      "size": 70546,
+      "sha256": "76dc29fe31c2e13b493ecdca5bbaddfa1b12447ca469c0f902bfb839b9432c9d"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
+      "size": 10538,
+      "sha256": "93cb10eddc0eb7a6e736b414e97a0da7c34dd15e0aad51bb06071bbbfc8c8cb7"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
+      "size": 18962,
+      "sha256": "12250a1a6aceac8c85bdae738dc82231685ded7b9849b941af39647e56a06f27"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
+      "size": 27587,
+      "sha256": "81d8185a8f5555dee854875111295694e6ab2530ed5f190d91bacf61dafa65dc"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
+      "size": 49394,
+      "sha256": "fb8372dc32d01565cbfc4711f72cef0d9fe716ec22c65e71478e25b9be8a43bb"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
+      "size": 45297,
+      "sha256": "037fe7dcf3cdf31872c9cded5730c1eb20ea7d5be39a17b24b63923d32ccf805"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
+      "size": 85102,
+      "sha256": "bc9da2ebb815ec0e8a2c356a24249bc23b7cc81ce353c3835dbe4a5da55554aa"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/index.html",
+      "size": 34561,
+      "sha256": "bfe3575d622a4ece0f686614c9de8eac94302ee3f69ef7824e663008a73c5915"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/kvkk.html",
+      "size": 4308,
+      "sha256": "e7c71ec09032019da4413959c28937678f2037cf824bb0bc1744454b6ec214ad"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/robots.txt",
+      "size": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "/pilates/srp-pilates-cankaya-ec40c72606/sitemap.xml",
+      "size": 109,
+      "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
+    },
+    {
       "path": "/pilates/step-pilates-cankaya-b180a83b87/assets/index-Bmkwx0KS.js",
       "size": 354833,
       "sha256": "faa49e4e90a27d640d07828179ee51ff25cd8693dd64b03a033d8c91e9a82fce"
@@ -16431,6 +18701,566 @@
     },
     {
       "path": "/pilates/step-pilates-cankaya-b180a83b87/sitemap.xml",
+      "size": 109,
+      "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/assets/index-C6AxhT1m.js",
+      "size": 354997,
+      "sha256": "9ce49a8355e422844b2fa0dc4a7ec29b1e59a13df78f14aa0a65cfe6de411686"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/assets/index-Q4tZTtLY.css",
+      "size": 60441,
+      "sha256": "2b0f28ebc4180ecf27170df6d5224bb327e0b6c95fe6e85cd560739469ecc26e"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/assets/mark-05-O_IZbEAV.webp",
+      "size": 124402,
+      "sha256": "579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/brand/pilates/apple-touch-icon-05.png",
+      "size": 14050,
+      "sha256": "ebb1916eae3d075f58b7d17d1b8c854f20630eccc73008d9dd6cb195071d2e81"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/brand/pilates/favicon-05-32.png",
+      "size": 1384,
+      "sha256": "a31d3ee2011e132eee1d4b14a48d19a1d16198d107506beeab726b0004269a71"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/brand/pilates/favicon-05.svg",
+      "size": 21307,
+      "sha256": "ecf5dfd12e7510640a240b436c3677d87b9364093902075570525cb5481bbc82"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/brand/pilates/og-d3e6843fa0fe62d8d08a.jpg",
+      "size": 213703,
+      "sha256": "83ef79c3b4710257da3250624e0447a0643270229649c1222d7ec5046b4ab6d3"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/brand/pilates/og-reformer-05.jpg",
+      "size": 138234,
+      "sha256": "0c1270eb4a0636fa29506b36b4e915145e1a17982ff8f903845694f4b6495d3a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/brand/pilates/og-reformer.jpg",
+      "size": 123830,
+      "sha256": "570fffa1c00297a026b7f43e879ea578a63b62a72bb90395c41f373730a48742"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/CREDITS.md",
+      "size": 3928,
+      "sha256": "c8ff8aca8239dd12452788364936910ade65296d03906dc891aead86147ab8f5"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.avif",
+      "size": 44498,
+      "sha256": "bc3f646d1139038ee45be70cf9324e1d1a2a58ab02837740c3bb1d1886263ecd"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-1200.webp",
+      "size": 79192,
+      "sha256": "af557bb5a6470388610562e60f6b8d6daf4eab7a1f4ec7f31b1a4830a3cbf267"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.avif",
+      "size": 6756,
+      "sha256": "442325ff7d41285df50a3d4736da0578087107e6aa8efc3a0b2b169dd8833302"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-320.webp",
+      "size": 12018,
+      "sha256": "6715eaf1f4c3b0590e9f2bc2f935db79b7a3e547c4bdc4a5ebbb40b5956af42a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.avif",
+      "size": 18251,
+      "sha256": "c6fe4e8ddc11a482f05ee80f57d36184d7d07821716f74a134cf821a074b8406"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-640.webp",
+      "size": 31780,
+      "sha256": "d5d92bb5610968d5380b39db4234b533505eb649346f6ecf08fc178c5d70a27a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.avif",
+      "size": 32775,
+      "sha256": "9a8abe74bf16f36b70c8227394f89d194dde9030116e2d6c3d193eeddb34991a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_cadillac_private_1796819529661-ae58a125d5-960.webp",
+      "size": 57046,
+      "sha256": "6d994a6bb75cf1b3a3cdc2983d065a99572d8e31f2bf98b135113c16a4bbf8fd"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.avif",
+      "size": 45896,
+      "sha256": "ee2170e5c74b6d68b5a8d934e111dbcede551a6b8415d09124f204195ed8d0f6"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-1200.webp",
+      "size": 80716,
+      "sha256": "cb976c4e97afdce6630f2382818155fc5fa0360b8d5ff56f2894b9bf2426c4a6"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.avif",
+      "size": 7486,
+      "sha256": "030e07929bfcab0ce9857fda3f901918234758426f6727bc75de8e86890d9dd2"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-320.webp",
+      "size": 13274,
+      "sha256": "d05a4f7d8fb0ac651ee19aa7c1aab6fdddde85e4e1960f431e365c1b32165404"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.avif",
+      "size": 19289,
+      "sha256": "3e3944e162e51c7c739d27a6c62e492687312f858c4b45776e15e936679d732c"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-640.webp",
+      "size": 34316,
+      "sha256": "244a5858c5f900cc411f2c76a757bee839455059265e186c388503f7d0b1890d"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.avif",
+      "size": 33374,
+      "sha256": "de304c9d7fe6d8f893ce5f1e9b5e6dacb7ea731dea2c51b3c18984237514acbc"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_group_reformer_1796819528675-ab7335b6e7-960.webp",
+      "size": 57998,
+      "sha256": "1164b4690209e0444d29af622641a11202f0fbc8336b9fb73251807d425f1609"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.avif",
+      "size": 41137,
+      "sha256": "b47100b9a5b908454aa95096aaf0f0c3c189cbd74de5347b939b375f4c830b0b"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.avif",
+      "size": 4475,
+      "sha256": "aff75b82eb1a87a6c95e66c30778932781f85869e736e7665effc2e2df0a6fae"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-320.webp",
+      "size": 7540,
+      "sha256": "327c4ae74d3e58c8adccf6e30f8da7c0ca92840bc7271a3efdfcae635ddb6807"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.avif",
+      "size": 14809,
+      "sha256": "7f6bf1f8df32c3a44fae2fdc8c3ed5dfa451e0d77ea60d0b6e115b188946e721"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-640.webp",
+      "size": 24558,
+      "sha256": "f92d669f27affbb987e1cf766246340d936f6282978a52e96c97be022268d95a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.avif",
+      "size": 28733,
+      "sha256": "304d7cc6540e4a4fbe4624e74a23a1d12fc7f9d921c968cbdbafce5e0e7f0c2e"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/class_mat_yoga_1796819530736-a85dfec7e4-960.webp",
+      "size": 48670,
+      "sha256": "2279e1c8a2de8061772f370bc9935a3b7850e41919f912e1a8c1c3716dfb2279"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.avif",
+      "size": 50095,
+      "sha256": "e52a5963046f3c7f0212079aeb5948145cea9d8d1aa1ac5355c52dcf599e689a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.avif",
+      "size": 4920,
+      "sha256": "684702d16eb005b112280f043dbd879251fb441795f9231e03afc428f84098b5"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-320.webp",
+      "size": 8334,
+      "sha256": "8191ff4da6d05039c8102d4f056febcf52b62d293ac07cd739ed037235dfe18e"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.avif",
+      "size": 14826,
+      "sha256": "19f9a068f3cb34720e2d65093fef7652aece78f47bfa3ffd67c31fa8f90870e5"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-640.webp",
+      "size": 26116,
+      "sha256": "bbdd609cf5bdc4a09ca87660d4b569e7758a44fd25c8c52b1163dc4ccc59f2d3"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.avif",
+      "size": 28368,
+      "sha256": "2781f1a3eef62010cc337c586739f612731ab809d540c9f5d3abc35d330ab6ba"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/hero_reformer_studio_1796819527894-d6b4932f7c-960.webp",
+      "size": 51044,
+      "sha256": "273de083a606933057343c5ed7c02b4ea7f1aa46643525f1bff370ffe9d593ac"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.avif",
+      "size": 38529,
+      "sha256": "36cc4938737224243b4d43ddeab38e195e06bc957877155b118dfe67433e3271"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.avif",
+      "size": 4690,
+      "sha256": "458512310136a610110200f05ef4ffc30caa1439311fad304a3e52ce3561ef71"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-320.webp",
+      "size": 7486,
+      "sha256": "c9188d6d822b18e1d06fe9c268eb778c168e8f5b84a3d0e17031c0de0549d16f"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.avif",
+      "size": 13697,
+      "sha256": "dd250b430797c6790c84beeca450af085370e0ea73f055ff77cb64a0f3bdbe7b"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-640.webp",
+      "size": 23266,
+      "sha256": "7280aee68a4cda029d21dc023f895898aa66fac6c2e660a5ace3b3dee1cec4f0"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.avif",
+      "size": 27275,
+      "sha256": "721a7291eeea0bf234048da51c014168b37efd3fac9a63725266489f6832320e"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_changing_sanctuary_1796830813983-862951d588-960.webp",
+      "size": 46668,
+      "sha256": "ae9427d9e18ba215ea77be44ee1c98f62fa909d576411356ddf0bbc869494ba1"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.avif",
+      "size": 46759,
+      "sha256": "e597fc37ef4598af15fe16027a6f99923823269acad6a2b7324eb1bfe64826bd"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.avif",
+      "size": 5557,
+      "sha256": "8670b0d7722276d2331cff508929bf9213e1d3d3f9e884cc5607aa46a029de2a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-320.webp",
+      "size": 9870,
+      "sha256": "29dc06ca5cf01610d89d0a1ce6328d644e5f9e5ec6c6fb5994d32e0e42a5a4c6"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.avif",
+      "size": 16485,
+      "sha256": "6aada321db657e7e86a3a4cb2d2bd467408e20b9f8ca037b0a5414d81c810ec8"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-640.webp",
+      "size": 29244,
+      "sha256": "f83e630bebe7a0f493ecc1222233cba64db5bd252e9212ae99e9b8676caab9b0"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.avif",
+      "size": 32283,
+      "sha256": "d77ad01fb4ae1dd68acdc5bdfc5e37df3802b7d538df7fefe603a8145f084808"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_lounge_tea_1796830809868-76846e92ac-960.webp",
+      "size": 56102,
+      "sha256": "5ccea649ea072905ea4b0d45f11a1b5be9e20fb54a2e095b05d2f00a2353138c"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.avif",
+      "size": 64147,
+      "sha256": "559fdd1f24b6ab1a263b6da740f51a2dc589dd6a634739533c5f9920c4d3d3a8"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.avif",
+      "size": 5753,
+      "sha256": "14ad98cd2e2bde082088568478e3f808d2d7113ad94eb89ff6239dc51484973f"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_props_cork_1796830813181-a043c538d3-320.webp",
+      "size": 10538,
+      "sha256": "7e1bf99d0c35883ff7316ec87ed533ca58b99a530b4dd248bba99e12d59c6825"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.avif",
+      "size": 24013,
+      "sha256": "b8f1eda1d49cb9a3078d55325f7c32f860974ca4ac68074b6fb8668dfd1c6c0f"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_props_cork_1796830813181-a043c538d3-640.webp",
+      "size": 47824,
+      "sha256": "0f6b3058bf93b650a7021308f61222167674c16bf69133930637fda07b2a8977"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.avif",
+      "size": 57178,
+      "sha256": "f6aca768e7f1f870a1e0397a981677da3f3cf1b6d19e817177bb4cd74e8188aa"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_props_cork_1796830813181-a043c538d3-960.webp",
+      "size": 105418,
+      "sha256": "8843604ef009981963a90462bb0f6d4830f2fe03346c50538117b55b24a11a9c"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.avif",
+      "size": 44784,
+      "sha256": "933c4740c0a2f30fb261c7a2ebe621a31c9cd949b60df53f3bfbcc5a817a3163"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_springs_detail_1796830811347-4942541d8c-1024.webp",
+      "size": 82604,
+      "sha256": "b54ae4ee9019efc9cf26592d13bb2658b5b7dec279758563e3c91ce01aba82fe"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.avif",
+      "size": 7330,
+      "sha256": "a6427826572c0c729ff0a768a64b5285edd206eb457079e0a01b1175ab5be40d"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_springs_detail_1796830811347-4942541d8c-320.webp",
+      "size": 14026,
+      "sha256": "4a60c3ebf6b45fe24d8ad3771acdf86a26c57004af010e98c1ed071164a81617"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.avif",
+      "size": 22331,
+      "sha256": "5bbef7d0190d13705b54aa90029c35a5e8bda0ee7597ffdb47dfdef485834b7a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_springs_detail_1796830811347-4942541d8c-640.webp",
+      "size": 42648,
+      "sha256": "abea33207b51ea854cd66adc9fa1aee3d8a9ee56221005ea6d37acfda0a44e50"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.avif",
+      "size": 40487,
+      "sha256": "0cf1424f8499df2050a2b74d185dac70279a131cccf58fa16f4d9be7a82a7550"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_springs_detail_1796830811347-4942541d8c-960.webp",
+      "size": 73914,
+      "sha256": "379a2d54d4115cd81f311718be853e0e1ece3c39c6d99536d8a4f4768f3fee51"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.avif",
+      "size": 49126,
+      "sha256": "e330be18c5e5cf32b2e4888fca9755ced3d900fee48b1b3e0ee4fc0bea97baf7"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-1024.webp",
+      "size": 90858,
+      "sha256": "2c17566679fb11f44c3abbe4d842d4086e2c2eed786d66520ccb5a087385cc0b"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.avif",
+      "size": 7868,
+      "sha256": "b14b1225db2eaab0db9478a7a92a72528b76195122b92a8a0393fb77d1bdd601"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-320.webp",
+      "size": 14756,
+      "sha256": "545fc4f66e1b011e19b46ba034c03a389afd77713f57bae3ed1e7ce913ac4df4"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.avif",
+      "size": 24406,
+      "sha256": "d92544cfac64eaeb4b03a108529fb206ea3d1f5843cae1872a4a531a9c8eb204"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-640.webp",
+      "size": 44830,
+      "sha256": "51978d7a3e0adb31c7a30eb9f05d89b7d7bd4a5410791ca42ee919285429500a"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.avif",
+      "size": 44538,
+      "sha256": "5527e7cd26558af4b1269ad0058c73b5a660dafb5be748c8656de4b9925bdd12"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_stretching_flow_1796830813190-c364c644d1-960.webp",
+      "size": 80584,
+      "sha256": "2600b7b85cdbe5c5a24b14d876b132158ce4396048d55f8525b21c7e69cc9057"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.avif",
+      "size": 9773,
+      "sha256": "4febdb5fa136452759fa40edaad2b99701d2e2fca5c12104d0e35310c1715881"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-320.webp",
+      "size": 17620,
+      "sha256": "5d0b203afd9260b0fe2634ee36d1be0996bf33c30845c91dbae4f285f8266ab3"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.avif",
+      "size": 33311,
+      "sha256": "239be07720bfd3e0cb3762c3df8959bcb6e6d60e5fa0ba84f3eefcf605b59142"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-640.webp",
+      "size": 60964,
+      "sha256": "284ee4770a1c39718e5015607ae2d78b319b2abf55fd6740ed197e2d26110c28"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.avif",
+      "size": 57864,
+      "sha256": "2cae1ac4b52f697d32be6876f8d346122169323d10c6c37ccd83f3ff0aefb9e8"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/studio_wunda_chair_1796830814019-1f28ec2fdd-896.webp",
+      "size": 110178,
+      "sha256": "924aa6fd43c165fa5140a1bb523b08c2bdd6af4d25823228de28c4d9922e48a7"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.avif",
+      "size": 48912,
+      "sha256": "298383743d2c4308b80c08ab9e086038d459a8b6571f3b8170b529cf7be5cb19"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_male_demo-02c0d05f7b-1024.webp",
+      "size": 84858,
+      "sha256": "4c047ab6e33ac897d770f5be2e2b00cdc533c4f018fffeefbcb144f22ed60f50"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.avif",
+      "size": 10389,
+      "sha256": "43be81552f5e5d5c022420ffce6e04b38102bb8e2402db56ad1205115e37e70e"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_male_demo-02c0d05f7b-320.webp",
+      "size": 16402,
+      "sha256": "a9716b0da4d92084adbd319fed9a148620ff49b886cea55d1dac9870337d789c"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.avif",
+      "size": 25242,
+      "sha256": "dcf6af4b031453dcbb260616142967dede3e3f6a5ea3f8c6cf6b26672701ca8c"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_male_demo-02c0d05f7b-640.webp",
+      "size": 41602,
+      "sha256": "8125239d0695ad7d945c08b4a7701424d001ce7cc42d952bd6d6aa4d292e508f"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.avif",
+      "size": 45139,
+      "sha256": "0e578776be53dfe3bc449f3b5808c2d898e1058814ca8f6ed0791a2132d21f8c"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_male_demo-02c0d05f7b-960.webp",
+      "size": 74118,
+      "sha256": "9483411b0922ae00f86da6e184e75768c9b0768c51c5860d935c92c70fcba165"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.avif",
+      "size": 10398,
+      "sha256": "e83dd50de9ca2598283c0b52fad6ded52e80466b8cdd03f56a1577b900b1d51e"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_one_1796819530881-016ae99113-320.webp",
+      "size": 19066,
+      "sha256": "1a8665691dd68d400877c88f0187beb93e4ab83a4394df8a004f0d37a4c4a927"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.avif",
+      "size": 26280,
+      "sha256": "62d712afbe170ccb851e4e3a8f5fec28849953d2c391c25b47f0179fbb56e8bc"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_one_1796819530881-016ae99113-640.webp",
+      "size": 45764,
+      "sha256": "482cb4c7e16b4030d1a75da30ef96d4820d019fa6c127b790aa77b740d638827"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.avif",
+      "size": 40826,
+      "sha256": "f7230be328a6568314a3d21d0757f71253bb4b38fe3e6ea103324e577ca5b273"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_one_1796819530881-016ae99113-896.webp",
+      "size": 70546,
+      "sha256": "76dc29fe31c2e13b493ecdca5bbaddfa1b12447ca469c0f902bfb839b9432c9d"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.avif",
+      "size": 10538,
+      "sha256": "93cb10eddc0eb7a6e736b414e97a0da7c34dd15e0aad51bb06071bbbfc8c8cb7"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-320.webp",
+      "size": 18962,
+      "sha256": "12250a1a6aceac8c85bdae738dc82231685ded7b9849b941af39647e56a06f27"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.avif",
+      "size": 27587,
+      "sha256": "81d8185a8f5555dee854875111295694e6ab2530ed5f190d91bacf61dafa65dc"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-640.webp",
+      "size": 49394,
+      "sha256": "fb8372dc32d01565cbfc4711f72cef0d9fe716ec22c65e71478e25b9be8a43bb"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.avif",
+      "size": 45297,
+      "sha256": "037fe7dcf3cdf31872c9cded5730c1eb20ea7d5be39a17b24b63923d32ccf805"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/images/optimized/trainer_portrait_two_1796819531921-6291d0891c-896.webp",
+      "size": 85102,
+      "sha256": "bc9da2ebb815ec0e8a2c356a24249bc23b7cc81ce353c3835dbe4a5da55554aa"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/index.html",
+      "size": 34904,
+      "sha256": "bca75c0d7013198c8a4f570864508207c635b084fdbbfbfeae812f0554d6fe40"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/kvkk.html",
+      "size": 4423,
+      "sha256": "535a3255ae502b8e41038116f4f19cafebdb0c6e99b4d624525630e3a7d0ed2b"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/robots.txt",
+      "size": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "/pilates/take-care-pilates-studyo-cankaya-c39d83efb9/sitemap.xml",
       "size": 109,
       "sha256": "63835cfef3e52851c5fda3c47603a3a40f7da0784eedf8c8b068effb20e07ac2"
     },
