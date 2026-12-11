@@ -6,7 +6,7 @@
   "targetCount": 25,
   "source": "Ana Google Sheets İşletmeler; 11 Aralık güncel ihracı",
   "measurement": {
-    "startsAt": "Her işletmenin doğrulanmış ilk gerçek gönderimi; henüz başlamadı",
+    "startsAt": "Her işletmenin doğrulanmış ilk gerçek gönderimi; gönderilmeyenlerin süresi başlamaz",
     "priceRequestWindowDays": 7,
     "firstPaymentWindowDays": 30
   },
@@ -20,9 +20,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/heda-pilates-studyo-yenimahalle-db3ea63270/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T11:44:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/heda-pilates-studyo-yenimahalle-db3ea63270/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 2,
@@ -33,9 +37,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/art-y-pilates-studyo-cankaya-420492ca4f/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T11:47:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/art-y-pilates-studyo-cankaya-420492ca4f/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 3,
@@ -46,9 +54,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/new-body-pilates-studio-cankaya-e9f5c6114f/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T11:49:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/new-body-pilates-studio-cankaya-e9f5c6114f/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 4,
@@ -59,9 +71,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/caglar-pilates-studio-kecioren-c4cb20b006/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T11:51:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/caglar-pilates-studio-kecioren-c4cb20b006/",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 5,
@@ -72,9 +88,13 @@
       "preparedIn": "previous-20",
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/only-pilates-studio-cankaya-a1d95bddc7/",
-      "sendStatus": "Gönderilmedi",
-      "firstSentAt": null,
-      "consentStatus": "Belirsiz"
+      "sendStatus": "Gönderildi",
+      "firstSentAt": "2026-12-11T11:55:00+03:00",
+      "consentStatus": "Belirsiz",
+      "firstSentAtPrecision": "minute",
+      "messageVersion": "2026-12-11",
+      "sentDemoUrl": "https://demo.agensstudio.com/pilates/only-pilates-studio-cankaya-a1d95bddc7/?v=20261211",
+      "lastObservedWhatsAppStatus": "Teslim edildi"
     },
     {
       "order": 6,
