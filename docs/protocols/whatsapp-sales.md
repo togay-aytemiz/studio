@@ -2,7 +2,7 @@
 
 Bu protokol ilk demo paylaşımını ve ilgilenen müşteriye paket PDF'si gönderimini yönetir. Mesajları hazırlamak veya bu protokolü yazmak, dışarıya gönderim talimatı değildir. Kullanıcı belirli müşteri için gönderim istediğinde aşağıdaki akışı uygula.
 
-**Güncel durum (11 Aralık 2026): 35 demo yayında, toplam 15 işletmeye ilk mesaj gönderildi.** Önceki 10 işletmeden sonra, bugünkü 25 işletmelik seçkinin Heda, Art’y, New Body, Çağlar ve Only kayıtlarına onaylı kısa mesaj birer kez gönderildi; beşinde de Teslim edildi ve her gönderim sonrası demo/Maps/telefon kontrolü doğrulandı. Bu seçkide kalan 20 işletme henüz mesaj almadı. Only'ye gönderilen tam URL'nin `?v=20261211` sürümü kendi Not alanında korunur; canonical demo bağlantısı değişmedi. Bu beşlik gönderim talimatı tamamlandı. Kalan işletmeler, tekrar ilk mesaj veya takip/PDF gönderimi ayrıca kullanıcı talimatı gerektirir. Hazırlık/yayın gönderim sayılmaz; kullanıcı testleri işletme gönderimi sayılmaz.
+**Güncel durum (11 Aralık 2026): 35 demo yayında, toplam 25 işletmeye ilk mesaj gönderildi.** Önceki 10 işletmeden sonra, bugünkü 25 işletmelik seçkinin ilk beşine ve kalan yirmiden sıradaki on işletmeye onaylı kısa mesaj birer kez gönderildi. Seçkide 15 gönderildi, 10 gönderilmedi. Son on gönderimin dokuzunda Teslim edildi; Step Pilates'te son gözlem Gönderildi. Her gönderim sonrası tam demo URL'si, Maps, adres ve telefon eşleşmesi kontrol edilip aynı kayda hemen işlendi. Bedformer'dan gelen standart karşılama fiyat/kapsam talebi veya satın alma onayı sayılmaz. Only'nin önceki `?v=20261211` tam gönderilen URL'si Not alanında korunur, canonical bağlantı aynı kalır. İki gönderim talimatı da tamamlandı; kalan on işletme, tekrar ilk mesaj veya takip/PDF için ayrıca kullanıcı talimatı gerekir. Kullanıcıya 7 günlük takip görüşmesi hatırlatması 18 Aralık 2026 saat 14:00 Europe/Istanbul'a güncellendi; otomatik müşteri mesajı gönderilmez. Hazırlık/yayın ve kullanıcı testleri işletme gönderimi sayılmaz.
 
 ## Demo hazırlama ve yayın yetkisi
 
@@ -61,7 +61,7 @@ Tablo erişilemiyorsa müşteri/link eşleştirmesini eski görüntüden güncel
 
 ### Her gönderimden sonra, sonraki işletmeye geçmeden kontrol
 
-Aşağıdaki akış her işletme için tek tek tamamlanır. Beş mesajı topluca gönderip kontrolleri sona bırakma. Gönderim öncesindeki alıcı, mükerrer mesaj ve OG ön izleme kapısı aynen geçerlidir.
+Aşağıdaki akış her işletme için tek tek tamamlanır. Mesajları topluca gönderip kontrolleri sona bırakma. Gönderim öncesindeki alıcı, mükerrer mesaj ve OG ön izleme kapısı aynen geçerlidir.
 
 1. **Gerçek gönderimi doğrula.** Doğru WhatsApp görüşmesinde az önce gönderilen yeni mesaj balonunu, tam içeriğini ve görünen tarih/saat ile gerçek durumunu kontrol et; PDF gönderimiyse doğru belge balonunu da doğrula. Bekleyen veya başarısız işaretinde “gönderildi” deme. Gönderildi, teslim edildi ve okundu durumlarını birbirinin yerine kullanma. Kullanıcı adı görünen alıcının profil telefonunu doğrula; telefon gizliyse WhatsApp'ın tam telefon aramasında aynı hesap için gösterdiği açık “Bu numarayla eşleşiyor” sonucunu kullan ve bu kanıt sınırını not et.
 2. **Gönderilen tam URL'yi yeniden aç.** Yeni mesajdaki demo bağlantısını, varsa sürüm sorgusu dahil birebir aç. Doğru işletmenin ana ekranının gerçekten yüklendiğini, işletme adını ve iletişim bilgilerini kontrol et. Mesajdaki adres yerine başka canonical adresi veya yerel demoyu kontrol etmiş gibi davranma; yanlış işletme, açılış hatası veya eksik iletişim kontrolüyle ilerleme.

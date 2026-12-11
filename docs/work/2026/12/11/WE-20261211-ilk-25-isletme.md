@@ -126,3 +126,72 @@
 - BağımsızsonGO:başlangıca göreyalnız15G/I/Mhücresi,TakipB10/B11beklenen5gönderimhesabı;16formül,Hizin,Jyanıt,KL,tümcanonicalE-Fvediğer685kayıtbirebirkorundu. Son4Mdeltasıöncekinotprefixlerinitümüylekorudu. SeçkiJSON5sent20unsent,T0dakikahassasiyeti,OnlysentURLve18Aralık12tekhatırlatmasıuyumlu. Yanıtveödemeuydurulmadı.
 - Sourcecanonicalsnapshot/import690kayıt/565taslak/562cep sonSHAileeşitlendi;690normalizedpublicişletmeverisideğişmedi.13importertestigeçti;son4not/hashesmetadataaktarımındaaynıtestgereksiztekrarlanmadı. READMEgüncel35yayında/15gerçekişletmegönderimi/buseçki5sent20bekliyor. İki diffcheckgeçti. Buildveyayındeğişmedi;kimseyeekPDF/takip/testveyatekrarmesajgönderilmedi.
 - **Durum** · Kullanıcınınyetkilendirdiği5ilkmesajvehersendsonrasıkontrol/kayıttamamlandı. HerbirindeTeslimedildigörüldü;Okunduveyamüşteriyanıtıiddiasıyok. Kalan20içingönderimtalimatıbeklenir. NewBodyikincilWhatsAppprofiladresayrıntısıteyidiiçinaçıknotolarakkalır;Mapssource/demo/alıcıtelefoneşleşmesidoğru. Yalnızkapsamdaki protokol/mesajsürümü/seçki/kayıt/katalog/READMEdeğişiklikleriscopedGitileteslimedilir. **Süre** · kullanıcıyaaitfiilisürebilinmiyor.
+
+## Yeni talimat: kalan yirmiden on işletmeye gönderim
+
+- **Talep ve yetki** · Togay kalan20işletmenin10'una ilk mesaj gönderilmesini açıkça istedi. Kalanliste sırasındaki6–15numaralı Bedformer,Step,Eva,Hera,PSP’lates,E306,PilatesTown,RolFit,HKveBilgen seçildi. Önceki5vebaşka10alıcıtekrar/hedefdışıkalır;PDF,takipvefazladanmesajyok.
+- **Başlangıç** · GüncelSheetCUAihracı`d97f31a2-dfeb-48f4-b4d2-83783e6acaa6.xlsx`;10hedefYayında/kendiIdSlugHTTPS/Gönderilmedi/boştarihveyanıt. Gerçekönceki15gönderimkorunur. Kanıt`/tmp/agens-next10-send/selected.json`;bağımsızilkGObekleniyor.
+- **Akış** · ChiefkapsamındakoordinatörtekWA/Sheetyazıcısı,bagimsiz_kontrolsaltokunurverikabulü. Heralıcıdaöncealıcı/geçmiş/OGgörselkapısı,tekSend,sonraaynıTAMURL+MapsUI+4telefoneşleşmesi+G/I/Mhemenkayıt;kontrolbitmedensonrakinageçilmez. T0gerçekWAdakikası,7/30günsınırlarınotta. Durumbekleyen/başarısızsagönderildidenmez,otomatikresendyok.
+- **Durum** · Yeni10'dagönderimhenüzyok;hazırlıksürüyor. Bu10'unT0larıilk5'tensonraolacağıiçinmevcut7günhatırlatmasınınsaatiuygunşekildeyenideneşitlenecek. **Süre** · bilinmiyor.
+
+### Yeni grubun 1/10 gönderimi — Bedformer
+
+- Bağımsız başlangıç GO: on hedefin kimliği/telefonu tekil, önceki15 dışında; 690 kaydın 15'i gönderilmiş. 13:45 İstanbul Bedformer +905525264321 boş geçmiş/doğru numara ve gerçek logo+reformer OG kartı sonrası bir kez gönderildi. Gerçek balon durumu Gönderildi; Teslim edildi/Okundu varsayılmadı.
+- Aynı tam canonical URL yeniden açıldı, Bedformer başlığı/Kızılay Sümer-2 No27 D:B adresi/loading=false/tek wa.me +905525264321; kendi Maps ftid güncel adı/adresi/telefonu eşleşti. Dört telefon eşit. AL37 slug ve hücre adresleriyle G37/I37/M37 hemen yazıldı; 18Aralık13:45/10Ocak13:45 ve otomatik takip yasağı kayıtlı. Snapshot b0208a3d-a6a3-4dea-9a84-27685439fd89.xlsx. Sonraki alıcıya henüz geçilmedi.
+
+### Yeni grubun 2/10 gönderimi — Step Pilates
+
+- 13:46 İstanbul +905056494808 doğru alıcı/boş geçmiş, Step adını taşıyan logo+reformer OG kartı ardından tek gönderim. Gerçek balonda 13:46 Gönderildi; teslim/okunma varsayılmadı.
+- Gönderilen canonical tam URL açıldı; Step başlık/Barbaros Güniz No33/2 tam adres/loading=false/tek wa.me aynı telefon. Kendi Maps güncel isim/adres/05056494808 doğrulandı. AL38 slug teyidi ardından yalnız G38/I38/M38 hemen yazıldı. 7/30 gün sınırları18Aralık13:46/10Ocak13:46. Ara snapshot34937ae0-747f-4acc-b3a5-a3008620f0ce.xlsx; kalan8yetkili gönderim.
+
+### Yeni grubun 3/10 gönderimi — Eva
+
+- 13:48 İstanbul +905058838806 boş geçmiş/doğru alıcı ve gerçek Eva OG görsel+başlık sonrası tek gönderim; gerçek balonda Teslim edildi görüldü. Aynı tam URL Eva başlığını/Barbaros Büyükelçi20/3 adresini/tek WA905058838806/loading=false gösterdi. Kendi Maps ismi/tam adresi/05058838806 aynı. AL41 teyidiyle G41/I41/M41 hemen işlendi;18Aralık13:48/10Ocak13:48. Snapshot18035f90-b83c-4a17-8bd3-a0f0827c74c3.xlsx; kalan7.
+- İlk2araSheet bağımsız PASS: yalnız altı yetkili hücre ve hesap önbelleği,16formül ve diğer688kayıt aynı. Bedformer13:46'da liste önizlemesinde teşekkür yanıtı göründü; fiyat ilgisi sayılmadı, içeriği gönderim grubu sonrasında ayrıca okunup kaydedilecek, yanıt mesajı gönderilmeyecek.
+
+### Yeni grubun 4/10 gönderimi — Hera
+
+- 13:49 İstanbul +905069301261 doğru alıcı/boş geçmiş ve Hera OG görsel+Etimesgut başlık sonrası tek gönderim; gerçek Teslim edildi balonu. Aynı tam canonical URL Hera başlık/Yeşilova4019 Bayındır2/19 adres/tekWA905069301261/loading=false; kendi Maps tam isim/adres/05069301261 aynı. AL45 slug doğrulandı, yalnız G45/I45/M45 hemen kaydedildi.18Aralık13:49/10Ocak13:49. Snapshotd6103d38-038a-4086-a203-f3810c2b9433.xlsx;kalan6.
+
+### Yeni grubun 5/10 gönderimi — PS P’lates
+
+- 13:50 İstanbul +905350601530 doğru numara/boş geçmiş ve PS P’lates OG başlık/görseli sonrası bir kez gönderildi; Teslim edildi. Aynı tam URL PS başlık/Ön Cebeci Umut11/a adresi/tekWA905350601530/loading=false; kendi Maps adı/tam adres/05350601530 aynı. AL50 slug doğrulandı, G50/I50/M50 hemen işlendi;18Aralık13:50/10Ocak13:50. Snapshot3ea1da09-3512-4d2c-9e64-511b9f95e97a.xlsx;kalan5.
+- Eva/Hera bağımsız araPASS: yalnız6yeniGIM hücre/toplam12,16formül/öncekiler/diğer kayıtlar korundu.
+
+### Yeni grubun 6/10 gönderimi — E306
+
+- 13:51 İstanbul +905076069538 doğru alıcı/boş geçmiş, E306 adlı OG görseli/Yenimahalle başlığı ardından tek gönderim; gerçek Teslim edildi. Aynı tam URL E306 başlık/Faras83 kat4 ofis306 tam adres/loading=false/tekWA905076069538; kendi Maps aynı ad/tam adres/05076069538. AL51 slug kontrolüyle G51/I51/M51 hemen yazıldı;18Aralık13:51/10Ocak13:51. Snapshotd7bfba80-7fd2-436b-9049-7bd5f3354980.xlsx;yetkili kalan4.
+
+### Yeni grubun 7/10 gönderimi — Pilates Town
+
+- 13:53 İstanbul +905427494013 doğru alıcı/boş geçmiş ve Pilates Town OG ad/görseli sonrası tek gönderim; Teslim edildi. Gönderilen aynı tam URL Town başlık/TurgutÖzal2177 Akkent6No125 tam adres/loading=false/tekWA905427494013; kendi Maps aynı ad/adres/05427494013. AL53 slug kontrolü ve G53/I53/M53 hemen kayıt tamam;18Aralık13:53/10Ocak13:53. Snapshot5cff276c-e5c9-4b71-be96-8d07a56d34de.xlsx;kalan3.
+- PS/E306 bağımsız araPASS: yalnız6yeni GIM/toplam18,16formül ve diğer kayıtlar aynı.
+
+### Yeni grubun 8/10 gönderimi — Rol Fit
+
+- Tam905539802108 aramasında WhatsApp @rolfitpilates için açıkça “Bu numarayla eşleşiyor” gösterdi. Profil açıldı, telefon gizli; protokolün açık numara eşleşmesi yolu kullanıldı ve notta belirtildi. Boş insan geçmişi/doğru hedef/gerçek RolFit OG kartı sonrası 13:54 İstanbul bir kez gönderildi; gerçek Teslim edildi.
+- Aynı tam URL RolFit başlık/TurgutÖzal2167 Akkent no3A daire20 adres/loading=false/tekWA905539802108; kendi Maps ROL FİT PİLATES adı/tam adres/05539802108 aynı. AL54 slug ve her hücre kontrolüyle G54/I54/M54 hemen kaydedildi;18Aralık13:54/10Ocak13:54. Snapshot16780b54-1d17-4152-a47d-9cf9e61d8495.xlsx;kalan2.
+
+### Yeni grubun 9/10 gönderimi — HK
+
+- 13:55 İstanbul +905494791983 doğru alıcı/boş geçmiş ve gerçek HK OG kartı sonrası bir kez gönderildi; Teslim edildi. Aynı tam URL HK başlık/Alacaatlı MehmetRifatBörekçi37 tam adres/loading=false/tekWA905494791983; kendi Maps adı/tam adres/05494791983 aynı. AL55 teyidiyle G55/I55/M55 hemen işlendi;18Aralık13:55/10Ocak13:55. Snapshot5fb7407b-d58a-4ef9-89a9-71ab6118fe01.xlsx;kalan1Bilgen.
+- Town/RolFit bağımsız araPASS: yalnız6yeniGIM/toplam24,16formül/diğerhücreleraynı;RolFit gizli profil/açık arama eşleşmesi kanıtı doğru ayrılmış.
+
+### Yeni grubun 10/10 gönderimi — Bilgen
+
+- Tam905326329274 aramasında @bilgenpilatestudio “Bu numarayla eşleşiyor” sonucu açık; profil telefon gizli, protokolün numara eşleşmesi yolu not edildi. Boş geçmiş/doğru hedef/gerçek Bilgen OG başlık+görsel sonrası 13:57 İstanbul tek gönderim; Teslim edildi.
+- Aynı tam URL Bilgen başlık/YukarıBahçelievler Aşkabat65 D10/4 tam adres/loading=false/tekWA905326329274; kendi Maps isim/tam adres/05326329274 aynı. AL56 slug ve her hücre teyidiyle G56/I56/M56 hemen kaydedildi;18Aralık13:57/10Ocak13:57. Snapshot59704658-7c0f-446e-8a89-3ac034ff7cb5.xlsx. Yetkili10/10 tamam;diğer10/önceki5/PDF/takip yok. Son veri/yanıt/hatırlatma/senkron kontrolü sürüyor.
+
+### Onluk gönderim sonrası kabul ve takip
+
+- Bağımsız10/10SheetPASS: başlangıca yalnız10satırG/I/M=30hücre;Takip537Gönderilmedi/25Gönderildi hesap önbelleği;16formül ve diğer680satır/Hizin/J/KL/canonicalE-F korundu. Bugünküseçki15gönderildi10bekliyor. Sonrakionaalıcı/PDF/takipmesajı yok.
+- Bedformer gerçek sohbeti sonradan okundu:13:45ilkbalonu Teslim edildi;13:46gelen “BEDFORMER WELLNESS STUDIO ile iletişime geçtiğiniz için teşekkürler! Size nasıl yardımcı olabiliriz?” standart karşılama. Otomatikliği UI'dan kesin değil;fiyatilgisi/satınalma sayılmadı, yanıt gönderilmedi. EskiM37prefixi birebir korunarak son gözlem/metin eklendi,J37gerçekmetinle yazıldı. Step13:46halenGönderildi;M38korundu. SonSheet e2025c00-2000-405e-9cc0-159327fc6eb2.xlsx.
+- SeçkiJSON10gerçekT0/dakikahassasiyeti/sürüm/tamURL/9Teslim1Gönderildi ile eşitlendi;önceki5vekalandiğer10nullT0korundu. sendAuthorizedNow=false,yetki10/10tamam. Protokol güncel35live/25totalsent/seçki15sent10unsentve sayıdanbağımsızhermesajsonrasıkontrol ifadelerine eşitlendi.
+- Mevcut3d9259b9-5d9a-4bcf-b054-79bfe33e06fc hatırlatması yeniotomasyon açmadan **18Aralık2026 14:00 Europe/Istanbul** güncellendi;sonT013:57'den7tamgün+3dakika. Toolupdate/viewACTIVEbaşarılı. YalnızTogay'a bu sohbetten bildirim;WhatsApp/PDF/e-posta/Sheetyazımı yok. Fiyat7gün/ödeme30gün bireyselT0pencereleri korundu. Sourceimport/READMEvebağımsızson kabul sürüyor.
+
+### Son onluk kabul ve kaynak senkronu
+
+- Son Sheet e202 SHA256 `be3e51c38c6c3d8eea3b2e01ab5fd67ddd228a69b6061bbd4906a64db67e2153`. Bağımsız karşılaştırma başlangıca31benzersiz İşletmeler hücresi (30G/I/M+J37), yalnızTakipB10/B11önbelleği;16formül/hata0,diğer680satır/önceki15/Hizin/KL/tümcanonicalkaynaklar korundu. M37eski notprefixi korundu. Final JSON/protokol/otomasyon bağımsızGO;ilk5vekalanson10JSONobjectbirebiraynı.
+- Local güncel canonical snapshot/import aynı SHA ile690kayıt/565taslak/562cep olarak eşitlendi. 690normalized publicveri0fark;rawyalnız31takipalanı;690catalog/565generatedsourcehashmetadatafinalsnapshotileaynı. README35yayında25totalsent/seçki15sent10unsent. Sayıdanbağımsızprotokolifadesi/pointergüncel.13importertestiveikidiffcheckPASS;build/yayın gerekmedi ve yapılmadı.
+- Automationtoml bağımsızACTIVE/COUNT1/18Aralık14:00/currentchat/noexternalmessage/noSheetwrite doğrulandı. Sononmesaj9Teslimedildi/StepGönderildi;Okundu/gerçekfiyattalebi/ödeme iddiası yok. Kullanıcıdan yeni talimat gelmeden kalan10'a gönderim yapılmaz. İş tamam;yalnızkapsamdakiGitkayıtlarınınkapanışı sürüyor. Süre: kullanıcıya aitfiilisüre bilinmiyor.
+- Bağımsız kaynak/JSON/protokol/otomasyon sonGO: maddi açık yok. Local scopedcommit `bd46c0c` origin/main'e pushlandı; publicverideğişmeyen570metadata/kayıtdosyası. İlgisiz AGENTSveuntrackedlerkorundu. Studioyalnızprotokol/seçki/buişkaydını commitler;[skip netlify]ilegereksizyayın tetiklenmez. Kalan operasyon işi yok;bundansonrakimüşterimesajı yeni açık talimata bağlıdır.
