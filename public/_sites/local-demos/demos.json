@@ -1,5 +1,5 @@
 {
-  "title": "Pilates · 30 yerel önizleme",
+  "title": "Agens Local · 35 Pilates demosu",
   "base": "/",
   "origin": "https://demo.agensstudio.com",
   "studios": [
@@ -181,6 +181,36 @@
       "slug": "merifiz-pilates-ve-hamak-yoga-studyosu-golbasi-a31739346f",
       "name": "Merifiz Pilates ve Hamak Yoga Stüdyosu",
       "district": "Gölbaşı",
+      "city": "Ankara"
+    },
+    {
+      "slug": "srp-pilates-cankaya-ec40c72606",
+      "name": "SRP Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "fly-pilates-tunali-cankaya-0603fe6fb4",
+      "name": "Fly Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "sihirli-cember-pilates-cankaya-8cc07e6753",
+      "name": "Sihirli Çember Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "take-care-pilates-studyo-cankaya-c39d83efb9",
+      "name": "Take Care Pilates Stüdyo",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "lock-pilates-ufuktepe-kecioren-d94d95bc08",
+      "name": "Lock Pilates",
+      "district": "Keçiören",
       "city": "Ankara"
     }
   ]
