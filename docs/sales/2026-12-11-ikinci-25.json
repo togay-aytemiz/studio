@@ -4,7 +4,7 @@
   "timezone": "Europe/Istanbul",
   "sendAuthorizedNow": false,
   "targetCount": 25,
-  "source": "Ana Google Sheets İşletmeler; 11 Aralık güncel ihracı ve kendi Maps ftid doğrulamaları",
+  "source": "Ana Google Sheets İşletmeler; 11 Aralık güncel ihracı ve kendi Maps ftid doğrulamaları; Petra gönderimi ve 24 saat hesap kısıtı 11 Aralık kullanıcı teyidi",
   "measurement": {
     "startsAt": "Her işletmenin doğrulanmış ilk gerçek gönderimi; belirsiz veya gönderilmeyenlerin süresi başlamaz",
     "priceRequestWindowDays": 7,
@@ -265,16 +265,19 @@
       "sourceRow": 100,
       "demoStatus": "Yayında",
       "demoUrl": "https://demo.agensstudio.com/pilates/petra-pilates-kecioren-d0eddc122a/",
-      "sendStatus": "Gönderilmedi",
+      "sendStatus": "Gönderildi",
       "firstSentAt": null,
       "consentStatus": "Belirsiz",
       "sendVerification": {
-        "state": "uncertain",
+        "state": "user_confirmed_sent_pending_ui_check",
         "sendButtonClickedOnce": true,
-        "reason": "Gönder düğmesi ardından WhatsApp oturumu kapandı; gerçek balon, durum ve T0 doğrulanamadı.",
+        "reason": "Kullanıcı en son Petra’ya gönderildiğini teyit etti; arayüz mesajı/durum/dakika ve Sheet G/I eşitlemesi bekleniyor.",
         "draftDemoUrl": "https://demo.agensstudio.com/pilates/petra-pilates-kecioren-d0eddc122a/",
-        "resendRequiresHistoryCheck": true
-      }
+        "resendRequiresHistoryCheck": true,
+        "firstMessageResendAllowed": false
+      },
+      "lastSheetSendStatus": "Gönderilmedi",
+      "userReportedSentDate": "2026-12-11"
     },
     {
       "order": 17,
@@ -388,15 +391,37 @@
   "sendAuthorization": {
     "granted": true,
     "scope": "Bu ikinci seçkideki 25 işletmeye onaylı ilk mesajı birer kez gönderme",
-    "state": "waiting_for_whatsapp_authentication",
+    "state": "waiting_for_whatsapp_restriction_and_user_resume",
     "newSendApprovalRequiredToResume": false,
-    "resumeGate": "Önce Petra gerçek sohbet geçmişini kontrol et; belirsiz gönderimi kör tekrar etme."
+    "resumeGate": "24 saatlik platform kısıtı kalkıp kullanıcı devam dediğinde önce Petra mevcut mesajını doğrula; ilk mesajı tekrar gönderme. Sonra kalan dokuz ve günlük 28 kotasını kontrol et."
   },
   "progress": {
-    "confirmedSent": 15,
-    "uncertainSend": 1,
+    "confirmedSent": 16,
+    "uiVerifiedSent": 15,
+    "userConfirmedSent": 1,
+    "uncertainSend": 0,
+    "pendingTimestampVerification": 1,
     "notStarted": 9,
     "completed": false
   },
-  "sourceSnapshotSha256": "8ca330e6e0f887f9a013bfe577874971f4d247706906179212bf38188236e2e7"
+  "sourceSnapshotSha256": "8ca330e6e0f887f9a013bfe577874971f4d247706906179212bf38188236e2e7",
+  "accountRestriction": {
+    "source": "2026-12-11 kullanıcı beyanı",
+    "reason": "spam işaretlemesi",
+    "waitHours": 24,
+    "startsAt": null,
+    "expiresAt": null,
+    "automaticRetryAllowed": false
+  },
+  "dailySalesSendLimit": {
+    "baselineDate": "2026-12-11",
+    "baselineBusinessSends": 41,
+    "maxShare": 0.7,
+    "dailyCap": 28,
+    "timezone": "Europe/Istanbul"
+  },
+  "resumeDateOptions": [
+    "2026-12-12",
+    "2026-12-14"
+  ]
 }
