@@ -1,5 +1,5 @@
 {
-  "title": "Agens Local · 60 Pilates demosu",
+  "title": "Agens Local · 110 Pilates demosu",
   "base": "/",
   "origin": "https://demo.agensstudio.com",
   "studios": [
@@ -360,6 +360,306 @@
     {
       "slug": "boost-pilates-academy-cankaya-2ab0e81355",
       "name": "Boost Pilates Academy",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "no-name-pilates-batikent-yenimahalle-79eb116f68",
+      "name": "No Name Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara"
+    },
+    {
+      "slug": "pilates-sia-studio-yenimahalle-3ff957a976",
+      "name": "Pilates Sia Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara"
+    },
+    {
+      "slug": "honey-pilates-studio-etimesgut-dea9d8a106",
+      "name": "Honey Pilates Studio",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "pugs-pilates-mahall-cankaya-0b375a3dfb",
+      "name": "Pugs Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "me-pilates-cankaya-e0c0431f8b",
+      "name": "Me Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "nube-training-studio-cankaya-1db7ce8071",
+      "name": "Nube Training Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "lily-s-pilates-studio-sincan-e84a7c9ea1",
+      "name": "Lily's Pilates Studio",
+      "district": "Sincan",
+      "city": "Ankara"
+    },
+    {
+      "slug": "esra-arikan-pilates-studio-yenimahalle-917f662998",
+      "name": "Esra Arıkan Pilates Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara"
+    },
+    {
+      "slug": "housefit-pilates-cankaya-8e25a05f99",
+      "name": "HouseFit Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af",
+      "name": "Go Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "anka-pilates-golbasi-24ab6c987e",
+      "name": "Anka Pilates",
+      "district": "Gölbaşı",
+      "city": "Ankara"
+    },
+    {
+      "slug": "marin-pilates-studio-cankaya-7ed66f4985",
+      "name": "Marin Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "bambam-pilates-personal-training-yenimahalle-809a26f0b6",
+      "name": "BamBam Pilates & Personal Training",
+      "district": "Yenimahalle",
+      "city": "Ankara"
+    },
+    {
+      "slug": "dk-pilates-studio-cankaya-4d7b75dea7",
+      "name": "DK Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "radiant-pilates-studio-etimesgut-a67f8b50d2",
+      "name": "Radiant Pilates Studio",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "arya-inci-gungor-cankaya-5f62ad9edb",
+      "name": "Arya İnci Güngör",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "glow-up-pilates-studyosu-cankaya-3ef4f10c9b",
+      "name": "Glow Up Pilates Stüdyosu",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "studio-dream-cankaya-4043be331c",
+      "name": "Studio Dream",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "pilates-evreni-pursaklar-e6bef4f591",
+      "name": "Pilates Evreni",
+      "district": "Pursaklar",
+      "city": "Ankara"
+    },
+    {
+      "slug": "gold-pilates-cankaya-5d05ebe992",
+      "name": "Gold Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "studio-formavita-cankaya-0e7aa99b16",
+      "name": "Studio Formavita",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "philotes-pilates-studyo-cankaya-74380cbbfc",
+      "name": "Philotes Pilates Stüdyo",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "studio-no-6-pilates-cankaya-53e41f9b40",
+      "name": "Studio No 6 Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "the-body-pilates-cankaya-567d126f18",
+      "name": "The Body Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "welline-pilates-studyo-yenimahalle-569f7c3c72",
+      "name": "Welline Pilates Stüdyo",
+      "district": "Yenimahalle",
+      "city": "Ankara"
+    },
+    {
+      "slug": "the-one-lab-kecioren-2fa3a88a63",
+      "name": "The One Lab",
+      "district": "Keçiören",
+      "city": "Ankara"
+    },
+    {
+      "slug": "first-step-pilates-studio-kecioren-97c95ef307",
+      "name": "First Step Pilates Studio",
+      "district": "Keçiören",
+      "city": "Ankara"
+    },
+    {
+      "slug": "alfa-pilates-studio-etimesgut-95869a2c9c",
+      "name": "Alfa Pilates Studio",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "elya-pilates-studyo-kecioren-f7165341ff",
+      "name": "Elya Pilates & Stüdyo",
+      "district": "Keçiören",
+      "city": "Ankara"
+    },
+    {
+      "slug": "shine-pilates-etimesgut-73ce564799",
+      "name": "Shine Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "prive-pilates-studio-cankaya-3d7139e20c",
+      "name": "Privé Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "tunali-pilates-cankaya-e2f3f32884",
+      "name": "Tunalı Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "enjoy-pilates-cankaya-f451443764",
+      "name": "Enjoy Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "natura-pilates-studio-cankaya-07f0f4ad10",
+      "name": "Natura Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "bene-vita-pilates-studio-cankaya-238aea70ae",
+      "name": "Bene Vita Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "esra-kaya-pilates-yenimahalle-c8dd915762",
+      "name": "Esra Kaya Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara"
+    },
+    {
+      "slug": "la-fortuna-pilates-studio-etimesgut-94bb691edb",
+      "name": "La Fortuna Pilates Studio",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "fobs-pilates-studio-cankaya-dc3e3b7821",
+      "name": "FOBS Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "fiore-pilates-studio-cankaya-fad16589ff",
+      "name": "Fiore Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "astra-pilates-eryaman-etimesgut-45f0ca8b85",
+      "name": "Astra Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "erya-pilates-reformer-etimesgut-45a5f146ca",
+      "name": "Erya Pilates Reformer",
+      "district": "Etimesgut",
+      "city": "Ankara"
+    },
+    {
+      "slug": "nilayspilatesstudio-cankaya-210b87ae66",
+      "name": "Nilay’s Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "art-fit-altindag-fdeb248eb8",
+      "name": "Art Fit",
+      "district": "Altındağ",
+      "city": "Ankara"
+    },
+    {
+      "slug": "cansu-ulker-pilates-studio-golbasi-4110e94571",
+      "name": "Cansu Ülker Pilates Studio",
+      "district": "Gölbaşı",
+      "city": "Ankara"
+    },
+    {
+      "slug": "irem-dursun-pilates-studio-altindag-78e52bd819",
+      "name": "İrem Dursun Pilates Studio",
+      "district": "Altındağ",
+      "city": "Ankara"
+    },
+    {
+      "slug": "soo-pilates-studio-cankaya-8c15e1d28d",
+      "name": "Soo Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "nora-pilates-cankaya-33d2a4ecca",
+      "name": "Nora Pilates",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "moi-pilates-studio-cankaya-8096b3ed88",
+      "name": "Moi Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara"
+    },
+    {
+      "slug": "selen-yildiz-pilates-studio-kecioren-c85442c0f8",
+      "name": "Selen Yıldız Pilates Studio",
+      "district": "Keçiören",
+      "city": "Ankara"
+    },
+    {
+      "slug": "touchetrainer-pilates-studio-cankaya-cc9475f0d7",
+      "name": "ToucheTrainer Pilates Studio",
       "district": "Çankaya",
       "city": "Ankara"
     }
