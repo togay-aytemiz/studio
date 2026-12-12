@@ -1,0 +1,199 @@
+{
+  "selection": {
+    "rows": 690,
+    "selected": 107,
+    "excludedByReason": {
+      "Pilates stüdyosu seçkisi dışında": 142,
+      "Arşivde veya hazırlanmış": 9,
+      "Yayında": 110,
+      "Uygun cep telefonu yok": 37,
+      "Site var veya açılmıyor": 222,
+      "Katalogda paylaşılan numara": 33,
+      "Klinik veya fizyoterapi kaydı": 28,
+      "Önceden elenmiş otel veya spor salonu": 2
+    },
+    "pendingGroups": 19,
+    "phoneControlsPassed": 107
+  },
+  "source": {
+    "status": "PASS",
+    "hash": "873780d023a31d37a955a4b8512da6219d2dbc567f39f944a47074435518ab53",
+    "rows": 690,
+    "targetRows": 107,
+    "changes": {
+      "Adres": 106,
+      "Doğrulama notu": 107
+    },
+    "formulasPreserved": 16,
+    "live": 110,
+    "otherChanges": 0,
+    "messagesSent": 0,
+    "notSentCount": 512
+  },
+  "build": {
+    "result": "PASS",
+    "demos": 217,
+    "demoFiles": 24307,
+    "publicFiles": 24416,
+    "old110FilesPreserved": 12320,
+    "nonDemoPreserved": 109,
+    "extra": 0
+  },
+  "deployId": "6b1ddc5e7c271f4945deaf38",
+  "live": {
+    "result": "PASS",
+    "manifestFingerprint": "ce9168b072896fc96adb3b5146379a4a32a8a7bb7a2eaa86d0d6ee97ea33cd00",
+    "htmlKvkkMetaOgJsContactIsolationSlugs": 217,
+    "newPassed": 107,
+    "oldPassed": 110,
+    "ogJsActualHashPaths": 434,
+    "publicApiFiles": 24416,
+    "apiPathCaseAliases": 868,
+    "oldNonDemoPreserved": 109,
+    "oldDemoPathsPreserved": 12320,
+    "generatedInternalExcluded": 4,
+    "guards": [
+      {
+        "path": "/",
+        "method": "GET",
+        "status": 302
+      },
+      {
+        "path": "/",
+        "method": "HEAD",
+        "status": 302
+      },
+      {
+        "path": "/index",
+        "method": "GET",
+        "status": 302
+      },
+      {
+        "path": "/index",
+        "method": "HEAD",
+        "status": 302
+      },
+      {
+        "path": "/index.html",
+        "method": "GET",
+        "status": 302
+      },
+      {
+        "path": "/index.html",
+        "method": "HEAD",
+        "status": 302
+      },
+      {
+        "path": "/missing",
+        "method": "GET",
+        "status": 404
+      },
+      {
+        "path": "/validate",
+        "method": "GET",
+        "status": 404
+      },
+      {
+        "path": "/en/validate",
+        "method": "GET",
+        "status": 404
+      },
+      {
+        "path": "/assets/missing.js",
+        "method": "GET",
+        "status": 404
+      },
+      {
+        "path": "/",
+        "method": "POST",
+        "status": 405
+      }
+    ],
+    "agencyUnchanged": [
+      {
+        "url": "https://www.agensstudio.com/",
+        "finalUrl": "https://www.agensstudio.com/",
+        "status": 200,
+        "sha256": "345bb534d5653479397985c0685a9963121d44b973a10b966cbe9be1c47d5dd6",
+        "bytes": 141331
+      },
+      {
+        "url": "https://www.agensstudio.com/en/",
+        "finalUrl": "https://www.agensstudio.com/en/",
+        "status": 200,
+        "sha256": "f0575f796cd4dc1df15c73a904d56387cccb4a79ec0802c77ee64de779b224d3",
+        "bytes": 140251
+      },
+      {
+        "url": "https://www.agensstudio.com/validate",
+        "finalUrl": "https://www.agensstudio.com/validate/",
+        "status": 200,
+        "sha256": "065e8e166932c8f453db2681afba8e870724ff2fe07902f2dbd660b0dedf367a",
+        "bytes": 15107
+      },
+      {
+        "url": "https://www.agensstudio.com/en/validate",
+        "finalUrl": "https://www.agensstudio.com/en/validate/",
+        "status": 200,
+        "sha256": "0dbe2c2d70c1eb6fff9fbaa1db737b4b2cec6ba4caaf1e9b13b9619312605e71",
+        "bytes": 15050
+      }
+    ],
+    "coverageNote": "Every 217 main/KVKK/OG/JS checked with actual HTTPS; every public path checked against Netlify API SHA1/size and staged payload with explicit case-normalized path matching (API lowercases asset names; no case collisions). Remaining new unique non-HTML contents fetched once. Repeated bitmap URLs were not all fetched.",
+    "productionDeployId": "6b1ddc5e7c271f4945deaf38",
+    "productionState": "ready"
+  },
+  "mobile": {
+    "count": 107,
+    "distinctPngHashes": 107,
+    "overflow": 0,
+    "size": [
+      1170,
+      2532
+    ],
+    "gallerySha256": "656f2fde4ecb57ba5abbd77391d9428ca629d03a77096cbd7cb7c73c10c29ad0",
+    "visualPass": true,
+    "verifiedContactSheets": 11,
+    "searchControlVerified": true,
+    "correctedWordmark": "Pilates Club House of Performance",
+    "preservedOtherStudios": 216
+  },
+  "sheet": {
+    "status": "PASS",
+    "hash": "e78189ae09b4d0cd9fc944de394f4c80a5ec9f3c9091c0ae26f751807ebb21cc",
+    "rows": 690,
+    "targetRows": 107,
+    "changes": {
+      "Demo durumu": 107,
+      "Demo bağlantısı": 107,
+      "Not": 107,
+      "Adres": 106,
+      "Doğrulama notu": 107
+    },
+    "formulasPreserved": 16,
+    "live": 217,
+    "otherChanges": 0,
+    "messagesSent": 0,
+    "notSentCount": 512
+  },
+  "finalSource": {
+    "result": "PASS",
+    "allNormalizedIdentical": 690,
+    "generatedPilates": 565,
+    "changedRaw": {
+      "Demo durumu": 107,
+      "Demo bağlantısı": 107,
+      "Not": 107
+    },
+    "snapshotSha256": "e78189ae09b4d0cd9fc944de394f4c80a5ec9f3c9091c0ae26f751807ebb21cc",
+    "targets": 107
+  },
+  "messagesSent": 0,
+  "sendAuthorizedNow": false,
+  "contactSummary": {
+    "savedOnWhatsAppWithPhoneSyncSelected": 101,
+    "notOnWhatsApp": 6,
+    "nativeContactsVerified": false,
+    "invitationsSent": 0
+  }
+}
