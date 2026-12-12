@@ -1,0 +1,7 @@
+Merhaba 👋
+
+Agens yazılım firmasından yazıyorum. *{{isletme_adi}} için bir web sitesi tasarladık.*
+
+Nasıl göründüğüne bakmak isterseniz bağlantısını buradan göndereyim mi? 🙂
+
+_Bu tür mesajlar almak istemiyorsanız RET yazmanız yeterli._
