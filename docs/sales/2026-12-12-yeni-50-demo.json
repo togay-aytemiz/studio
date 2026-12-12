@@ -1,0 +1,2029 @@
+{
+  "createdAt": "2026-12-12",
+  "source": "rehber-59 next_50; pending9 excluded",
+  "requestedCount": 50,
+  "messagesSent": 0,
+  "sendAuthorizedNow": false,
+  "deliveryMode": "mobile_screenshot_first_message_without_link",
+  "ready": true,
+  "studios": [
+    {
+      "order": 1,
+      "recordId": "maps:0x14d337cb999dda1b:0x9d53d0decb760740",
+      "slug": "no-name-pilates-batikent-yenimahalle-79eb116f68",
+      "name": "No Name Pilates",
+      "district": "Yenimahalle",
+      "phone": "905321661596",
+      "sheetRow": 121,
+      "demoUrl": "https://demo.agensstudio.com/pilates/no-name-pilates-batikent-yenimahalle-79eb116f68/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "no-name-pilates-batikent-yenimahalle-79eb116f68",
+        "recordId": "maps:0x14d337cb999dda1b:0x9d53d0decb760740",
+        "phone": "905321661596",
+        "address": "Bizim Çizgi Sitesi, 1859. Cadde, Kentkoop, Batıkent Blv. No:27/B G-1 Blok, 06600 Yenimahalle/Ankara",
+        "checkedAt": "2026-12-12T17:16:55.379Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d337cb999dda1b:0x9d53d0decb760740",
+        "observedGooglePhone": "0532 166 15 96",
+        "observedGoogleName": "No Name Pilates Batıkent"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/no-name-pilates-batikent-yenimahalle-79eb116f68.png",
+        "ready": true,
+        "sha256": "6f89a3ee517c3ea80b3f4e12d4f0e85c9324cd42599e1597725c16c27cefd947",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/no-name-pilates-batikent-yenimahalle-79eb116f68/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 2,
+      "recordId": "maps:0x14d3373668ddd971:0x2f32472ce780c704",
+      "slug": "pilates-sia-studio-yenimahalle-3ff957a976",
+      "name": "Pilates Sia Studio",
+      "district": "Yenimahalle",
+      "phone": "905469446728",
+      "sheetRow": 126,
+      "demoUrl": "https://demo.agensstudio.com/pilates/pilates-sia-studio-yenimahalle-3ff957a976/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "pilates-sia-studio-yenimahalle-3ff957a976",
+        "recordId": "maps:0x14d3373668ddd971:0x2f32472ce780c704",
+        "phone": "905469446728",
+        "address": "Kentkoop, 1864. Cad. Siyasal 92 ağırbaş apt no22/B, 06370 Yenimahalle/Ankara",
+        "checkedAt": "2026-12-12T17:16:36.385Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d3373668ddd971:0x2f32472ce780c704",
+        "observedGooglePhone": "0546 944 67 28",
+        "observedGoogleName": "Pilates Sia Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/pilates-sia-studio-yenimahalle-3ff957a976.png",
+        "ready": true,
+        "sha256": "cf30486f2344872a9615be0f0300e6e52656fe1de98745ae62358caf52cacb56",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/pilates-sia-studio-yenimahalle-3ff957a976/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 3,
+      "recordId": "maps:0x14d339cc50a4119b:0x55a6dc5ee03b032d",
+      "slug": "honey-pilates-studio-etimesgut-dea9d8a106",
+      "name": "Honey Pilates Studio",
+      "district": "Etimesgut",
+      "phone": "905521400655",
+      "sheetRow": 130,
+      "demoUrl": "https://demo.agensstudio.com/pilates/honey-pilates-studio-etimesgut-dea9d8a106/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "honey-pilates-studio-etimesgut-dea9d8a106",
+        "recordId": "maps:0x14d339cc50a4119b:0x55a6dc5ee03b032d",
+        "phone": "905521400655",
+        "address": "Bulvarı, Bağlıca, Mermeroğlu Cd. Kartal iş merkezi no :2 kat:3 daire :12, 06790 Etimesgut/Ankara",
+        "checkedAt": "2026-12-12T17:16:56.482Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d339cc50a4119b:0x55a6dc5ee03b032d",
+        "observedGooglePhone": "0552 140 06 55",
+        "observedGoogleName": "HONEY PİLATES STUDİO"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/honey-pilates-studio-etimesgut-dea9d8a106.png",
+        "ready": true,
+        "sha256": "03694b40e254d8d3a9434065ce0f31f9972894b5ff3f092342cb08b638cfb77c",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/honey-pilates-studio-etimesgut-dea9d8a106/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 4,
+      "recordId": "maps:0x14d34f9a37a6a12d:0x4cbf5df51474a82d",
+      "slug": "pugs-pilates-mahall-cankaya-0b375a3dfb",
+      "name": "Pugs Pilates",
+      "district": "Çankaya",
+      "phone": "905050159901",
+      "sheetRow": 133,
+      "demoUrl": "https://demo.agensstudio.com/pilates/pugs-pilates-mahall-cankaya-0b375a3dfb/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "pugs-pilates-mahall-cankaya-0b375a3dfb",
+        "recordId": "maps:0x14d34f9a37a6a12d:0x4cbf5df51474a82d",
+        "phone": "905050159901",
+        "address": "Mustafa Kemal Mah. Dumlupınar Bul. No: 274 E Blok 1 Kat No:10, 06530 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:16:57.965Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34f9a37a6a12d:0x4cbf5df51474a82d",
+        "observedGooglePhone": "0505 015 99 01",
+        "observedGoogleName": "Pugs Pilates Mahall"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/pugs-pilates-mahall-cankaya-0b375a3dfb.png",
+        "ready": true,
+        "sha256": "fe90faf164f944e90036e486b3711f49bd6f1542eb9c29b3f96f5f5b043855f0",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/pugs-pilates-mahall-cankaya-0b375a3dfb/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 5,
+      "recordId": "maps:0x14d33b97ed1abd87:0xc5df9f645e8ed0f2",
+      "slug": "me-pilates-cankaya-e0c0431f8b",
+      "name": "Me Pilates",
+      "district": "Çankaya",
+      "phone": "905312499771",
+      "sheetRow": 135,
+      "demoUrl": "https://demo.agensstudio.com/pilates/me-pilates-cankaya-e0c0431f8b/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "me-pilates-cankaya-e0c0431f8b",
+        "recordId": "maps:0x14d33b97ed1abd87:0xc5df9f645e8ed0f2",
+        "phone": "905312499771",
+        "address": "Yukarı Bahçelievler, şehit temel kuğuoğlu caddesi no:2A/10, 06490 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:16:59.047Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33b97ed1abd87:0xc5df9f645e8ed0f2",
+        "observedGooglePhone": "0531 249 97 71",
+        "observedGoogleName": "Me pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/me-pilates-cankaya-e0c0431f8b.png",
+        "ready": true,
+        "sha256": "f69a37a8c815605ed5f8a415c84cd3903f55051a750a94c709e8d962e677fd8e",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/me-pilates-cankaya-e0c0431f8b/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 6,
+      "recordId": "maps:0x14d339917eccad6f:0xf6678ccafe218021",
+      "slug": "nube-training-studio-cankaya-1db7ce8071",
+      "name": "Nube Training Studio",
+      "district": "Çankaya",
+      "phone": "905454421710",
+      "sheetRow": 137,
+      "demoUrl": "https://demo.agensstudio.com/pilates/nube-training-studio-cankaya-1db7ce8071/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "nube-training-studio-cankaya-1db7ce8071",
+        "recordId": "maps:0x14d339917eccad6f:0xf6678ccafe218021",
+        "phone": "905454421710",
+        "address": "Mutlukent, 2007. Sk. no:42, 06810 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:00.443Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d339917eccad6f:0xf6678ccafe218021",
+        "observedGooglePhone": "0545 442 17 10",
+        "observedGoogleName": "Nube Training Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/nube-training-studio-cankaya-1db7ce8071.png",
+        "ready": true,
+        "sha256": "321dd92482533e0fcfda7339d27fb1339ec1ec8db0c7fb025a4d4a57d8316e41",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/nube-training-studio-cankaya-1db7ce8071/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 7,
+      "recordId": "maps:0x14d331df115a944d:0xf0c3076cb910ec03",
+      "slug": "lily-s-pilates-studio-sincan-e84a7c9ea1",
+      "name": "Lily's Pilates Studio",
+      "district": "Sincan",
+      "phone": "905052345576",
+      "sheetRow": 139,
+      "demoUrl": "https://demo.agensstudio.com/pilates/lily-s-pilates-studio-sincan-e84a7c9ea1/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "lily-s-pilates-studio-sincan-e84a7c9ea1",
+        "recordId": "maps:0x14d331df115a944d:0xf0c3076cb910ec03",
+        "phone": "905052345576",
+        "address": "Gökçek, 254. Sk. Tuna sitesi B blok 2/E, 06949 Sincan/Ankara",
+        "checkedAt": "2026-12-12T17:17:07.508Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d331df115a944d:0xf0c3076cb910ec03",
+        "observedGooglePhone": "0505 234 55 76",
+        "observedGoogleName": "Lily's Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/lily-s-pilates-studio-sincan-e84a7c9ea1.png",
+        "ready": true,
+        "sha256": "1d5870e480cc8069c04280c51c539fa75d22255ad89513f8e57ed085f06f2f6b",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/lily-s-pilates-studio-sincan-e84a7c9ea1/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 8,
+      "recordId": "maps:0x14d33730df7cfef7:0xf449a6c5de27acfb",
+      "slug": "esra-arikan-pilates-studio-yenimahalle-917f662998",
+      "name": "Esra Arıkan Pilates Studio",
+      "district": "Yenimahalle",
+      "phone": "905538996111",
+      "sheetRow": 140,
+      "demoUrl": "https://demo.agensstudio.com/pilates/esra-arikan-pilates-studio-yenimahalle-917f662998/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "esra-arikan-pilates-studio-yenimahalle-917f662998",
+        "recordId": "maps:0x14d33730df7cfef7:0xf449a6c5de27acfb",
+        "phone": "905538996111",
+        "address": "Vega Cadde, İnönü, Mehmet bulvarı A Blok No:19, 06370 Yenimahalle/Ankara",
+        "checkedAt": "2026-12-12T17:17:08.881Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33730df7cfef7:0xf449a6c5de27acfb",
+        "observedGooglePhone": "0553 899 61 11",
+        "observedGoogleName": "Esra Arıkan Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/esra-arikan-pilates-studio-yenimahalle-917f662998.png",
+        "ready": true,
+        "sha256": "d860b83282d4419e2acc4b327d16d662cf73282720d24b69bfcfdef7259d122e",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/esra-arikan-pilates-studio-yenimahalle-917f662998/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 9,
+      "recordId": "maps:0x14d345aed28c9ef3:0x8570051b5ba0f788",
+      "slug": "housefit-pilates-cankaya-8e25a05f99",
+      "name": "HouseFit Pilates",
+      "district": "Çankaya",
+      "phone": "905323620669",
+      "sheetRow": 141,
+      "demoUrl": "https://demo.agensstudio.com/pilates/housefit-pilates-cankaya-8e25a05f99/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "housefit-pilates-cankaya-8e25a05f99",
+        "recordId": "maps:0x14d345aed28c9ef3:0x8570051b5ba0f788",
+        "phone": "905323620669",
+        "address": "Cevizlidere, Cevizlidere Cd. No:50, 06520 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:09.999Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d345aed28c9ef3:0x8570051b5ba0f788",
+        "observedGooglePhone": "0532 362 06 69",
+        "observedGoogleName": "HouseFit Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/housefit-pilates-cankaya-8e25a05f99.png",
+        "ready": true,
+        "sha256": "eaaea92cd33d4addf210a8b1097f59be4488a4c2595040329114d8fc8f243a0c",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/housefit-pilates-cankaya-8e25a05f99/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 10,
+      "recordId": "maps:0x14d3472d6e307f29:0x575b290681917664",
+      "slug": "go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af",
+      "name": "Go Pilates",
+      "district": "Çankaya",
+      "phone": "905532799667",
+      "sheetRow": 142,
+      "demoUrl": "https://demo.agensstudio.com/pilates/go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af",
+        "recordId": "maps:0x14d3472d6e307f29:0x575b290681917664",
+        "phone": "905532799667",
+        "address": "Kızılırmak mahallesi 1443.cadde 1071 plaza 25/A blok kat:20 no:142, 06510 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:11.001Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d3472d6e307f29:0x575b290681917664",
+        "observedGooglePhone": "0553 279 96 67",
+        "observedGoogleName": "Go Pilates Ankara Çukurambar -Gökçe Özdil"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af.png",
+        "ready": true,
+        "sha256": "ee3eef6d0dbd353f674b341b3456f6b1d3b74ecc488c44b8681b041daab27365",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 11,
+      "recordId": "maps:0x14d34371462b84a9:0x3f9a60e326939773",
+      "slug": "anka-pilates-golbasi-24ab6c987e",
+      "name": "Anka Pilates",
+      "district": "Gölbaşı",
+      "phone": "905393090898",
+      "sheetRow": 145,
+      "demoUrl": "https://demo.agensstudio.com/pilates/anka-pilates-golbasi-24ab6c987e/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "anka-pilates-golbasi-24ab6c987e",
+        "recordId": "maps:0x14d34371462b84a9:0x3f9a60e326939773",
+        "phone": "905393090898",
+        "address": "Örencik, 3818. Sokak 13 \\ B, 06830 Gölbaşı/Ankara",
+        "checkedAt": "2026-12-12T17:17:12.069Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34371462b84a9:0x3f9a60e326939773",
+        "observedGooglePhone": "0539 309 08 98",
+        "observedGoogleName": "Anka Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/anka-pilates-golbasi-24ab6c987e.png",
+        "ready": true,
+        "sha256": "e3eb2b68f9ef4d6914767b7aa3e5d8b5c415a78a3dcea79594ea04d7eb64f1c6",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/anka-pilates-golbasi-24ab6c987e/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 12,
+      "recordId": "maps:0x14d34f2f6e46645d:0x4d4f6a12ed43b318",
+      "slug": "marin-pilates-studio-cankaya-7ed66f4985",
+      "name": "Marin Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905527285292",
+      "sheetRow": 146,
+      "demoUrl": "https://demo.agensstudio.com/pilates/marin-pilates-studio-cankaya-7ed66f4985/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "marin-pilates-studio-cankaya-7ed66f4985",
+        "recordId": "maps:0x14d34f2f6e46645d:0x4d4f6a12ed43b318",
+        "phone": "905527285292",
+        "address": "Mebusevleri, Dögol Cd. No:49 D:10, 06570 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:13.126Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34f2f6e46645d:0x4d4f6a12ed43b318",
+        "observedGooglePhone": "0552 728 52 92",
+        "observedGoogleName": "Marin Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/marin-pilates-studio-cankaya-7ed66f4985.png",
+        "ready": true,
+        "sha256": "f0d0d9eea2dcf4f9bdae61341aabf1e20ca846d2b7306d610e25288a43901aaf",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/marin-pilates-studio-cankaya-7ed66f4985/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 13,
+      "recordId": "maps:0x14d34dca4da46a0d:0x54ab6f5ccb0fc159",
+      "slug": "bambam-pilates-personal-training-yenimahalle-809a26f0b6",
+      "name": "BamBam Pilates & Personal Training",
+      "district": "Yenimahalle",
+      "phone": "905446451545",
+      "sheetRow": 147,
+      "demoUrl": "https://demo.agensstudio.com/pilates/bambam-pilates-personal-training-yenimahalle-809a26f0b6/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "bambam-pilates-personal-training-yenimahalle-809a26f0b6",
+        "recordId": "maps:0x14d34dca4da46a0d:0x54ab6f5ccb0fc159",
+        "phone": "905446451545",
+        "address": "Pamuklar, Sivas Cd. no:30, 06210 Yenimahalle/Ankara",
+        "checkedAt": "2026-12-12T17:17:14.210Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34dca4da46a0d:0x54ab6f5ccb0fc159",
+        "observedGooglePhone": "0544 645 15 45",
+        "observedGoogleName": "BamBam Pilates & Personal Training"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/bambam-pilates-personal-training-yenimahalle-809a26f0b6.png",
+        "ready": true,
+        "sha256": "6a6747b865113659f78812dcde8a00f78c96a1aa9ec6895df3f0872b92535198",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/bambam-pilates-personal-training-yenimahalle-809a26f0b6/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 14,
+      "recordId": "maps:0x14d34f8780412791:0xdb6c0ddd0c72892c",
+      "slug": "dk-pilates-studio-cankaya-4d7b75dea7",
+      "name": "DK Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905465448124",
+      "sheetRow": 151,
+      "demoUrl": "https://demo.agensstudio.com/pilates/dk-pilates-studio-cankaya-4d7b75dea7/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "dk-pilates-studio-cankaya-4d7b75dea7",
+        "recordId": "maps:0x14d34f8780412791:0xdb6c0ddd0c72892c",
+        "phone": "905465448124",
+        "address": "Seyranbağları, İncesu Cd. 36/A, 06690 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:15.596Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34f8780412791:0xdb6c0ddd0c72892c",
+        "observedGooglePhone": "0546 544 81 24",
+        "observedGoogleName": "DK PİLATES STUDİO"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/dk-pilates-studio-cankaya-4d7b75dea7.png",
+        "ready": true,
+        "sha256": "111782d48d1864654fd147982ad1672b726b95fc10e80f0767a5c438fb989a4d",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/dk-pilates-studio-cankaya-4d7b75dea7/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 15,
+      "recordId": "maps:0x14d339aa369053e1:0xb86b956001a98d32",
+      "slug": "radiant-pilates-studio-etimesgut-a67f8b50d2",
+      "name": "Radiant Pilates Studio",
+      "district": "Etimesgut",
+      "phone": "905389338514",
+      "sheetRow": 153,
+      "demoUrl": "https://demo.agensstudio.com/pilates/radiant-pilates-studio-etimesgut-a67f8b50d2/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "radiant-pilates-studio-etimesgut-a67f8b50d2",
+        "recordId": "maps:0x14d339aa369053e1:0xb86b956001a98d32",
+        "phone": "905389338514",
+        "address": "Şehriyar Bağlıca Konutları, Bağlıca, Murat Cd. A Blok No: 12/2, 06790 Etimesgut/Ankara",
+        "checkedAt": "2026-12-12T17:17:16.756Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d339aa369053e1:0xb86b956001a98d32",
+        "observedGooglePhone": "0538 933 85 14",
+        "observedGoogleName": "Radiant Pilates studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/radiant-pilates-studio-etimesgut-a67f8b50d2.png",
+        "ready": true,
+        "sha256": "94dbaa8c1c2e342f4a7bf93bcfef69f277256ee3af17616aff08604d9a1521d7",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/radiant-pilates-studio-etimesgut-a67f8b50d2/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 16,
+      "recordId": "maps:0x14d34566f82372a3:0x72ca4b7550b88256",
+      "slug": "arya-inci-gungor-cankaya-5f62ad9edb",
+      "name": "Arya İnci Güngör",
+      "district": "Çankaya",
+      "phone": "905468462389",
+      "sheetRow": 155,
+      "demoUrl": "https://demo.agensstudio.com/pilates/arya-inci-gungor-cankaya-5f62ad9edb/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "arya-inci-gungor-cankaya-5f62ad9edb",
+        "recordId": "maps:0x14d34566f82372a3:0x72ca4b7550b88256",
+        "phone": "905468462389",
+        "address": "Aşağı Öveçler, Lizbon Cd. NO:17/A, 06460 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:17.860Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34566f82372a3:0x72ca4b7550b88256",
+        "observedGooglePhone": "0546 846 23 89",
+        "observedGoogleName": "ARYA İNCİ GÜNGÖR"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/arya-inci-gungor-cankaya-5f62ad9edb.png",
+        "ready": true,
+        "sha256": "e32fc23b18faa94e78cb9d6e79ef532efc339b9a0d6eaa3bf7a5abbde899badc",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/arya-inci-gungor-cankaya-5f62ad9edb/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 17,
+      "recordId": "maps:0x14d34fb98f06f1cd:0x76d88523c95a945f",
+      "slug": "glow-up-pilates-studyosu-cankaya-3ef4f10c9b",
+      "name": "Glow Up Pilates Stüdyosu",
+      "district": "Çankaya",
+      "phone": "905393135141",
+      "sheetRow": 156,
+      "demoUrl": "https://demo.agensstudio.com/pilates/glow-up-pilates-studyosu-cankaya-3ef4f10c9b/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "glow-up-pilates-studyosu-cankaya-3ef4f10c9b",
+        "recordId": "maps:0x14d34fb98f06f1cd:0x76d88523c95a945f",
+        "phone": "905393135141",
+        "address": "Mebusevleri, Ergin Sk. No:24 D:1, 06530 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:25.196Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34fb98f06f1cd:0x76d88523c95a945f",
+        "observedGooglePhone": "0539 313 51 41",
+        "observedGoogleName": "Glow Up Pilates Stüdyosu"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/glow-up-pilates-studyosu-cankaya-3ef4f10c9b.png",
+        "ready": true,
+        "sha256": "6e7b7348f62db4a6475ccf799adc3c7b01d9c6af68f0a0be5809d583c11be2dd",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/glow-up-pilates-studyosu-cankaya-3ef4f10c9b/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 18,
+      "recordId": "maps:0x14d33f153bf3aab3:0xe8207a5b29233732",
+      "slug": "studio-dream-cankaya-4043be331c",
+      "name": "Studio Dream",
+      "district": "Çankaya",
+      "phone": "905322280348",
+      "sheetRow": 157,
+      "demoUrl": "https://demo.agensstudio.com/pilates/studio-dream-cankaya-4043be331c/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "studio-dream-cankaya-4043be331c",
+        "recordId": "maps:0x14d33f153bf3aab3:0xe8207a5b29233732",
+        "phone": "905322280348",
+        "address": "Officium İş merkezi Beytepe Mahallesi Kanuni Sultan Süleyman bulvari No:4/A 5.kat 54 numara, 06530 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:26.245Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33f153bf3aab3:0xe8207a5b29233732",
+        "observedGooglePhone": "0532 228 03 48",
+        "observedGoogleName": "Studio Dream"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/studio-dream-cankaya-4043be331c.png",
+        "ready": true,
+        "sha256": "a7306a03b0c6ce5a45570696ab44ba682f63ab2401d2d073406c5502e30ac77b",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/studio-dream-cankaya-4043be331c/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 19,
+      "recordId": "maps:0x408209add28ad713:0x3b94f173ee598702",
+      "slug": "pilates-evreni-pursaklar-e6bef4f591",
+      "name": "Pilates Evreni",
+      "district": "Pursaklar",
+      "phone": "905343891589",
+      "sheetRow": 159,
+      "demoUrl": "https://demo.agensstudio.com/pilates/pilates-evreni-pursaklar-e6bef4f591/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "pilates-evreni-pursaklar-e6bef4f591",
+        "recordId": "maps:0x408209add28ad713:0x3b94f173ee598702",
+        "phone": "905343891589",
+        "address": "Merkez, Karaca Cd. No:5/A, 06145 Pursaklar/Ankara",
+        "checkedAt": "2026-12-12T17:17:27.300Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x408209add28ad713:0x3b94f173ee598702",
+        "observedGooglePhone": "0534 389 15 89",
+        "observedGoogleName": "Pilates Evreni"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/pilates-evreni-pursaklar-e6bef4f591.png",
+        "ready": true,
+        "sha256": "a52d29493f1f0bf81be47cd8c43518a50148911d86c7df0dfd0e1f4d0b0e5fdb",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/pilates-evreni-pursaklar-e6bef4f591/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 20,
+      "recordId": "maps:0x14d339d7d1a0f1d7:0x1e01b697b8bf0c9c",
+      "slug": "gold-pilates-cankaya-5d05ebe992",
+      "name": "Gold Pilates",
+      "district": "Çankaya",
+      "phone": "905340113981",
+      "sheetRow": 163,
+      "demoUrl": "https://demo.agensstudio.com/pilates/gold-pilates-cankaya-5d05ebe992/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "gold-pilates-cankaya-5d05ebe992",
+        "recordId": "maps:0x14d339d7d1a0f1d7:0x1e01b697b8bf0c9c",
+        "phone": "905340113981",
+        "address": "Prof. Dr. Ahmet Taner Kışlalı Mah, Çayyolu, 2837. Sk. No:10 Kat:1, 06810 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:28.638Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d339d7d1a0f1d7:0x1e01b697b8bf0c9c",
+        "observedGooglePhone": "0534 011 39 81",
+        "observedGoogleName": "Gold Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/gold-pilates-cankaya-5d05ebe992.png",
+        "ready": true,
+        "sha256": "2e0a1b3be1d65d9e6b59c79c42414aa4d5c4f2866fdae512389769a40f516b5f",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/gold-pilates-cankaya-5d05ebe992/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 21,
+      "recordId": "maps:0x14d339e95743c37d:0x5f9745e278bd9a29",
+      "slug": "studio-formavita-cankaya-0e7aa99b16",
+      "name": "Studio Formavita",
+      "district": "Çankaya",
+      "phone": "905399366227",
+      "sheetRow": 164,
+      "demoUrl": "https://demo.agensstudio.com/pilates/studio-formavita-cankaya-0e7aa99b16/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "studio-formavita-cankaya-0e7aa99b16",
+        "recordId": "maps:0x14d339e95743c37d:0x5f9745e278bd9a29",
+        "phone": "905399366227",
+        "address": "Prof.Dr. Ahmet Taner Kışlalı Mh Alacaatlı Caddesi, 2845. Sk. No:3, 06810 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:29.880Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d339e95743c37d:0x5f9745e278bd9a29",
+        "observedGooglePhone": "0539 936 62 27",
+        "observedGoogleName": "Studio Formavita"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/studio-formavita-cankaya-0e7aa99b16.png",
+        "ready": true,
+        "sha256": "f926f2ba0484ec1d0ffc32610120d073a310f79a609deee97f048404f023b3d7",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/studio-formavita-cankaya-0e7aa99b16/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 22,
+      "recordId": "maps:0x14d33f92460108f9:0x611a477e3a7aeec5",
+      "slug": "philotes-pilates-studyo-cankaya-74380cbbfc",
+      "name": "Philotes Pilates Stüdyo",
+      "district": "Çankaya",
+      "phone": "905312790429",
+      "sheetRow": 165,
+      "demoUrl": "https://demo.agensstudio.com/pilates/philotes-pilates-studyo-cankaya-74380cbbfc/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "philotes-pilates-studyo-cankaya-74380cbbfc",
+        "recordId": "maps:0x14d33f92460108f9:0x611a477e3a7aeec5",
+        "phone": "905312790429",
+        "address": "Yaşamkent, 3250. Cd. Pelit Plaza D:6A/13, 06810 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:31.034Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33f92460108f9:0x611a477e3a7aeec5",
+        "observedGooglePhone": "0531 279 04 29",
+        "observedGoogleName": "Philotes Pilates Stüdyo"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/philotes-pilates-studyo-cankaya-74380cbbfc.png",
+        "ready": true,
+        "sha256": "923f4871605f183582cbc161d3d71a6404bcbff112711ec54b5306cde7ea8d9b",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/philotes-pilates-studyo-cankaya-74380cbbfc/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 23,
+      "recordId": "maps:0x14d33fe7271f5d45:0x10277ce00749069d",
+      "slug": "studio-no-6-pilates-cankaya-53e41f9b40",
+      "name": "Studio No 6 Pilates",
+      "district": "Çankaya",
+      "phone": "905384435706",
+      "sheetRow": 168,
+      "demoUrl": "https://demo.agensstudio.com/pilates/studio-no-6-pilates-cankaya-53e41f9b40/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "studio-no-6-pilates-cankaya-53e41f9b40",
+        "recordId": "maps:0x14d33fe7271f5d45:0x10277ce00749069d",
+        "phone": "905384435706",
+        "address": "Odak, Alacaatlı Mahallesi, 3346. Cadde, Alacaatlı, İncek Sitesi 60/14, 06810 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:32.318Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33fe7271f5d45:0x10277ce00749069d",
+        "observedGooglePhone": "0538 443 57 06",
+        "observedGoogleName": "Studio No 6 Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/studio-no-6-pilates-cankaya-53e41f9b40.png",
+        "ready": true,
+        "sha256": "87677043c054cbd8e40eb79db553cf511b5de22d8b033eaad2c1188d5d480dd3",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/studio-no-6-pilates-cankaya-53e41f9b40/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 24,
+      "recordId": "maps:0x14d33ffd59f9180f:0x25433820a2c2a426",
+      "slug": "the-body-pilates-cankaya-567d126f18",
+      "name": "The Body Pilates",
+      "district": "Çankaya",
+      "phone": "905395694981",
+      "sheetRow": 170,
+      "demoUrl": "https://demo.agensstudio.com/pilates/the-body-pilates-cankaya-567d126f18/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "the-body-pilates-cankaya-567d126f18",
+        "recordId": "maps:0x14d33ffd59f9180f:0x25433820a2c2a426",
+        "phone": "905395694981",
+        "address": "Konutkent, 3035. Cad. suit tower a blok, 06530 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:33.521Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33ffd59f9180f:0x25433820a2c2a426",
+        "observedGooglePhone": "0539 569 49 81",
+        "observedGoogleName": "The body pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/the-body-pilates-cankaya-567d126f18.png",
+        "ready": true,
+        "sha256": "d606d95e3aa3bde94b8f70b6f795a5af36b42b047544a376630658d4ebee2970",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/the-body-pilates-cankaya-567d126f18/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 25,
+      "recordId": "maps:0x14d34f842d73ca59:0x1d0e15c7044d7d9e",
+      "slug": "welline-pilates-studyo-yenimahalle-569f7c3c72",
+      "name": "Welline Pilates Stüdyo",
+      "district": "Yenimahalle",
+      "phone": "905438059802",
+      "sheetRow": 171,
+      "demoUrl": "https://demo.agensstudio.com/pilates/welline-pilates-studyo-yenimahalle-569f7c3c72/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "welline-pilates-studyo-yenimahalle-569f7c3c72",
+        "recordId": "maps:0x14d34f842d73ca59:0x1d0e15c7044d7d9e",
+        "phone": "905438059802",
+        "address": "Beştepe, Zübeyde Hanım Cd No:22 D:1, 06170 Yenimahalle/Ankara",
+        "checkedAt": "2026-12-12T17:17:35.475Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34f842d73ca59:0x1d0e15c7044d7d9e",
+        "observedGooglePhone": "0543 805 98 02",
+        "observedGoogleName": "Welline Pilates Stüdyo"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/welline-pilates-studyo-yenimahalle-569f7c3c72.png",
+        "ready": true,
+        "sha256": "a3261649bb66617e0ea9c7f53f0b42fb6d5c8d15a1294f038051747420952ddc",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/welline-pilates-studyo-yenimahalle-569f7c3c72/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 26,
+      "recordId": "maps:0x14d34dbd78b3655f:0x199ab518abe28389",
+      "slug": "the-one-lab-kecioren-2fa3a88a63",
+      "name": "The One Lab",
+      "district": "Keçiören",
+      "phone": "905537798819",
+      "sheetRow": 172,
+      "demoUrl": "https://demo.agensstudio.com/pilates/the-one-lab-kecioren-2fa3a88a63/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "the-one-lab-kecioren-2fa3a88a63",
+        "recordId": "maps:0x14d34dbd78b3655f:0x199ab518abe28389",
+        "phone": "905537798819",
+        "address": "Yakacık, Aşıkpaşa Cd. No:2 D:f, 06310 Keçiören/Ankara",
+        "checkedAt": "2026-12-12T17:17:36.821Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34dbd78b3655f:0x199ab518abe28389",
+        "observedGooglePhone": "0553 779 88 19",
+        "observedGoogleName": "the one lab"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/the-one-lab-kecioren-2fa3a88a63.png",
+        "ready": true,
+        "sha256": "81818b19307647f99fbc165abbeef7774cf3b0589fb893acac8cac1d7b79f207",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/the-one-lab-kecioren-2fa3a88a63/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 27,
+      "recordId": "maps:0x14d34db876f0fe17:0xf8dfb24324ba0851",
+      "slug": "first-step-pilates-studio-kecioren-97c95ef307",
+      "name": "First Step Pilates Studio",
+      "district": "Keçiören",
+      "phone": "905078675041",
+      "sheetRow": 176,
+      "demoUrl": "https://demo.agensstudio.com/pilates/first-step-pilates-studio-kecioren-97c95ef307/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "first-step-pilates-studio-kecioren-97c95ef307",
+        "recordId": "maps:0x14d34db876f0fe17:0xf8dfb24324ba0851",
+        "phone": "905078675041",
+        "address": "Şefkat, Dr. Besim Ömer Cd. no:49/b, 06300 Keçiören/Ankara",
+        "checkedAt": "2026-12-12T17:17:44.996Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34db876f0fe17:0xf8dfb24324ba0851",
+        "observedGooglePhone": "0507 867 50 41",
+        "observedGoogleName": "First Step Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/first-step-pilates-studio-kecioren-97c95ef307.png",
+        "ready": true,
+        "sha256": "50b6e1a48da03dd44299c1e0d8c1b2ac6a64930f3c531121e027fbc8a9f6dbd4",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/first-step-pilates-studio-kecioren-97c95ef307/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 28,
+      "recordId": "maps:0x14d33f3730667267:0x33fe7909be0738f1",
+      "slug": "alfa-pilates-studio-etimesgut-95869a2c9c",
+      "name": "Alfa Pilates Studio",
+      "district": "Etimesgut",
+      "phone": "905434318799",
+      "sheetRow": 178,
+      "demoUrl": "https://demo.agensstudio.com/pilates/alfa-pilates-studio-etimesgut-95869a2c9c/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "alfa-pilates-studio-etimesgut-95869a2c9c",
+        "recordId": "maps:0x14d33f3730667267:0x33fe7909be0738f1",
+        "phone": "905434318799",
+        "address": "Anka Meydan AVM, anka meydan yukarısı angora çarşı avm, Yapracık, 3250. Cd. no:26 C D:31, 06810 Etimesgut/Ankara",
+        "checkedAt": "2026-12-12T17:17:46.866Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33f3730667267:0x33fe7909be0738f1",
+        "observedGooglePhone": "0543 431 87 99",
+        "observedGoogleName": "Alfa Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/alfa-pilates-studio-etimesgut-95869a2c9c.png",
+        "ready": true,
+        "sha256": "65d216848937f93daeb8947ea00d6129afbdb7664089971afbacd0cd505e7531",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/alfa-pilates-studio-etimesgut-95869a2c9c/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 29,
+      "recordId": "maps:0x14d34d9ad020503d:0x398ea79dcdb7341e",
+      "slug": "elya-pilates-studyo-kecioren-f7165341ff",
+      "name": "Elya Pilates & Stüdyo",
+      "district": "Keçiören",
+      "phone": "905057104859",
+      "sheetRow": 180,
+      "demoUrl": "https://demo.agensstudio.com/pilates/elya-pilates-studyo-kecioren-f7165341ff/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "elya-pilates-studyo-kecioren-f7165341ff",
+        "recordId": "maps:0x14d34d9ad020503d:0x398ea79dcdb7341e",
+        "phone": "905057104859",
+        "address": "Esertepe, Şht. Veli Kara Sk. NO:2-A, 06010 Keçiören/Ankara",
+        "checkedAt": "2026-12-12T17:17:48.049Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34d9ad020503d:0x398ea79dcdb7341e",
+        "observedGooglePhone": "0505 710 48 59",
+        "observedGoogleName": "ELYA PİLATES & STÜDYO"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/elya-pilates-studyo-kecioren-f7165341ff.png",
+        "ready": true,
+        "sha256": "64a746d20fd3d02f3deccce0844a2e959928033dc91a52f4f873549729b64dbe",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/elya-pilates-studyo-kecioren-f7165341ff/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 30,
+      "recordId": "maps:0x14d33123051258b1:0x172c6745654eafe4",
+      "slug": "shine-pilates-etimesgut-73ce564799",
+      "name": "Shine Pilates",
+      "district": "Etimesgut",
+      "phone": "905525528606",
+      "sheetRow": 182,
+      "demoUrl": "https://demo.agensstudio.com/pilates/shine-pilates-etimesgut-73ce564799/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "shine-pilates-etimesgut-73ce564799",
+        "recordId": "maps:0x14d33123051258b1:0x172c6745654eafe4",
+        "phone": "905525528606",
+        "address": "Kozmodern Sitesi, Eryaman, A Blok Daire: 55, 06930 Etimesgut/Ankara",
+        "checkedAt": "2026-12-12T17:17:49.200Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33123051258b1:0x172c6745654eafe4",
+        "observedGooglePhone": "0552 552 86 06",
+        "observedGoogleName": "Shine Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/shine-pilates-etimesgut-73ce564799.png",
+        "ready": true,
+        "sha256": "4871ef35ef7365a8e8996971923aae981708e5ce17794f3eb900e90caabb1d44",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/shine-pilates-etimesgut-73ce564799/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 31,
+      "recordId": "maps:0x14d3454e017366f1:0xb1c5dd3be6acaed7",
+      "slug": "prive-pilates-studio-cankaya-3d7139e20c",
+      "name": "Privé Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905414668962",
+      "sheetRow": 184,
+      "demoUrl": "https://demo.agensstudio.com/pilates/prive-pilates-studio-cankaya-3d7139e20c/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "prive-pilates-studio-cankaya-3d7139e20c",
+        "recordId": "maps:0x14d3454e017366f1:0xb1c5dd3be6acaed7",
+        "phone": "905414668962",
+        "address": "İlkbahar, Doğukent Cd. No:739 D:39, 06550 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:50.685Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d3454e017366f1:0xb1c5dd3be6acaed7",
+        "observedGooglePhone": "0541 466 89 62",
+        "observedGoogleName": "Privé Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/prive-pilates-studio-cankaya-3d7139e20c.png",
+        "ready": true,
+        "sha256": "7d2dfdcfd9efab227318016929ce717076ba221dd06aa6635d33816d0f10c1f5",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/prive-pilates-studio-cankaya-3d7139e20c/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 32,
+      "recordId": "maps:0x14d34fea10dbc5b7:0x5c0a18ab4aee8793",
+      "slug": "tunali-pilates-cankaya-e2f3f32884",
+      "name": "Tunalı Pilates",
+      "district": "Çankaya",
+      "phone": "905527876454",
+      "sheetRow": 186,
+      "demoUrl": "https://demo.agensstudio.com/pilates/tunali-pilates-cankaya-e2f3f32884/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "tunali-pilates-cankaya-e2f3f32884",
+        "recordId": "maps:0x14d34fea10dbc5b7:0x5c0a18ab4aee8793",
+        "phone": "905527876454",
+        "address": "Barbaros, Tunalı Hilmi Cd. No. 101/3, 06600 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:51.725Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34fea10dbc5b7:0x5c0a18ab4aee8793",
+        "observedGooglePhone": "0552 787 64 54",
+        "observedGoogleName": "Tunalı Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/tunali-pilates-cankaya-e2f3f32884.png",
+        "ready": true,
+        "sha256": "061467962391306d40ddf867ed1cf0104e8951da23d9b4b53d49bbc63b06b6d1",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/tunali-pilates-cankaya-e2f3f32884/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 33,
+      "recordId": "maps:0x14d33b7a3b755e59:0xc4f826af0d69d6ef",
+      "slug": "enjoy-pilates-cankaya-f451443764",
+      "name": "Enjoy Pilates",
+      "district": "Çankaya",
+      "phone": "905056101264",
+      "sheetRow": 187,
+      "demoUrl": "https://demo.agensstudio.com/pilates/enjoy-pilates-cankaya-f451443764/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "enjoy-pilates-cankaya-f451443764",
+        "recordId": "maps:0x14d33b7a3b755e59:0xc4f826af0d69d6ef",
+        "phone": "905056101264",
+        "address": "Yaşamkent mah. 3158. Cad, 3299. Sk. No:32/CC D:1, 06810 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:52.947Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33b7a3b755e59:0xc4f826af0d69d6ef",
+        "observedGooglePhone": "0505 610 12 64",
+        "observedGoogleName": "Enjoy Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/enjoy-pilates-cankaya-f451443764.png",
+        "ready": true,
+        "sha256": "2d50b61063d90e91608ce3709abe6224e6e4330be7b5a183096d4b30d97b8303",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/enjoy-pilates-cankaya-f451443764/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 34,
+      "recordId": "maps:0x14d34fa8217c5de1:0x22de10a5db1ae5b5",
+      "slug": "natura-pilates-studio-cankaya-07f0f4ad10",
+      "name": "Natura Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905066559555",
+      "sheetRow": 191,
+      "demoUrl": "https://demo.agensstudio.com/pilates/natura-pilates-studio-cankaya-07f0f4ad10/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "natura-pilates-studio-cankaya-07f0f4ad10",
+        "recordId": "maps:0x14d34fa8217c5de1:0x22de10a5db1ae5b5",
+        "phone": "905066559555",
+        "address": "Birlik, 400. Sk. 7/D, 06610 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:54.114Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34fa8217c5de1:0x22de10a5db1ae5b5",
+        "observedGooglePhone": "0506 655 95 55",
+        "observedGoogleName": "Natura Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/natura-pilates-studio-cankaya-07f0f4ad10.png",
+        "ready": true,
+        "sha256": "367ebb21ab09513be1e412f0f99008717ca609fa302aa8bef742a72ac3308d34",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/natura-pilates-studio-cankaya-07f0f4ad10/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 35,
+      "recordId": "maps:0x14d3451a63fb8daf:0xb748b055e1832a1f",
+      "slug": "bene-vita-pilates-studio-cankaya-238aea70ae",
+      "name": "Bene Vita Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905051050306",
+      "sheetRow": 193,
+      "demoUrl": "https://demo.agensstudio.com/pilates/bene-vita-pilates-studio-cankaya-238aea70ae/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "bene-vita-pilates-studio-cankaya-238aea70ae",
+        "recordId": "maps:0x14d3451a63fb8daf:0xb748b055e1832a1f",
+        "phone": "905051050306",
+        "address": "İlkbahar, Galip Erdem Cd. Sinpaş Altın Oran Kule D:2 No:67 kat:8, 06550 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:17:55.896Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d3451a63fb8daf:0xb748b055e1832a1f",
+        "observedGooglePhone": "0505 105 03 06",
+        "observedGoogleName": "Bene Vita Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/bene-vita-pilates-studio-cankaya-238aea70ae.png",
+        "ready": true,
+        "sha256": "5aa427f3ffd3bc86cd331881e49cf11e187e36db16dee146a3736f36f2f28d24",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/bene-vita-pilates-studio-cankaya-238aea70ae/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 36,
+      "recordId": "maps:0x14d3492e34c9c3fb:0xb3fc93b6374883a1",
+      "slug": "esra-kaya-pilates-yenimahalle-c8dd915762",
+      "name": "Esra Kaya Pilates",
+      "district": "Yenimahalle",
+      "phone": "905523978773",
+      "sheetRow": 194,
+      "demoUrl": "https://demo.agensstudio.com/pilates/esra-kaya-pilates-yenimahalle-c8dd915762/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "esra-kaya-pilates-yenimahalle-c8dd915762",
+        "recordId": "maps:0x14d3492e34c9c3fb:0xb3fc93b6374883a1",
+        "phone": "905523978773",
+        "address": "İnönü, 1729. Sk. no:4 D:11 - 20, 06170 Yenimahalle/Ankara",
+        "checkedAt": "2026-12-12T17:17:57.103Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d3492e34c9c3fb:0xb3fc93b6374883a1",
+        "observedGooglePhone": "0552 397 87 73",
+        "observedGoogleName": "Esra Kaya Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/esra-kaya-pilates-yenimahalle-c8dd915762.png",
+        "ready": true,
+        "sha256": "62368d3b8246b0cfe527f8117e6f498fa326f792489950e3e1b8bc85a9a41046",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/esra-kaya-pilates-yenimahalle-c8dd915762/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 37,
+      "recordId": "maps:0x14d331ea7e3e9b13:0x43d5a5bf4cf4875b",
+      "slug": "la-fortuna-pilates-studio-etimesgut-94bb691edb",
+      "name": "La Fortuna Pilates Studio",
+      "district": "Etimesgut",
+      "phone": "905408404400",
+      "sheetRow": 195,
+      "demoUrl": "https://demo.agensstudio.com/pilates/la-fortuna-pilates-studio-etimesgut-94bb691edb/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "la-fortuna-pilates-studio-etimesgut-94bb691edb",
+        "recordId": "maps:0x14d331ea7e3e9b13:0x43d5a5bf4cf4875b",
+        "phone": "905408404400",
+        "address": "Neo Fırın üzeri, Tunahan, 211. Cd no:8c D:3 numara 1.kat, 06824 Eryaman/Ankara",
+        "checkedAt": "2026-12-12T17:18:07.606Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d331ea7e3e9b13:0x43d5a5bf4cf4875b",
+        "observedGooglePhone": "0540 840 44 00",
+        "observedGoogleName": "La Fortuna Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/la-fortuna-pilates-studio-etimesgut-94bb691edb.png",
+        "ready": true,
+        "sha256": "397b666f44947dd3607a1b2ffa6e4d43e99edd8b79dcd41e93bfc5bcdc9faa9b",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/la-fortuna-pilates-studio-etimesgut-94bb691edb/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 38,
+      "recordId": "maps:0x14d345e1e4d2d853:0x16a988940980c300",
+      "slug": "fobs-pilates-studio-cankaya-dc3e3b7821",
+      "name": "FOBS Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905531884858",
+      "sheetRow": 196,
+      "demoUrl": "https://demo.agensstudio.com/pilates/fobs-pilates-studio-cankaya-dc3e3b7821/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "fobs-pilates-studio-cankaya-dc3e3b7821",
+        "recordId": "maps:0x14d345e1e4d2d853:0x16a988940980c300",
+        "phone": "905531884858",
+        "address": "Protokol Plaza, Çukurambar, Muhsin Yazıcıoğlu Cd. No:39A D:142, 06100 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:18:08.741Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d345e1e4d2d853:0x16a988940980c300",
+        "observedGooglePhone": "0553 188 48 58",
+        "observedGoogleName": "FOBS Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/fobs-pilates-studio-cankaya-dc3e3b7821.png",
+        "ready": true,
+        "sha256": "3c82239eb4990647168fe4ceee4aa33fde2c7de4e7a527f424e9cb4b0925ada0",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/fobs-pilates-studio-cankaya-dc3e3b7821/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 39,
+      "recordId": "maps:0x14d339315cb876eb:0x6c961ad49fe435cd",
+      "slug": "fiore-pilates-studio-cankaya-fad16589ff",
+      "name": "Fiore Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905333746378",
+      "sheetRow": 197,
+      "demoUrl": "https://demo.agensstudio.com/pilates/fiore-pilates-studio-cankaya-fad16589ff/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "fiore-pilates-studio-cankaya-fad16589ff",
+        "recordId": "maps:0x14d339315cb876eb:0x6c961ad49fe435cd",
+        "phone": "905333746378",
+        "address": "Ametist Life Hayat Sokağı, Beytepe, Enver Türkileri sokak no:6/C, 06800 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:18:09.832Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d339315cb876eb:0x6c961ad49fe435cd",
+        "observedGooglePhone": "0533 374 63 78",
+        "observedGoogleName": "Fiore Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/fiore-pilates-studio-cankaya-fad16589ff.png",
+        "ready": true,
+        "sha256": "c9882311139f3aa5e23e9fa02668c3d89cff9d62e78dbe40f80f91cb52f603ec",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/fiore-pilates-studio-cankaya-fad16589ff/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 40,
+      "recordId": "maps:0x14d33134cd9956eb:0x1c808418b4ef022b",
+      "slug": "astra-pilates-eryaman-etimesgut-45f0ca8b85",
+      "name": "Astra Pilates",
+      "district": "Etimesgut",
+      "phone": "905434469899",
+      "sheetRow": 198,
+      "demoUrl": "https://demo.agensstudio.com/pilates/astra-pilates-eryaman-etimesgut-45f0ca8b85/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "astra-pilates-eryaman-etimesgut-45f0ca8b85",
+        "recordId": "maps:0x14d33134cd9956eb:0x1c808418b4ef022b",
+        "phone": "905434469899",
+        "address": "Altay, Söğüt Cd. 8/DLK, 06796 Etimesgut/Ankara",
+        "checkedAt": "2026-12-12T17:18:11.235Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d33134cd9956eb:0x1c808418b4ef022b",
+        "observedGooglePhone": "0543 446 98 99",
+        "observedGoogleName": "Astra Pilates Eryaman"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/astra-pilates-eryaman-etimesgut-45f0ca8b85.png",
+        "ready": true,
+        "sha256": "f27316707dd6749c90f2ef72fad1557a8987ceb438c0592da6caa0816b4814ec",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/astra-pilates-eryaman-etimesgut-45f0ca8b85/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 41,
+      "recordId": "maps:0x14d3310ad9989889:0x3b2d45a57acdcd07",
+      "slug": "erya-pilates-reformer-etimesgut-45a5f146ca",
+      "name": "Erya Pilates Reformer",
+      "district": "Etimesgut",
+      "phone": "905514979009",
+      "sheetRow": 199,
+      "demoUrl": "https://demo.agensstudio.com/pilates/erya-pilates-reformer-etimesgut-45a5f146ca/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "erya-pilates-reformer-etimesgut-45a5f146ca",
+        "recordId": "maps:0x14d3310ad9989889:0x3b2d45a57acdcd07",
+        "phone": "905514979009",
+        "address": "Yeşilova, 4016. Cad. ERYAMAN PORT AVM D:2/2C, 06794 Etimesgut/Ankara",
+        "checkedAt": "2026-12-12T17:18:13.247Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d3310ad9989889:0x3b2d45a57acdcd07",
+        "observedGooglePhone": "0551 497 90 09",
+        "observedGoogleName": "ERYA PİLATES REFORMER"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/erya-pilates-reformer-etimesgut-45a5f146ca.png",
+        "ready": true,
+        "sha256": "3e4673b5a4875d96b3a13f68ccf54b56a278c54a42661eb21a6ceb5e5021ec8e",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/erya-pilates-reformer-etimesgut-45a5f146ca/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 42,
+      "recordId": "maps:0x14d34f8a3fcf53b7:0xab04b1ca6da90b10",
+      "slug": "nilayspilatesstudio-cankaya-210b87ae66",
+      "name": "Nilay’s Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905326956653",
+      "sheetRow": 201,
+      "demoUrl": "https://demo.agensstudio.com/pilates/nilayspilatesstudio-cankaya-210b87ae66/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "nilayspilatesstudio-cankaya-210b87ae66",
+        "recordId": "maps:0x14d34f8a3fcf53b7:0xab04b1ca6da90b10",
+        "phone": "905326956653",
+        "address": "Gaziosmanpaşa Mahallesi Filistin Caddesi, Beyaz Zambaklar Sok. No:9/4, 06700 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:18:14.663Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34f8a3fcf53b7:0xab04b1ca6da90b10",
+        "observedGooglePhone": "0532 695 66 53",
+        "observedGoogleName": "Nilayspilatesstudio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/nilayspilatesstudio-cankaya-210b87ae66.png",
+        "ready": true,
+        "sha256": "f8532bba723a0ab6f8451c8366ace90b9d6877766db3b92d1a1cddfe05ea2ac8",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/nilayspilatesstudio-cankaya-210b87ae66/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 43,
+      "recordId": "maps:0x14d34d9eb7811af3:0x721e08cd01b00b09",
+      "slug": "art-fit-altindag-fdeb248eb8",
+      "name": "Art Fit",
+      "district": "Altındağ",
+      "phone": "905492092525",
+      "sheetRow": 204,
+      "demoUrl": "https://demo.agensstudio.com/pilates/art-fit-altindag-fdeb248eb8/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "art-fit-altindag-fdeb248eb8",
+        "recordId": "maps:0x14d34d9eb7811af3:0x721e08cd01b00b09",
+        "phone": "905492092525",
+        "address": "Aydınlıkevler Mah. Kovan Cad, Çevreli Cd. İş Bankası üzeri 67/5, 06140 Altındağ/Ankara",
+        "checkedAt": "2026-12-12T17:18:15.962Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34d9eb7811af3:0x721e08cd01b00b09",
+        "observedGooglePhone": "0549 209 25 25",
+        "observedGoogleName": "Art Fit"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/art-fit-altindag-fdeb248eb8.png",
+        "ready": true,
+        "sha256": "1b5dc1d296e90e4c7ab89250d2d0aa488cc3d718be389461d3ce13407c630ca3",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/art-fit-altindag-fdeb248eb8/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 44,
+      "recordId": "maps:0x14d341cd6a6bcb15:0x9670c1e897c2cf77",
+      "slug": "cansu-ulker-pilates-studio-golbasi-4110e94571",
+      "name": "Cansu Ülker Pilates Studio",
+      "district": "Gölbaşı",
+      "phone": "905541245303",
+      "sheetRow": 205,
+      "demoUrl": "https://demo.agensstudio.com/pilates/cansu-ulker-pilates-studio-golbasi-4110e94571/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "cansu-ulker-pilates-studio-golbasi-4110e94571",
+        "recordId": "maps:0x14d341cd6a6bcb15:0x9670c1e897c2cf77",
+        "phone": "905541245303",
+        "address": "Taşpınar, tim towers sitesi no:542 C3, 06830 İncek/Ankara",
+        "checkedAt": "2026-12-12T17:18:17.376Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d341cd6a6bcb15:0x9670c1e897c2cf77",
+        "observedGooglePhone": "0554 124 53 03",
+        "observedGoogleName": "Cansu ülker pilates studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/cansu-ulker-pilates-studio-golbasi-4110e94571.png",
+        "ready": true,
+        "sha256": "c4e93593c57f73a6ac6d2cae8adeb10cc31dbf7c39b7cf7a94e840e9441bd2e6",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/cansu-ulker-pilates-studio-golbasi-4110e94571/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 45,
+      "recordId": "maps:0x14d34d0033aaf301:0xd787e59fdc4dda73",
+      "slug": "irem-dursun-pilates-studio-altindag-78e52bd819",
+      "name": "İrem Dursun Pilates Studio",
+      "district": "Altındağ",
+      "phone": "905442525977",
+      "sheetRow": 206,
+      "demoUrl": "https://demo.agensstudio.com/pilates/irem-dursun-pilates-studio-altindag-78e52bd819/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "irem-dursun-pilates-studio-altindag-78e52bd819",
+        "recordId": "maps:0x14d34d0033aaf301:0xd787e59fdc4dda73",
+        "phone": "905442525977",
+        "address": "Güneşevler, Huzur Sokağı No:16/A, 06140 Altındağ/Ankara",
+        "checkedAt": "2026-12-12T17:18:18.536Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34d0033aaf301:0xd787e59fdc4dda73",
+        "observedGooglePhone": "0544 252 59 77",
+        "observedGoogleName": "İrem Dursun Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/irem-dursun-pilates-studio-altindag-78e52bd819.png",
+        "ready": true,
+        "sha256": "6a5defd70de3dd9765e178b3e81d94d6e2185ae102e3df3357d0f27f8d32d3f3",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/irem-dursun-pilates-studio-altindag-78e52bd819/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 46,
+      "recordId": "maps:0x14d34f0050c5449d:0x1a234baaf23877f1",
+      "slug": "soo-pilates-studio-cankaya-8c15e1d28d",
+      "name": "Soo Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905333871595",
+      "sheetRow": 212,
+      "demoUrl": "https://demo.agensstudio.com/pilates/soo-pilates-studio-cankaya-8c15e1d28d/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "soo-pilates-studio-cankaya-8c15e1d28d",
+        "recordId": "maps:0x14d34f0050c5449d:0x1a234baaf23877f1",
+        "phone": "905333871595",
+        "address": "Kızılırmak, 1443. Cd., 06530 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:18:19.917Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34f0050c5449d:0x1a234baaf23877f1",
+        "observedGooglePhone": "0533 387 15 95",
+        "observedGoogleName": "Soo Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/soo-pilates-studio-cankaya-8c15e1d28d.png",
+        "ready": true,
+        "sha256": "a5e75ef51ca84cddcc6db878811a9cd29f46630bd7d431d41bffefa857b23433",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/soo-pilates-studio-cankaya-8c15e1d28d/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 47,
+      "recordId": "maps:0x14d339ae59151cd9:0x9fde7bee83993b2f",
+      "slug": "nora-pilates-cankaya-33d2a4ecca",
+      "name": "Nora Pilates",
+      "district": "Çankaya",
+      "phone": "905465452342",
+      "sheetRow": 213,
+      "demoUrl": "https://demo.agensstudio.com/pilates/nora-pilates-cankaya-33d2a4ecca/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "nora-pilates-cankaya-33d2a4ecca",
+        "recordId": "maps:0x14d339ae59151cd9:0x9fde7bee83993b2f",
+        "phone": "905465452342",
+        "address": "Mutlu Köy Sitesi, Mutlukent, 1957. Sk. No:26, 06013 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:18:29.511Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d339ae59151cd9:0x9fde7bee83993b2f",
+        "observedGooglePhone": "0546 545 23 42",
+        "observedGoogleName": "Nora Pilates"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/nora-pilates-cankaya-33d2a4ecca.png",
+        "ready": true,
+        "sha256": "f131ffd089ab45184220da60a8c81930d4d15751c4c4c39175dbc56b19c2b4c8",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/nora-pilates-cankaya-33d2a4ecca/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 48,
+      "recordId": "maps:0x14d345808f414c31:0xeeeb5806674bbf8a",
+      "slug": "moi-pilates-studio-cankaya-8096b3ed88",
+      "name": "Moi Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905068537867",
+      "sheetRow": 214,
+      "demoUrl": "https://demo.agensstudio.com/pilates/moi-pilates-studio-cankaya-8096b3ed88/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "moi-pilates-studio-cankaya-8096b3ed88",
+        "recordId": "maps:0x14d345808f414c31:0xeeeb5806674bbf8a",
+        "phone": "905068537867",
+        "address": "İlkbahar, Doğukent Cd. Renaza Plaza No : 739, 06550 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:18:30.960Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d345808f414c31:0xeeeb5806674bbf8a",
+        "observedGooglePhone": "0506 853 78 67",
+        "observedGoogleName": "Moi Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/moi-pilates-studio-cankaya-8096b3ed88.png",
+        "ready": true,
+        "sha256": "3931e09b39e506199b5e9706e72058d2b85e95b68c219217fe1f9a9dcc45e313",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/moi-pilates-studio-cankaya-8096b3ed88/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 49,
+      "recordId": "maps:0x14d34d0022d096c7:0xc7c3ffb3ec710b4f",
+      "slug": "selen-yildiz-pilates-studio-kecioren-c85442c0f8",
+      "name": "Selen Yıldız Pilates Studio",
+      "district": "Keçiören",
+      "phone": "905054403729",
+      "sheetRow": 215,
+      "demoUrl": "https://demo.agensstudio.com/pilates/selen-yildiz-pilates-studio-kecioren-c85442c0f8/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "selen-yildiz-pilates-studio-kecioren-c85442c0f8",
+        "recordId": "maps:0x14d34d0022d096c7:0xc7c3ffb3ec710b4f",
+        "phone": "905054403729",
+        "address": "Emrah, Basın Cd. No:160 D:B, 06010 Keçiören/Ankara",
+        "checkedAt": "2026-12-12T17:18:32.011Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34d0022d096c7:0xc7c3ffb3ec710b4f",
+        "observedGooglePhone": "0505 440 37 29",
+        "observedGoogleName": "SELEN YILDIZ PİLATES STUDİO"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/selen-yildiz-pilates-studio-kecioren-c85442c0f8.png",
+        "ready": true,
+        "sha256": "0e395c50eef953b3f1314f1e748bba19180fefad14892e7255b1da39ddbc1a86",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/selen-yildiz-pilates-studio-kecioren-c85442c0f8/"
+      },
+      "liveVerified": true
+    },
+    {
+      "order": 50,
+      "recordId": "maps:0x14d34ddb74a18761:0x944164d3310e858a",
+      "slug": "touchetrainer-pilates-studio-cankaya-cc9475f0d7",
+      "name": "ToucheTrainer Pilates Studio",
+      "district": "Çankaya",
+      "phone": "905551059955",
+      "sheetRow": 216,
+      "demoUrl": "https://demo.agensstudio.com/pilates/touchetrainer-pilates-studio-cankaya-cc9475f0d7/",
+      "demoStatus": "Yayında",
+      "firstSentAt": null,
+      "messagesSent": 0,
+      "sendAuthorizedNow": false,
+      "contactSaved": true,
+      "mapsCheck": {
+        "slug": "touchetrainer-pilates-studio-cankaya-cc9475f0d7",
+        "recordId": "maps:0x14d34ddb74a18761:0x944164d3310e858a",
+        "phone": "905551059955",
+        "address": "Konutkent, 2945. Cadde no:85, 06810 Çankaya/Ankara",
+        "checkedAt": "2026-12-12T17:18:33.422Z",
+        "evidenceUrl": "https://www.google.com/maps?ftid=0x14d34ddb74a18761:0x944164d3310e858a",
+        "observedGooglePhone": "0555 105 99 55",
+        "observedGoogleName": "ToucheTrainer Pilates Studio"
+      },
+      "firstMessageAsset": {
+        "type": "mobile_website_screenshot",
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "scale": 3
+        },
+        "file": "output/mobile/yeni-50/touchetrainer-pilates-studio-cankaya-cc9475f0d7.png",
+        "ready": true,
+        "sha256": "ab39366c26f391c5196af79db23f74c350e37ce0a4b5378723b33f16a7e4a27e",
+        "width": 1170,
+        "height": 2532,
+        "captureUrl": "https://demo.agensstudio.com/pilates/touchetrainer-pilates-studio-cankaya-cc9475f0d7/"
+      },
+      "liveVerified": true
+    }
+  ],
+  "deployId": "6b1d845e4d79f5a64ccd777a",
+  "liveVerification": "PASS: independent110 HTTP/meta/OG/JS/isolation + root50mobile390x844",
+  "mobileGallery": "output/mobile/yeni-50/index.html",
+  "mobileImagesCount": 50,
+  "sourceSnapshotSha256": "41c5af7f12a192fba49b8e77751d3122dc0995d2f999132b5b5d578512a30ed0",
+  "contactLedgerSha256": "e66180950be5f6b62f2d4d19474a8fc75e6766bff1724fe2c53d0f21fada64b6",
+  "acceptance": {
+    "selection": true,
+    "maps50": true,
+    "live110": true,
+    "mobile50": true,
+    "sheetChangedCells": 249,
+    "formulasPreserved": 16,
+    "previous60Preserved": true,
+    "messagesSent": 0,
+    "t0Started": false
+  },
+  "workRecord": "docs/work/2026/12/12/WE-20261212-yeni-50-demo.md"
+}

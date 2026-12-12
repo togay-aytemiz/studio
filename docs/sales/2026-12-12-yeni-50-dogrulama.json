@@ -1,0 +1,862 @@
+{
+  "selection": {
+    "result": "GO",
+    "exactLedgerTargets": 50,
+    "freshSourceRowsMatched": 50,
+    "mapsPhoneCategoryAddressChecks": 50,
+    "plannedAddressCellsChanged": 49,
+    "addressContentChanges": 30,
+    "addressTrailingWhitespaceOnlyChanges": 19,
+    "plannedVerificationNoteCells": 50,
+    "plannedSourceCellsTotal": 99,
+    "addressObservationNote": "Anka Maps snapshot escapes the literal backslash; only snapshot display escaping normalized for comparison. Source text unchanged."
+  },
+  "source": {
+    "result": "GO",
+    "sourceCellsChanged": 99,
+    "addressContentChanges": 30,
+    "addressTrimOnlyChanges": 19,
+    "verificationNotesAdded": 50,
+    "formulasPreserved": 16,
+    "allOtherCellsPreserved": true,
+    "trackingT0ConsentMessagesUnchanged": true
+  },
+  "prepublish": {
+    "result": "GO",
+    "studios": 110,
+    "manifestSha256VerifiedFiles": 12323,
+    "stagedPublicSha1SizeVerified": 12432,
+    "old60FilesPreserved": 6720,
+    "nonDemoFilesPreserved": 109,
+    "unexpectedFiles": 0,
+    "old60ManifestOrderProofsPreserved": true,
+    "configEdgeFunctionsUnchanged": true
+  },
+  "build": {
+    "buildCompleted": true,
+    "demoTestsExitCode": 0,
+    "demoTestsPass": true,
+    "demoTestLog": "/tmp/agens-next50/producer-demo-tests.log",
+    "old60FilesCompared": 6720,
+    "old60FileDifferences": [],
+    "old60FilesUnchanged": true,
+    "old60ManifestByteUnchanged": true,
+    "old60ManifestSha256": "02ce672f7fbaa3f245c2de78eade9bf263afa08755094772ddc08a2fd2bea01f",
+    "old60StudiosAndProofsUnchanged": true,
+    "newManifestStudios": 110,
+    "outputStudios": 110,
+    "outputOrigin": "https://demo.agensstudio.com",
+    "outputBase": "/",
+    "outputFiles": 12323,
+    "expectedOutputFiles": 12323,
+    "newManifest110Sha256": "b25099f5732151eecf741e3903002e355b15fcf39fc23d97f5532b1aadb8d2bd",
+    "repoSourceWrites": false,
+    "buildOrDeployRunByReviewer": false,
+    "pass": true
+  },
+  "live": {
+    "result": "PASS",
+    "manifestFingerprint": "b6ba0301a5ba9eddfb468c12ee32a7598b112307f1263d019f787fa6174eb44d",
+    "htmlKvkkMetaOgJsContactIsolationSlugs": 110,
+    "new50Passed": 50,
+    "ogJsActualHashPaths": 220,
+    "additionalNewUniqueRepresentatives": [
+      {
+        "path": "/demos.json",
+        "sha256": "aeb6cc299fb498b6d3d61aa0f36b327aa1c5a0ed0ae1f06357888be3cbf61c4f",
+        "size": 17871
+      }
+    ],
+    "publicApiFiles": 12432,
+    "apiPathCaseAliases": 440,
+    "oldNonDemoPreserved": 109,
+    "oldDemoPathsPreserved": 6720,
+    "generatedInternalExcluded": 4,
+    "guards": [
+      {
+        "path": "/",
+        "method": "GET",
+        "status": 302
+      },
+      {
+        "path": "/",
+        "method": "HEAD",
+        "status": 302
+      },
+      {
+        "path": "/index",
+        "method": "GET",
+        "status": 302
+      },
+      {
+        "path": "/index",
+        "method": "HEAD",
+        "status": 302
+      },
+      {
+        "path": "/index.html",
+        "method": "GET",
+        "status": 302
+      },
+      {
+        "path": "/index.html",
+        "method": "HEAD",
+        "status": 302
+      },
+      {
+        "path": "/missing",
+        "method": "GET",
+        "status": 404
+      },
+      {
+        "path": "/validate",
+        "method": "GET",
+        "status": 404
+      },
+      {
+        "path": "/en/validate",
+        "method": "GET",
+        "status": 404
+      },
+      {
+        "path": "/assets/missing.js",
+        "method": "GET",
+        "status": 404
+      },
+      {
+        "path": "/",
+        "method": "POST",
+        "status": 405
+      }
+    ],
+    "agencyUnchanged": [
+      {
+        "url": "https://www.agensstudio.com/",
+        "finalUrl": "https://www.agensstudio.com/",
+        "status": 200,
+        "sha256": "345bb534d5653479397985c0685a9963121d44b973a10b966cbe9be1c47d5dd6",
+        "bytes": 141331
+      },
+      {
+        "url": "https://www.agensstudio.com/en/",
+        "finalUrl": "https://www.agensstudio.com/en/",
+        "status": 200,
+        "sha256": "f0575f796cd4dc1df15c73a904d56387cccb4a79ec0802c77ee64de779b224d3",
+        "bytes": 140251
+      },
+      {
+        "url": "https://www.agensstudio.com/validate",
+        "finalUrl": "https://www.agensstudio.com/validate/",
+        "status": 200,
+        "sha256": "065e8e166932c8f453db2681afba8e870724ff2fe07902f2dbd660b0dedf367a",
+        "bytes": 15107
+      },
+      {
+        "url": "https://www.agensstudio.com/en/validate",
+        "finalUrl": "https://www.agensstudio.com/en/validate/",
+        "status": 200,
+        "sha256": "0dbe2c2d70c1eb6fff9fbaa1db737b4b2cec6ba4caaf1e9b13b9619312605e71",
+        "bytes": 15050
+      }
+    ],
+    "coverageNote": "Every110 main/KVKK/OG/JS checked with actual HTTPS; every public path checked against Netlify API SHA1/size and staged payload with explicit case-normalized path matching (API lowercases asset names; no case collisions). Remaining new unique non-HTML contents fetched once. Repeated bitmap URLs were not all fetched."
+  },
+  "mobile": {
+    "pass": true,
+    "fileCount": 50,
+    "exactLedgerNext50": true,
+    "allPngDimensions1170x2532": true,
+    "allShaSizeSlugTitlesAndCanonicalUrlsMatch": true,
+    "allCaptureOverflowFalse": true,
+    "galleryIndexAll50Included": true,
+    "contactSheetsViewed": [
+      {
+        "file": "output/mobile/yeni-50/toplu-1.jpg",
+        "sha256": "360690ede7739c9c99916228843f12f70b3c532c90f10655b97c83150d620fe3",
+        "orders": [
+          1,
+          10
+        ]
+      },
+      {
+        "file": "output/mobile/yeni-50/toplu-2.jpg",
+        "sha256": "71a3a481c45d22fffb874a0e5eccf93b34243afb3bee45d9cb80944ea72c4010",
+        "orders": [
+          11,
+          20
+        ]
+      },
+      {
+        "file": "output/mobile/yeni-50/toplu-3.jpg",
+        "sha256": "0fe49f8142726d6ce0125527ea824f653758cede04ac04018e7ae256bb0e9457",
+        "orders": [
+          21,
+          30
+        ]
+      },
+      {
+        "file": "output/mobile/yeni-50/toplu-4.jpg",
+        "sha256": "fb012965bcecc436bd3d2478abb9b63a2a17efd8c8d38f765f05f23965036a50",
+        "orders": [
+          31,
+          40
+        ]
+      },
+      {
+        "file": "output/mobile/yeni-50/toplu-5.jpg",
+        "sha256": "b9e6da0f5fb8d2d95397d47f33d0a9eafc9d90e9b8aad228f0a7b011f38937c6",
+        "orders": [
+          41,
+          50
+        ]
+      }
+    ],
+    "visualReview": {
+      "method": "view_image of all5contact-sheet JPEGs;all50screens visually inspected",
+      "screensReviewed": 50,
+      "brandNamesAndTemplateLogosLoaded": true,
+      "heroBackgroundsLoaded": true,
+      "primaryCtasLoadedAndVisible": true,
+      "brandCroppingOrUnreadableNamesObserved": [],
+      "observations": [
+        "Arya İnci Güngör and Studio Formavita wrap over two lines while remaining readable.",
+        "Long single-line names including ToucheTrainer and Cansu Ülker fit the shown header.",
+        "Fixed bottom contact navigation and the primary hero CTA are visible in all50 viewport captures."
+      ],
+      "scope": "390x844 CSS viewport captures at3x; full-page content and interactions not reviewed in this task"
+    },
+    "messagesSent": 0,
+    "allFirstSentAtNull": true,
+    "repoSourceWrites": false,
+    "errors": [],
+    "checks": [
+      {
+        "slug": "no-name-pilates-batikent-yenimahalle-79eb116f68",
+        "name": "No Name Pilates",
+        "file": "output/mobile/yeni-50/no-name-pilates-batikent-yenimahalle-79eb116f68.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/no-name-pilates-batikent-yenimahalle-79eb116f68/",
+        "captureTitle": "Yenimahalle Pilates | No Name Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1688084,
+        "sha256": "6f89a3ee517c3ea80b3f4e12d4f0e85c9324cd42599e1597725c16c27cefd947",
+        "errors": []
+      },
+      {
+        "slug": "pilates-sia-studio-yenimahalle-3ff957a976",
+        "name": "Pilates Sia Studio",
+        "file": "output/mobile/yeni-50/pilates-sia-studio-yenimahalle-3ff957a976.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/pilates-sia-studio-yenimahalle-3ff957a976/",
+        "captureTitle": "Yenimahalle Pilates | Pilates Sia Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1691295,
+        "sha256": "cf30486f2344872a9615be0f0300e6e52656fe1de98745ae62358caf52cacb56",
+        "errors": []
+      },
+      {
+        "slug": "honey-pilates-studio-etimesgut-dea9d8a106",
+        "name": "Honey Pilates Studio",
+        "file": "output/mobile/yeni-50/honey-pilates-studio-etimesgut-dea9d8a106.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/honey-pilates-studio-etimesgut-dea9d8a106/",
+        "captureTitle": "Etimesgut Pilates | Honey Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687344,
+        "sha256": "03694b40e254d8d3a9434065ce0f31f9972894b5ff3f092342cb08b638cfb77c",
+        "errors": []
+      },
+      {
+        "slug": "pugs-pilates-mahall-cankaya-0b375a3dfb",
+        "name": "Pugs Pilates",
+        "file": "output/mobile/yeni-50/pugs-pilates-mahall-cankaya-0b375a3dfb.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/pugs-pilates-mahall-cankaya-0b375a3dfb/",
+        "captureTitle": "Çankaya Pilates | Pugs Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1685364,
+        "sha256": "fe90faf164f944e90036e486b3711f49bd6f1542eb9c29b3f96f5f5b043855f0",
+        "errors": []
+      },
+      {
+        "slug": "me-pilates-cankaya-e0c0431f8b",
+        "name": "Me Pilates",
+        "file": "output/mobile/yeni-50/me-pilates-cankaya-e0c0431f8b.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/me-pilates-cankaya-e0c0431f8b/",
+        "captureTitle": "Çankaya Pilates | Me Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1681052,
+        "sha256": "f69a37a8c815605ed5f8a415c84cd3903f55051a750a94c709e8d962e677fd8e",
+        "errors": []
+      },
+      {
+        "slug": "nube-training-studio-cankaya-1db7ce8071",
+        "name": "Nube Training Studio",
+        "file": "output/mobile/yeni-50/nube-training-studio-cankaya-1db7ce8071.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/nube-training-studio-cankaya-1db7ce8071/",
+        "captureTitle": "Çankaya Pilates | Nube Training Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687572,
+        "sha256": "321dd92482533e0fcfda7339d27fb1339ec1ec8db0c7fb025a4d4a57d8316e41",
+        "errors": []
+      },
+      {
+        "slug": "lily-s-pilates-studio-sincan-e84a7c9ea1",
+        "name": "Lily's Pilates Studio",
+        "file": "output/mobile/yeni-50/lily-s-pilates-studio-sincan-e84a7c9ea1.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/lily-s-pilates-studio-sincan-e84a7c9ea1/",
+        "captureTitle": "Sincan Pilates | Lily's Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1685493,
+        "sha256": "1d5870e480cc8069c04280c51c539fa75d22255ad89513f8e57ed085f06f2f6b",
+        "errors": []
+      },
+      {
+        "slug": "esra-arikan-pilates-studio-yenimahalle-917f662998",
+        "name": "Esra Arıkan Pilates Studio",
+        "file": "output/mobile/yeni-50/esra-arikan-pilates-studio-yenimahalle-917f662998.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/esra-arikan-pilates-studio-yenimahalle-917f662998/",
+        "captureTitle": "Yenimahalle Pilates | Esra Arıkan Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1692875,
+        "sha256": "d860b83282d4419e2acc4b327d16d662cf73282720d24b69bfcfdef7259d122e",
+        "errors": []
+      },
+      {
+        "slug": "housefit-pilates-cankaya-8e25a05f99",
+        "name": "HouseFit Pilates",
+        "file": "output/mobile/yeni-50/housefit-pilates-cankaya-8e25a05f99.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/housefit-pilates-cankaya-8e25a05f99/",
+        "captureTitle": "Çankaya Pilates | HouseFit Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1686813,
+        "sha256": "eaaea92cd33d4addf210a8b1097f59be4488a4c2595040329114d8fc8f243a0c",
+        "errors": []
+      },
+      {
+        "slug": "go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af",
+        "name": "Go Pilates",
+        "file": "output/mobile/yeni-50/go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/go-pilates-ankara-cukurambar-gokce-ozdil-cankaya-f1fbce88af/",
+        "captureTitle": "Çankaya Pilates | Go Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1681820,
+        "sha256": "ee3eef6d0dbd353f674b341b3456f6b1d3b74ecc488c44b8681b041daab27365",
+        "errors": []
+      },
+      {
+        "slug": "anka-pilates-golbasi-24ab6c987e",
+        "name": "Anka Pilates",
+        "file": "output/mobile/yeni-50/anka-pilates-golbasi-24ab6c987e.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/anka-pilates-golbasi-24ab6c987e/",
+        "captureTitle": "Gölbaşı Pilates | Anka Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1683023,
+        "sha256": "e3eb2b68f9ef4d6914767b7aa3e5d8b5c415a78a3dcea79594ea04d7eb64f1c6",
+        "errors": []
+      },
+      {
+        "slug": "marin-pilates-studio-cankaya-7ed66f4985",
+        "name": "Marin Pilates Studio",
+        "file": "output/mobile/yeni-50/marin-pilates-studio-cankaya-7ed66f4985.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/marin-pilates-studio-cankaya-7ed66f4985/",
+        "captureTitle": "Çankaya Pilates | Marin Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687909,
+        "sha256": "f0d0d9eea2dcf4f9bdae61341aabf1e20ca846d2b7306d610e25288a43901aaf",
+        "errors": []
+      },
+      {
+        "slug": "bambam-pilates-personal-training-yenimahalle-809a26f0b6",
+        "name": "BamBam Pilates & Personal Training",
+        "file": "output/mobile/yeni-50/bambam-pilates-personal-training-yenimahalle-809a26f0b6.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/bambam-pilates-personal-training-yenimahalle-809a26f0b6/",
+        "captureTitle": "Yenimahalle Pilates | BamBam Pilates & Personal Training Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1696132,
+        "sha256": "6a6747b865113659f78812dcde8a00f78c96a1aa9ec6895df3f0872b92535198",
+        "errors": []
+      },
+      {
+        "slug": "dk-pilates-studio-cankaya-4d7b75dea7",
+        "name": "DK Pilates Studio",
+        "file": "output/mobile/yeni-50/dk-pilates-studio-cankaya-4d7b75dea7.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/dk-pilates-studio-cankaya-4d7b75dea7/",
+        "captureTitle": "Çankaya Pilates | DK Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1684071,
+        "sha256": "111782d48d1864654fd147982ad1672b726b95fc10e80f0767a5c438fb989a4d",
+        "errors": []
+      },
+      {
+        "slug": "radiant-pilates-studio-etimesgut-a67f8b50d2",
+        "name": "Radiant Pilates Studio",
+        "file": "output/mobile/yeni-50/radiant-pilates-studio-etimesgut-a67f8b50d2.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/radiant-pilates-studio-etimesgut-a67f8b50d2/",
+        "captureTitle": "Etimesgut Pilates | Radiant Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1688556,
+        "sha256": "94dbaa8c1c2e342f4a7bf93bcfef69f277256ee3af17616aff08604d9a1521d7",
+        "errors": []
+      },
+      {
+        "slug": "arya-inci-gungor-cankaya-5f62ad9edb",
+        "name": "Arya İnci Güngör",
+        "file": "output/mobile/yeni-50/arya-inci-gungor-cankaya-5f62ad9edb.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/arya-inci-gungor-cankaya-5f62ad9edb/",
+        "captureTitle": "Çankaya Pilates | Arya İnci Güngör Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1699987,
+        "sha256": "e32fc23b18faa94e78cb9d6e79ef532efc339b9a0d6eaa3bf7a5abbde899badc",
+        "errors": []
+      },
+      {
+        "slug": "glow-up-pilates-studyosu-cankaya-3ef4f10c9b",
+        "name": "Glow Up Pilates Stüdyosu",
+        "file": "output/mobile/yeni-50/glow-up-pilates-studyosu-cankaya-3ef4f10c9b.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/glow-up-pilates-studyosu-cankaya-3ef4f10c9b/",
+        "captureTitle": "Çankaya Pilates | Glow Up Pilates Stüdyosu Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1692762,
+        "sha256": "6e7b7348f62db4a6475ccf799adc3c7b01d9c6af68f0a0be5809d583c11be2dd",
+        "errors": []
+      },
+      {
+        "slug": "studio-dream-cankaya-4043be331c",
+        "name": "Studio Dream",
+        "file": "output/mobile/yeni-50/studio-dream-cankaya-4043be331c.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/studio-dream-cankaya-4043be331c/",
+        "captureTitle": "Çankaya Pilates | Studio Dream Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687231,
+        "sha256": "a7306a03b0c6ce5a45570696ab44ba682f63ab2401d2d073406c5502e30ac77b",
+        "errors": []
+      },
+      {
+        "slug": "pilates-evreni-pursaklar-e6bef4f591",
+        "name": "Pilates Evreni",
+        "file": "output/mobile/yeni-50/pilates-evreni-pursaklar-e6bef4f591.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/pilates-evreni-pursaklar-e6bef4f591/",
+        "captureTitle": "Pursaklar Pilates | Pilates Evreni Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687356,
+        "sha256": "a52d29493f1f0bf81be47cd8c43518a50148911d86c7df0dfd0e1f4d0b0e5fdb",
+        "errors": []
+      },
+      {
+        "slug": "gold-pilates-cankaya-5d05ebe992",
+        "name": "Gold Pilates",
+        "file": "output/mobile/yeni-50/gold-pilates-cankaya-5d05ebe992.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/gold-pilates-cankaya-5d05ebe992/",
+        "captureTitle": "Çankaya Pilates | Gold Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1683854,
+        "sha256": "2e0a1b3be1d65d9e6b59c79c42414aa4d5c4f2866fdae512389769a40f516b5f",
+        "errors": []
+      },
+      {
+        "slug": "studio-formavita-cankaya-0e7aa99b16",
+        "name": "Studio Formavita",
+        "file": "output/mobile/yeni-50/studio-formavita-cankaya-0e7aa99b16.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/studio-formavita-cankaya-0e7aa99b16/",
+        "captureTitle": "Çankaya Pilates | Studio Formavita Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1699121,
+        "sha256": "f926f2ba0484ec1d0ffc32610120d073a310f79a609deee97f048404f023b3d7",
+        "errors": []
+      },
+      {
+        "slug": "philotes-pilates-studyo-cankaya-74380cbbfc",
+        "name": "Philotes Pilates Stüdyo",
+        "file": "output/mobile/yeni-50/philotes-pilates-studyo-cankaya-74380cbbfc.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/philotes-pilates-studyo-cankaya-74380cbbfc/",
+        "captureTitle": "Çankaya Pilates | Philotes Pilates Stüdyo Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1690658,
+        "sha256": "923f4871605f183582cbc161d3d71a6404bcbff112711ec54b5306cde7ea8d9b",
+        "errors": []
+      },
+      {
+        "slug": "studio-no-6-pilates-cankaya-53e41f9b40",
+        "name": "Studio No 6 Pilates",
+        "file": "output/mobile/yeni-50/studio-no-6-pilates-cankaya-53e41f9b40.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/studio-no-6-pilates-cankaya-53e41f9b40/",
+        "captureTitle": "Çankaya Pilates | Studio No 6 Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1691785,
+        "sha256": "87677043c054cbd8e40eb79db553cf511b5de22d8b033eaad2c1188d5d480dd3",
+        "errors": []
+      },
+      {
+        "slug": "the-body-pilates-cankaya-567d126f18",
+        "name": "The Body Pilates",
+        "file": "output/mobile/yeni-50/the-body-pilates-cankaya-567d126f18.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/the-body-pilates-cankaya-567d126f18/",
+        "captureTitle": "Çankaya Pilates | The Body Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687384,
+        "sha256": "d606d95e3aa3bde94b8f70b6f795a5af36b42b047544a376630658d4ebee2970",
+        "errors": []
+      },
+      {
+        "slug": "welline-pilates-studyo-yenimahalle-569f7c3c72",
+        "name": "Welline Pilates Stüdyo",
+        "file": "output/mobile/yeni-50/welline-pilates-studyo-yenimahalle-569f7c3c72.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/welline-pilates-studyo-yenimahalle-569f7c3c72/",
+        "captureTitle": "Yenimahalle Pilates | Welline Pilates Stüdyo Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1689469,
+        "sha256": "a3261649bb66617e0ea9c7f53f0b42fb6d5c8d15a1294f038051747420952ddc",
+        "errors": []
+      },
+      {
+        "slug": "the-one-lab-kecioren-2fa3a88a63",
+        "name": "The One Lab",
+        "file": "output/mobile/yeni-50/the-one-lab-kecioren-2fa3a88a63.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/the-one-lab-kecioren-2fa3a88a63/",
+        "captureTitle": "Keçiören Pilates | The One Lab Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1685395,
+        "sha256": "81818b19307647f99fbc165abbeef7774cf3b0589fb893acac8cac1d7b79f207",
+        "errors": []
+      },
+      {
+        "slug": "first-step-pilates-studio-kecioren-97c95ef307",
+        "name": "First Step Pilates Studio",
+        "file": "output/mobile/yeni-50/first-step-pilates-studio-kecioren-97c95ef307.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/first-step-pilates-studio-kecioren-97c95ef307/",
+        "captureTitle": "Keçiören Pilates | First Step Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1691417,
+        "sha256": "50b6e1a48da03dd44299c1e0d8c1b2ac6a64930f3c531121e027fbc8a9f6dbd4",
+        "errors": []
+      },
+      {
+        "slug": "alfa-pilates-studio-etimesgut-95869a2c9c",
+        "name": "Alfa Pilates Studio",
+        "file": "output/mobile/yeni-50/alfa-pilates-studio-etimesgut-95869a2c9c.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/alfa-pilates-studio-etimesgut-95869a2c9c/",
+        "captureTitle": "Etimesgut Pilates | Alfa Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1684063,
+        "sha256": "65d216848937f93daeb8947ea00d6129afbdb7664089971afbacd0cd505e7531",
+        "errors": []
+      },
+      {
+        "slug": "elya-pilates-studyo-kecioren-f7165341ff",
+        "name": "Elya Pilates & Stüdyo",
+        "file": "output/mobile/yeni-50/elya-pilates-studyo-kecioren-f7165341ff.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/elya-pilates-studyo-kecioren-f7165341ff/",
+        "captureTitle": "Keçiören Pilates | Elya Pilates & Stüdyo Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687269,
+        "sha256": "64a746d20fd3d02f3deccce0844a2e959928033dc91a52f4f873549729b64dbe",
+        "errors": []
+      },
+      {
+        "slug": "shine-pilates-etimesgut-73ce564799",
+        "name": "Shine Pilates",
+        "file": "output/mobile/yeni-50/shine-pilates-etimesgut-73ce564799.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/shine-pilates-etimesgut-73ce564799/",
+        "captureTitle": "Etimesgut Pilates | Shine Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1684273,
+        "sha256": "4871ef35ef7365a8e8996971923aae981708e5ce17794f3eb900e90caabb1d44",
+        "errors": []
+      },
+      {
+        "slug": "prive-pilates-studio-cankaya-3d7139e20c",
+        "name": "Privé Pilates Studio",
+        "file": "output/mobile/yeni-50/prive-pilates-studio-cankaya-3d7139e20c.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/prive-pilates-studio-cankaya-3d7139e20c/",
+        "captureTitle": "Çankaya Pilates | Privé Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687449,
+        "sha256": "7d2dfdcfd9efab227318016929ce717076ba221dd06aa6635d33816d0f10c1f5",
+        "errors": []
+      },
+      {
+        "slug": "tunali-pilates-cankaya-e2f3f32884",
+        "name": "Tunalı Pilates",
+        "file": "output/mobile/yeni-50/tunali-pilates-cankaya-e2f3f32884.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/tunali-pilates-cankaya-e2f3f32884/",
+        "captureTitle": "Çankaya Pilates | Tunalı Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1685405,
+        "sha256": "061467962391306d40ddf867ed1cf0104e8951da23d9b4b53d49bbc63b06b6d1",
+        "errors": []
+      },
+      {
+        "slug": "enjoy-pilates-cankaya-f451443764",
+        "name": "Enjoy Pilates",
+        "file": "output/mobile/yeni-50/enjoy-pilates-cankaya-f451443764.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/enjoy-pilates-cankaya-f451443764/",
+        "captureTitle": "Çankaya Pilates | Enjoy Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1684519,
+        "sha256": "2d50b61063d90e91608ce3709abe6224e6e4330be7b5a183096d4b30d97b8303",
+        "errors": []
+      },
+      {
+        "slug": "natura-pilates-studio-cankaya-07f0f4ad10",
+        "name": "Natura Pilates Studio",
+        "file": "output/mobile/yeni-50/natura-pilates-studio-cankaya-07f0f4ad10.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/natura-pilates-studio-cankaya-07f0f4ad10/",
+        "captureTitle": "Çankaya Pilates | Natura Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687877,
+        "sha256": "367ebb21ab09513be1e412f0f99008717ca609fa302aa8bef742a72ac3308d34",
+        "errors": []
+      },
+      {
+        "slug": "bene-vita-pilates-studio-cankaya-238aea70ae",
+        "name": "Bene Vita Pilates Studio",
+        "file": "output/mobile/yeni-50/bene-vita-pilates-studio-cankaya-238aea70ae.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/bene-vita-pilates-studio-cankaya-238aea70ae/",
+        "captureTitle": "Çankaya Pilates | Bene Vita Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1691164,
+        "sha256": "5aa427f3ffd3bc86cd331881e49cf11e187e36db16dee146a3736f36f2f28d24",
+        "errors": []
+      },
+      {
+        "slug": "esra-kaya-pilates-yenimahalle-c8dd915762",
+        "name": "Esra Kaya Pilates",
+        "file": "output/mobile/yeni-50/esra-kaya-pilates-yenimahalle-c8dd915762.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/esra-kaya-pilates-yenimahalle-c8dd915762/",
+        "captureTitle": "Yenimahalle Pilates | Esra Kaya Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1690306,
+        "sha256": "62368d3b8246b0cfe527f8117e6f498fa326f792489950e3e1b8bc85a9a41046",
+        "errors": []
+      },
+      {
+        "slug": "la-fortuna-pilates-studio-etimesgut-94bb691edb",
+        "name": "La Fortuna Pilates Studio",
+        "file": "output/mobile/yeni-50/la-fortuna-pilates-studio-etimesgut-94bb691edb.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/la-fortuna-pilates-studio-etimesgut-94bb691edb/",
+        "captureTitle": "Etimesgut Pilates | La Fortuna Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1690576,
+        "sha256": "397b666f44947dd3607a1b2ffa6e4d43e99edd8b79dcd41e93bfc5bcdc9faa9b",
+        "errors": []
+      },
+      {
+        "slug": "fobs-pilates-studio-cankaya-dc3e3b7821",
+        "name": "FOBS Pilates Studio",
+        "file": "output/mobile/yeni-50/fobs-pilates-studio-cankaya-dc3e3b7821.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/fobs-pilates-studio-cankaya-dc3e3b7821/",
+        "captureTitle": "Çankaya Pilates | FOBS Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1688731,
+        "sha256": "3c82239eb4990647168fe4ceee4aa33fde2c7de4e7a527f424e9cb4b0925ada0",
+        "errors": []
+      },
+      {
+        "slug": "fiore-pilates-studio-cankaya-fad16589ff",
+        "name": "Fiore Pilates Studio",
+        "file": "output/mobile/yeni-50/fiore-pilates-studio-cankaya-fad16589ff.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/fiore-pilates-studio-cankaya-fad16589ff/",
+        "captureTitle": "Çankaya Pilates | Fiore Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687058,
+        "sha256": "c9882311139f3aa5e23e9fa02668c3d89cff9d62e78dbe40f80f91cb52f603ec",
+        "errors": []
+      },
+      {
+        "slug": "astra-pilates-eryaman-etimesgut-45f0ca8b85",
+        "name": "Astra Pilates",
+        "file": "output/mobile/yeni-50/astra-pilates-eryaman-etimesgut-45f0ca8b85.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/astra-pilates-eryaman-etimesgut-45f0ca8b85/",
+        "captureTitle": "Etimesgut Pilates | Astra Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1684332,
+        "sha256": "f27316707dd6749c90f2ef72fad1557a8987ceb438c0592da6caa0816b4814ec",
+        "errors": []
+      },
+      {
+        "slug": "erya-pilates-reformer-etimesgut-45a5f146ca",
+        "name": "Erya Pilates Reformer",
+        "file": "output/mobile/yeni-50/erya-pilates-reformer-etimesgut-45a5f146ca.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/erya-pilates-reformer-etimesgut-45a5f146ca/",
+        "captureTitle": "Etimesgut Pilates | Erya Pilates Reformer Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687371,
+        "sha256": "3e4673b5a4875d96b3a13f68ccf54b56a278c54a42661eb21a6ceb5e5021ec8e",
+        "errors": []
+      },
+      {
+        "slug": "nilayspilatesstudio-cankaya-210b87ae66",
+        "name": "Nilay’s Pilates Studio",
+        "file": "output/mobile/yeni-50/nilayspilatesstudio-cankaya-210b87ae66.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/nilayspilatesstudio-cankaya-210b87ae66/",
+        "captureTitle": "Çankaya Pilates | Nilay’s Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1689046,
+        "sha256": "f8532bba723a0ab6f8451c8366ace90b9d6877766db3b92d1a1cddfe05ea2ac8",
+        "errors": []
+      },
+      {
+        "slug": "art-fit-altindag-fdeb248eb8",
+        "name": "Art Fit",
+        "file": "output/mobile/yeni-50/art-fit-altindag-fdeb248eb8.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/art-fit-altindag-fdeb248eb8/",
+        "captureTitle": "Altındağ Pilates | Art Fit Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1679812,
+        "sha256": "1b5dc1d296e90e4c7ab89250d2d0aa488cc3d718be389461d3ce13407c630ca3",
+        "errors": []
+      },
+      {
+        "slug": "cansu-ulker-pilates-studio-golbasi-4110e94571",
+        "name": "Cansu Ülker Pilates Studio",
+        "file": "output/mobile/yeni-50/cansu-ulker-pilates-studio-golbasi-4110e94571.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/cansu-ulker-pilates-studio-golbasi-4110e94571/",
+        "captureTitle": "Gölbaşı Pilates | Cansu Ülker Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1695201,
+        "sha256": "c4e93593c57f73a6ac6d2cae8adeb10cc31dbf7c39b7cf7a94e840e9441bd2e6",
+        "errors": []
+      },
+      {
+        "slug": "irem-dursun-pilates-studio-altindag-78e52bd819",
+        "name": "İrem Dursun Pilates Studio",
+        "file": "output/mobile/yeni-50/irem-dursun-pilates-studio-altindag-78e52bd819.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/irem-dursun-pilates-studio-altindag-78e52bd819/",
+        "captureTitle": "Altındağ Pilates | İrem Dursun Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1691503,
+        "sha256": "6a5defd70de3dd9765e178b3e81d94d6e2185ae102e3df3357d0f27f8d32d3f3",
+        "errors": []
+      },
+      {
+        "slug": "soo-pilates-studio-cankaya-8c15e1d28d",
+        "name": "Soo Pilates Studio",
+        "file": "output/mobile/yeni-50/soo-pilates-studio-cankaya-8c15e1d28d.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/soo-pilates-studio-cankaya-8c15e1d28d/",
+        "captureTitle": "Çankaya Pilates | Soo Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1687525,
+        "sha256": "a5e75ef51ca84cddcc6db878811a9cd29f46630bd7d431d41bffefa857b23433",
+        "errors": []
+      },
+      {
+        "slug": "nora-pilates-cankaya-33d2a4ecca",
+        "name": "Nora Pilates",
+        "file": "output/mobile/yeni-50/nora-pilates-cankaya-33d2a4ecca.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/nora-pilates-cankaya-33d2a4ecca/",
+        "captureTitle": "Çankaya Pilates | Nora Pilates Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1684527,
+        "sha256": "f131ffd089ab45184220da60a8c81930d4d15751c4c4c39175dbc56b19c2b4c8",
+        "errors": []
+      },
+      {
+        "slug": "moi-pilates-studio-cankaya-8096b3ed88",
+        "name": "Moi Pilates Studio",
+        "file": "output/mobile/yeni-50/moi-pilates-studio-cankaya-8096b3ed88.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/moi-pilates-studio-cankaya-8096b3ed88/",
+        "captureTitle": "Çankaya Pilates | Moi Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1686011,
+        "sha256": "3931e09b39e506199b5e9706e72058d2b85e95b68c219217fe1f9a9dcc45e313",
+        "errors": []
+      },
+      {
+        "slug": "selen-yildiz-pilates-studio-kecioren-c85442c0f8",
+        "name": "Selen Yıldız Pilates Studio",
+        "file": "output/mobile/yeni-50/selen-yildiz-pilates-studio-kecioren-c85442c0f8.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/selen-yildiz-pilates-studio-kecioren-c85442c0f8/",
+        "captureTitle": "Keçiören Pilates | Selen Yıldız Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1692619,
+        "sha256": "0e395c50eef953b3f1314f1e748bba19180fefad14892e7255b1da39ddbc1a86",
+        "errors": []
+      },
+      {
+        "slug": "touchetrainer-pilates-studio-cankaya-cc9475f0d7",
+        "name": "ToucheTrainer Pilates Studio",
+        "file": "output/mobile/yeni-50/touchetrainer-pilates-studio-cankaya-cc9475f0d7.png",
+        "captureUrl": "https://demo.agensstudio.com/pilates/touchetrainer-pilates-studio-cankaya-cc9475f0d7/",
+        "captureTitle": "Çankaya Pilates | ToucheTrainer Pilates Studio Ankara",
+        "width": 1170,
+        "height": 2532,
+        "bytes": 1694331,
+        "sha256": "ab39366c26f391c5196af79db23f74c350e37ce0a4b5378723b33f16a7e4a27e",
+        "errors": []
+      }
+    ]
+  },
+  "sheet": {
+    "result": "GO",
+    "businessCellsChanged": 249,
+    "addressContentChanges": 30,
+    "addressTrimChanges": 19,
+    "sourceVerificationNotes": 50,
+    "demoCells": 100,
+    "mobileReadinessNotes": 50,
+    "summaryChangedCells": [
+      "B9"
+    ],
+    "summaryPublishedBefore": 60,
+    "summaryPublishedAfter": 110,
+    "formulasPreserved": 16,
+    "allOtherSourceAndSalesCellsPreserved": true
+  },
+  "finalSource": {
+    "result": "PASS",
+    "records": 690,
+    "normalizedPublicDifferences": 0,
+    "new50PublishedUnsent": 50,
+    "sourceSnapshotSha256": "41c5af7f12a192fba49b8e77751d3122dc0995d2f999132b5b5d578512a30ed0",
+    "manifestCount": 110
+  },
+  "deployId": "6b1d845e4d79f5a64ccd777a",
+  "messagesSent": 0,
+  "sendAuthorizedNow": false
+}
