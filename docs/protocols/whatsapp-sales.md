@@ -18,6 +18,12 @@ Kullanıcıya tek takip değerlendirmesi hatırlatması **18 Aralık 2026 saat 1
 - Spam, geçici engel veya bekleme uyarısında tüm yeni satış gönderimlerini durdur; platformun gösterdiği süre dolmadan deneme yapma. 11 Aralık için kullanıcı **24 saat** kısıt bildirdi; başlangıç/bitiş saati doğrulanmadığı için kesin açılış saati uydurma. Takvim gününün değişmesi kısıtı sona erdirmez. Erişim normale dönüp kullanıcı devam dediğinde kalan liste ve günlük kota yeniden kontrol edilir; otomatik gönderim veya tekrar denemesi kurulmaz.
 - Her gönderimde mevcut alıcı/OG ve gönderim sonrası kontrol kapıları korunur. Günlük kotanın altında olmak, hesabın kısıtsız olduğunu veya gönderim güvenliğini kanıtlamaz.
 
+## Mesajlar arasında bekleme
+
+- **12 Aralık 2026 kullanıcı tercihi:** Onaylanmış bir satış listesinde ardışık iki gönderim arasında **en az 10 dakika** bırak. Önceki gerçek gönderim zamanından 10 dakika dolmuş ve o işletmenin gönderim sonrası kontrolleri ile tablo kaydı bitmiş olmalıdır; sonraki mesaj ancak iki koşul da sağlanınca gönderilebilir. Kontroller 10 dakikadan uzun sürerse beklemeyi telafi etmek için mesajları sıkıştırma.
+- Yirmi gönderimde ilk ve son mesaj arasında 19 aralık vardır: **en az 190 dakika (3 saat 10 dakika)**; kontroller veya kesintiler toplam süreyi uzatabilir. Kullanıcıya toplu gönderim talebinin bu süreye yayılacağını açıkla. Günlük 28 gönderim tavanı ve her gönderim sonrası kontrol aynen korunur.
+- Bu süre kullanıcının çalışma temposudur; WhatsApp tarafından onaylı güvenli aralık anlamına gelmez. Alıcının iletişim izni ve hesabın kısıtsız olduğu doğrulanmadan süre dolmuş diye gönderime başlanmaz. Kısıt/uyarıda liste bekler. Bu tercih tek başına yeni gönderim talimatı, zamanlanmış görev veya otomatik yeniden deneme oluşturmaz.
+
 ## Demo hazırlama ve yayın yetkisi
 
 - **11 Aralık 2026 kalıcı kullanıcı tercihi:** İşletme demosu için “hazırla” talimatı; uygun işletmeleri seçme, demo ve OG görselini üretme, mevcut demo altyapısına entegre ederek canlıya alma, HTTPS bağlantılarını doğrulama ve ana tablonun ilgili demo alanlarını güncellemeyi kapsar. Yerel hazırlıktan sonra ayrıca yayın onayı isteme; işi doğrulanmış, paylaşılabilir canlı bağlantılarla tamamla.
