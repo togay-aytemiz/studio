@@ -44,6 +44,12 @@ Kaynaklar: [Meta izin kuralı](https://developers.facebook.com/documentation/bus
 - Kullanıcı açıkça “yalnız yerelde”, “yayınlama” veya benzeri bir sınır koyarsa o talimatta kal. Bu tercih mevcut demo altyapısındaki işletme önizlemeleri içindir; yeni altyapı/ücretli hizmet kurma veya müşteri sitesini kendi alan adına taşıma yetkisi sağlamaz. Ana siteyi, önceki demoları ve işletme verisi izolasyonunu koru; noindex, OG ve iletişim kontrollerini sürdür. Yayın başarısızsa kaydı Yayında yapma; gerçek durumu ve engeli bildir.
 - “Şimdilik mesaj gönderme” demo hazırlığını ve yayınını durdurmaz. İlk mesaj, takip mesajı, PDF veya başka müşteri iletişimi için kullanıcının ayrıca açık gönderim talimatını bekle. Yayın, `Gönderim durumu`, `Son gönderim tarihi`, `Son yanıt` veya 7/30 günlük T0 başlangıcı oluşturmaz.
 
+## İlk temas görselinde şablon kontrolü
+
+Kullanıcı testi dahil her görsel seçiminde [kilitli şablon kuralını](../../sites/local-demos/README.md#locked-template) uygula. Aynı Kimlik ve Slug için güncel canlı mobil açılışı ve gönderilecek PNG’yi karşılaştır. Tema çubuğunu, 05 amblemiyle işletme adını, fotoğraf üzerindeki başlık ve ana eylemi, alttaki iletişim çubuğunu ve doğru telefon hedeflerini birlikte doğrula. Yalnızca dosya adı ve işletme adının eşleşmesi yeterli olmaz.
+
+Şablon farklıysa gönderimi durdur. Ekran görüntüsü eskimişse canlı sayfayı doğruladıktan sonra yenile. Ayrı gönderim yetkisi olmadan test veya işletme mesajı gönderme.
+
 ## Kullanıcının test numarası
 
 - Kullanıcının kendi numarası: `0507 469 96 92`, uluslararası `+90 507 469 96 92`, WhatsApp hedefi `905074699692`. Kullanıcı bunun test alıcısı olarak protokole kaydedilmesini açıkça istedi. Agens'in müşteriye gösterilen işletme numarasıyla karıştırma.
