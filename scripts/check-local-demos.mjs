@@ -6,11 +6,16 @@ import https from 'node:https';
 import handler from '../netlify/edge-functions/inject-canonical.ts';
 import manifest from '../sites/local-demos/manifest.json' with { type: 'json' };
 import { SITE_URL } from '../shared/site.mjs';
+import { checkPage, checkPayload, demoRoutes } from './import-local-demos.mjs';
 
+const routes = demoRoutes(manifest.studios);
+checkPayload(routes, manifest.files);
+const byPath = new Map(manifest.files.map(file => [file.path, file]));
 const origin = manifest.origin;
+assert.equal(origin, 'https://demo.agensstudio.com');
 const host = new URL(origin).hostname;
 const root = new URL('../public/_sites/local-demos/', import.meta.url);
-const mime = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', xml: 'application/xml', txt: 'text/plain', svg: 'image/svg+xml', avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg' };
+const mime = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', xml: 'application/xml', txt: 'text/plain', svg: 'image/svg+xml', avif: 'image/avif', webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', ttf: 'font/ttf' };
 const agencyHTML = '<html lang="en"><head><link rel="canonical" href="https://www.agensstudio.com/"/></head><body>Agency / TryOn / Validate</body></html>';
 let staticReads = 0;
 async function invoke(url, method = 'GET') {
@@ -44,23 +49,19 @@ try {
     assert.equal(response.headers.get('x-robots-tag'), 'noindex, nofollow', file.path);
     assert.deepEqual(Buffer.from(await response.arrayBuffer()), payload, file.path);
   }
-  for (const { slug } of manifest.studios) {
-    const response = await invoke(`${origin}/pilates/${slug}/`);
-    const html = await response.text();
+  for (const demo of routes) {
+    const { route } = demo;
+    const url = `${origin}${route}`;
+    const response = await invoke(`${url}/`);
     assert.equal(response.status, 200);
-    assert.ok(html.includes(`content="${origin}/pilates/${slug}/"`));
-    const ogImage = html.match(/<meta\s+property="og:image"\s+content="([^"]+)"/)?.[1];
-    assert.ok(ogImage, `${slug}: OG image metadata`);
-    const image = new URL(ogImage);
-    assert.equal(image.origin, origin);
-    assert.ok(image.pathname.startsWith(`/pilates/${slug}/brand/pilates/og-`));
-    assert.ok(image.pathname.endsWith('.jpg'));
-    assert.ok(manifest.files.some(({ path }) => path === image.pathname), `${slug}: OG image exported`);
-    assert.ok(html.includes(`<meta name="twitter:image" content="${ogImage}"`));
-    assert.ok(!html.includes('canonical" href="https://www.agensstudio.com'));
-    const redirect = await invoke(`${origin}/pilates/${slug}?from=test`);
+    assert.equal(response.headers.get('x-robots-tag'), 'noindex, nofollow');
+    checkPage(demo, await response.text(), byPath);
+    const kvkk = await invoke(`${url}/kvkk.html`);
+    assert.equal(kvkk.status, 200, route);
+    assert.match(await kvkk.text(), /name="robots" content="noindex/);
+    const redirect = await invoke(`${url}?from=test`);
     assert.equal(redirect.status, 308);
-    assert.equal(redirect.headers.get('location'), `${origin}/pilates/${slug}/?from=test`);
+    assert.equal(redirect.headers.get('location'), `${url}/?from=test`);
   }
   for (const pathname of ['/validate', '/en/validate', '/missing', '/assets/missing.js', '/_sites/local-demos/missing']) assert.equal((await invoke(`${origin}${pathname}`)).status, 404, pathname);
   const readsBeforeLanding = staticReads;
@@ -81,15 +82,17 @@ try {
     assert.match(await (await invoke(`https://${other}/en/validate`)).text(), /Agency \/ TryOn \/ Validate/);
     assert.equal(staticReads, before, other);
   }
-  const slug = manifest.studios[0].slug;
-  globalThis.fetch = async () => new Response(`<meta name="robots" content="noindex"><a href="/_sites/local-demos/pilates/${slug}/kvkk">KVKK</a><a href="/_sites/local-demos/pilates/${slug}/">Back</a>`, { headers: { 'Content-Type': 'text/html' } });
-  const pretty = await (await invoke(`${origin}/pilates/${slug}/`)).text();
-  assert.ok(pretty.includes(`href="/pilates/${slug}/kvkk.html"`));
-  assert.ok(pretty.includes(`href="/pilates/${slug}/"`));
-  globalThis.fetch = async () => new Response('missing', { status: 404 });
-  assert.equal((await invoke(`${origin}/pilates/${slug}/`)).status, 503);
-  globalThis.fetch = async () => new Response(agencyHTML, { headers: { 'Content-Type': 'text/html' } });
-  assert.equal((await invoke(`${origin}/pilates/${slug}/`)).status, 503, 'agency SPA fallback is not a valid demo');
+  // Exercise URL rewriting and the missing-output fallback once per active section.
+  for (const { route } of new Map(routes.map(demo => [demo.section, demo])).values()) {
+    globalThis.fetch = async () => new Response(`<meta name="robots" content="noindex"><a href="/_sites/local-demos${route}/kvkk">KVKK</a><a href="/_sites/local-demos${route}/">Back</a>`, { headers: { 'Content-Type': 'text/html' } });
+    const pretty = await (await invoke(`${origin}${route}/`)).text();
+    assert.ok(pretty.includes(`href="${route}/kvkk.html"`));
+    assert.ok(pretty.includes(`href="${route}/"`));
+    globalThis.fetch = async () => new Response('missing', { status: 404 });
+    assert.equal((await invoke(`${origin}${route}/`)).status, 503);
+    globalThis.fetch = async () => new Response(agencyHTML, { headers: { 'Content-Type': 'text/html' } });
+    assert.equal((await invoke(`${origin}${route}/`)).status, 503, 'agency SPA fallback is not a valid demo');
+  }
   const script = manifest.files.find(({ path }) => path.endsWith('.js')).path;
   assert.equal((await invoke(`${origin}${script}`)).status, 503, 'agency HTML is not a valid JS asset');
   console.log(`PASS: ${manifest.studios.length} demos, ${manifest.files.length} hashes, public metadata, noindex, host isolation, 404/405/HEAD, Pretty URLs and missing-output503.`);
@@ -116,7 +119,7 @@ if (process.argv[2]) {
       assert.equal(response.body.byteLength, 0);
     }
   }
-  for (const pathname of manifest.studios.flatMap(({ slug }) => [`/pilates/${slug}/`, `/pilates/${slug}/kvkk.html`])) {
+  for (const pathname of routes.flatMap(({ route }) => [`${route}/`, `${route}/kvkk.html`])) {
     const response = await request(pathname);
     assert.equal(response.status, 200, pathname);
     assert.match(response.headers['x-robots-tag'], /noindex/);

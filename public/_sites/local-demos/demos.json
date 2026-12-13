@@ -1,5 +1,5 @@
 {
-  "title": "Agens Local · 217 Pilates demosu",
+  "title": "Agens Local · 328 işletme demosu",
   "base": "/",
   "origin": "https://demo.agensstudio.com",
   "studios": [
@@ -1304,6 +1304,783 @@
       "name": "Studio Fée Pilates",
       "district": "Çankaya",
       "city": "Ankara"
+    },
+    {
+      "slug": "fitclub-plus-fitness-gym-kick-boks-reformer-fonksiyonel-antrenan-etimesg-1c14f02def",
+      "name": "Fit Club Plus Fitness Gym",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "bambam-fitness-reformer-yenimahalle-a8b56acd28",
+      "name": "BamBam Fitness & Reformer",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "dila-yener-studio-yoga-mindfulness-sefkat-meditasyon-nefes-duygu-ayurved-82e2319396",
+      "name": "Dila Yener Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "pump-station-gym-pilates-gop-ankara-cankaya-ffad3f6d3c",
+      "name": "Pump Station Gym Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "karma-sports-center-kecioren-1829983092",
+      "name": "Karma Sports Center Çiçekli",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-hatice-salih-kilic-saglik-meslek-hizmet-birimi-etimesgut-ff06f538d8",
+      "name": "Fizyoterapist Hatice & Salih Kılıç",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyorenn-klinik-pilates-fizyoterapi-danismanlik-merkezi-fizyoren-cankay-1415b3ab42",
+      "name": "FizyoRenn Klinik Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fzt-rumeysa-verep-beydilli-pursaklar-663d0f7dd6",
+      "name": "Fzt. Rümeysa Verep Beydilli",
+      "district": "Pursaklar",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "holly-life-pilates-etimesgut-598ff19c30",
+      "name": "Holly Life Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "onset-pilates-anittepe-cankaya-4028ce0c2f",
+      "name": "Onset Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "dosha-pilates-kecioren-e9e22a8dd1",
+      "name": "Dosha Pilates",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "ebruli-pilates-studio-cankaya-5efc38246c",
+      "name": "Ebruli Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "sila-yilmaz-pilates-studio-emek-cankaya-5580667b0a",
+      "name": "Sıla Yılmaz Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "karma-sports-center-ovacik-kecioren-56d7ec2381",
+      "name": "Karma Sports Center Ovacık",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyolem-pilates-studio-kecioren-ed076cd43b",
+      "name": "Fizyolem Pilates Studio",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "yagmur-pilates-studyo-ovacik-kecioren-af0e2d068c",
+      "name": "Yağmur Pilates Stüdyo",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "trend-pro-terapi-reformer-pilates-yenikent-sube-sincan-228cf91113",
+      "name": "Trend Pro Terapi Reformer Pilates",
+      "district": "Sincan",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "skosteo-cayyolu-pilates-studio-cankaya-273beba80e",
+      "name": "Skosteo Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "so-chill-pilates-studio-yenimahalle-1ed49423f2",
+      "name": "So Chill Pilates Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "reactive-personal-training-pilates-studio-cankaya-474c4a814c",
+      "name": "Reactive Personal Training & Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-ozge-nur-yavas-klinik-pilates-yenimahalle-7dc441379c",
+      "name": "Fizyoterapist Özge Nur Yavaş",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-sultan-cam-yenimahalle-4d76b2e861",
+      "name": "Fizyoterapist Sultan Çam",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoactive-reformer-pilates-hamile-pilatesi-klinik-pilates-etimesgut-0b82e732e2",
+      "name": "FizyoActive Reformer Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "via-fizyo-ankara-etimesgut-hamile-pilatesi-reformer-pilates-fizyoterapis-43cd3911e4",
+      "name": "Via Fizyo",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "polatli-fizyoterapist-sude-yucel-polatli-reformer-pilates-polatli-fdb5dfa8fc",
+      "name": "Fizyoterapist Sude Yücel",
+      "district": "Polatlı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "leran-pilates-air-yoga-studio-cankaya-f2264c58ac",
+      "name": "Leran Pilates & Air Yoga Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "polatli-fizyoterapist-selinay-durak-erin-klinik-reformer-pilates-polatli-9570cc291e",
+      "name": "Fizyoterapist Selinay Durak Erin",
+      "district": "Polatlı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "therapi-pilates-cankaya-fdf276cff8",
+      "name": "TheraPi Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "helya-yoga-studyosu-cankaya-6462179ea7",
+      "name": "Helya Yoga Stüdyosu",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoflex-pilates-studio-yenimahalle-f3a59c6c59",
+      "name": "Fizyoflex Pilates Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fittown-yenimahalle-b43d9009b3",
+      "name": "FitTown",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "yuksel-baydar-pilates-salonu-kecioren-af627e087a",
+      "name": "Yüksel Baydar Pilates Salonu",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "diwa-pilates-cebeci-cankaya-589f1c493f",
+      "name": "Diwa Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoreformer-pilates-studyosu-yenimahalle-1d76e28519",
+      "name": "FizyoReformer Pilates Stüdyosu",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyohit-beytepe-nursel-yapi-cankaya-56b68865ac",
+      "name": "FizyoHit",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "valens-terapi-manuel-terapi-pilates-cankaya-9bfbf564bd",
+      "name": "Valens Terapi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "letsfit-mustafa-kemal-the-royal-athletic-house-cankaya-318ff7e7d4",
+      "name": "Letsfit The Royal Athletic House",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-hilal-sahin-dokgoz-klinik-pursaklar-8e033e9d1e",
+      "name": "Fizyoterapist Hilal Şahin Dokgöz",
+      "district": "Pursaklar",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "gladiator-gym-cankaya-81174f9f8c",
+      "name": "Gladiator Gym",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "best-flow-pilates-kecioren-742e01322d",
+      "name": "Best Flow Pilates",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "art-of-physiotherapy-umitkoy-manuel-skolyoz-terapi-ve-reformer-klinik-ge-acc0e47613",
+      "name": "Art of PhysioTherapy",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyobee-pilates-studyosu-etimesgut-977a871c1d",
+      "name": "Fizyobee Pilates Stüdyosu",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "gymard-pilates-spor-salonu-fitness-personal-training-cankaya-0ce52cff61",
+      "name": "Gymard Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "prana-nefes-ve-yoga-merkezi-cankaya-d9a5ef80bb",
+      "name": "Prana Nefes ve Yoga Merkezi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "misss-pilates-studio-yenimahalle-30f13cffed",
+      "name": "Misss Pilates Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "onset-pilates-cevreli-altindag-a7305ca73e",
+      "name": "Onset Pilates",
+      "district": "Altındağ",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "paze-pilates-cankaya-0d4b44ddfa",
+      "name": "PaZe Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "moona-pilates-ems-fitness-cankaya-70f4723942",
+      "name": "Moon’A Pilates EMS & Fitness",
+      "district": "Gölbaşı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyobluhosdere-cankaya-e172a4237e",
+      "name": "FizyoBlu",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "dora-dans-akademisi-cankaya-f87bb65348",
+      "name": "Dora Dans Akademisi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "hk-pilates-yenimahalle-yenimahalle-72a5c509dc",
+      "name": "HK Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyopark-ankara-cankaya-893defcc75",
+      "name": "FizyoPark",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fang-sport-social-club-yenimahalle-e95079013d",
+      "name": "Fang Sport & Social Club",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "cenk-fight-spor-kulubu-polatli-70dfd4b893",
+      "name": "Cenk Fight Spor Kulübü",
+      "district": "Polatlı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "senay-aydin-pilates-studio-golbasi-b368a11b0a",
+      "name": "Şenay Aydın Pilates Studio",
+      "district": "Gölbaşı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizlates-fizyoterapi-ve-pilates-merkezi-yenimahalle-7b1132eb33",
+      "name": "Fizlates Fizyoterapi ve Pilates Merkezi",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "lion-fit-club-cankaya-1acc2e54a9",
+      "name": "Lion Fit Club",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "harmony-fizyoterapi-ve-klinik-pilates-etimesgut-76ddc0513c",
+      "name": "Harmony Fizyoterapi ve Klinik Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "enfizyo-pilates-studio-kecioren-9eab980600",
+      "name": "ENFizyo Pilates Studio",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-gizem-uyar-reformer-pilates-cankaya-ad125e8f23",
+      "name": "Fizyoterapist Gizem Uyar",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "lav-fitness-yenimahalle-fcc4f5daac",
+      "name": "Lav Fitness",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "dilan-kara-pilates-yenimahalle-0117ca7f97",
+      "name": "Dilan Kara Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-selen-kaman-fizyoterapi-pilates-cankaya-fc5c80db5f",
+      "name": "Fizyoterapist Selen Kaman",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "uzman-fizyoterapist-firuze-aygun-evde-fizik-tedavi-pilates-cankaya-2055f765b4",
+      "name": "Uzman Fizyoterapist Firuze Aygün",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyo-dynamic-pilates-studyo-etimesgut-fbcbb73a50",
+      "name": "Fizyo Dynamic Pilates Stüdyo",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fzt-acelya-gunduz-fizyoterapi-klinik-pilates-ozel-saglik-meslek-hizmet-b-cf615854ab",
+      "name": "Fzt. Açelya Gündüz",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "bloom-pilates-studio-cankaya-72abc62e5f",
+      "name": "Bloom Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "yogahara-ankara-yenimahalle-9c1efa4299",
+      "name": "YogaHara",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "talents-cimnastik-yoga-ve-pilates-cankaya-f2f3c1fda6",
+      "name": "Talents Cimnastik Yoga ve Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "soft-pilates-studio-cankaya-7d3ffff32f",
+      "name": "Soft Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyo-flexart-cankaya-38fd487078",
+      "name": "Fizyo Flexart",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "gymon-personal-training-pilates-studio-cankaya-e5b6b411da",
+      "name": "GymON Personal Training & Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "c-a-clinic-ankara-pilates-cankaya-47986327c9",
+      "name": "C.A Clinic Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "uzman-fizyoterapist-nur-barlas-yalcin-fizyoterapi-pilates-etimesgut-8d6fbb28f2",
+      "name": "Uzman Fizyoterapist Nur Barlas Yalçın",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "gulcin-ince-cimnastik-akademi-golbasi-15201da24d",
+      "name": "Gülçin İnce Cimnastik Akademi",
+      "district": "Gölbaşı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "west-fizyoterapi-pilates-cankaya-b75281aeda",
+      "name": "West Fizyoterapi Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "power-house-pilates-etimesgut-411d793e07",
+      "name": "Power House Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "pow-gym-personal-training-studio-cankaya-176f1040c7",
+      "name": "Pow Gym Personal Training Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyolady-pilates-incek-golbasi-fcd2aa0397",
+      "name": "Fizyolady Pilates",
+      "district": "Gölbaşı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "burcin-yoga-pilates-cankaya-4c0ef77921",
+      "name": "Burçin Yoga & Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "velocity-pilates-cycling-more-cankaya-9e2d11d59f",
+      "name": "Velocity Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-mehmet-ali-kus-egzersiz-fizyoterapi-cankaya-3d358623f5",
+      "name": "Fizyoterapist Mehmet Ali Kuş",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "uzman-fizyoterapist-miray-bardakci-pilates-saglikli-yasam-cankaya-e248c7cf51",
+      "name": "Uzman Fizyoterapist Miray Bardakçı",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "sincan-fitbody-pilates-studio-gym-sincan-f344e388cf",
+      "name": "Fit Body Pilates Studio Gym",
+      "district": "Sincan",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "new-moon-pilates-studyosu-kecioren-5686c5d1de",
+      "name": "New Moon Pilates Stüdyosu",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "rset-athletic-cankaya-14e29f8413",
+      "name": "Rset Athletic",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "dogu-yoga-yenimahalle-ea1a537f21",
+      "name": "Doğu Yoga",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "tgc-fit-studio-umitkoy-cankaya-56701f16b0",
+      "name": "TGC Fit Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "cagdas-pilates-studio-altindag-470e30d966",
+      "name": "Çağdaş Pilates Studio",
+      "district": "Altındağ",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fi-yoga-studio-polatli-20a336bb68",
+      "name": "Fi Yoga Studio",
+      "district": "Polatlı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "golbasi-spor-merkezi-boks-pilates-cimnastik-golbasi-d1e599d2c4",
+      "name": "Gölbaşı Spor Merkezi",
+      "district": "Gölbaşı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyogizem-pilates-studio-etimesgut-d6edd04b68",
+      "name": "FizyoGizem Pilates Studio",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fitology-personal-training-pilates-cankaya-92d931dd2f",
+      "name": "Fitology Personal Training Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-fatma-guler-ozturk-polatli-f014c7ca9f",
+      "name": "Fizyoterapist Fatma Güler Öztürk",
+      "district": "Polatlı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "pure-and-flow-pursaklar-9405ebe334",
+      "name": "Pure and Flow",
+      "district": "Pursaklar",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "br-reformer-pilates-mamak-2e23bb5a24",
+      "name": "BR Reformer Pilates",
+      "district": "Mamak",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "yogaaliaankara-cankaya-155056b5ba",
+      "name": "Yoga Alia",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "yasamkent-fizyo-pilates-cankaya-e294369705",
+      "name": "Yaşamkent Fizyo & Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "the-balance-atelier-pilates-studio-etimesgut-a6465a1c58",
+      "name": "The Balance Atelier Pilates Studio",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "frezya-fizyoterapi-ve-pilates-merkezi-cankaya-2cf0d0ed95",
+      "name": "Frezya Fizyoterapi ve Pilates Merkezi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoterapist-nilsu-urkmez-manuel-terapi-reformer-pilates-pelvik-taban-s-43565e537a",
+      "name": "Fizyoterapist Nilsu Ürkmez",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "nt-yoga-studyosu-cankaya-366db18314",
+      "name": "NT Yoga Stüdyosu",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyopilattes-pilates-studyo-yenimahalle-6414083c57",
+      "name": "Fizyopi’lattes Pilates Stüdyo",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "gizem-gokdemir-sports-yenimahalle-e7bf4c8827",
+      "name": "Gizem Gökdemir Sports",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "mudita-movement-cankaya-06fb50cd64",
+      "name": "Mudita Movement",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "yoga-moon-cankaya-ca54159340",
+      "name": "Yoga Moon",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "n7-training-systems-pilates-yoga-studio-cankaya-f4336250cd",
+      "name": "N7 Training Systems Pilates Yoga Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "cayyolu-yoga-cankaya-23c9a06c78",
+      "name": "Çayyolu Yoga",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "ankara-yoga-mandala-yasam-cankaya-11f96a3d14",
+      "name": "Mandala Yaşam",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "akademik-fight-club-cankaya-b5f9bb1584",
+      "name": "Akademik Fight Club",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "spi-pilates-fizyoterapi-danismanlik-merkezi-cankaya-2e92bc0777",
+      "name": "SPI Pilates Fizyoterapi Danışmanlık Merkezi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
     }
   ]
 }
