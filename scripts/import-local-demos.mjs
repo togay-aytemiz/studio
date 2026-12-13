@@ -37,12 +37,20 @@ export function checkPage({ route, section }, html, files) {
   assert.ok(html.includes(`rel="canonical" href="${url}"`), `${route}: canonical`);
   assert.match(html, /name="robots" content="noindex/);
   const ogImage = html.match(/<meta\s+property="og:image"\s+content="([^"]+)"/)?.[1];
-  const prefix = `${url}brand/${section === 'ankara' ? '' : 'pilates/'}og-`;
+  const prefix = `${url}brand/pilates/og-`;
   assert.ok(ogImage?.startsWith(prefix), `${route}: OG path`);
   assert.match(ogImage.slice(prefix.length), /^[a-f0-9]{20}\.jpg$/);
   const image = files.get(new URL(ogImage).pathname);
   assert.ok(image, `${route}: OG image exported`);
-  if (section === 'ankara') assert.equal(ogImage, `${prefix}${image.sha256.slice(0, 20)}.jpg`);
+  // The original OG filename hashes its template inputs. File integrity is checked against the payload manifest.
+  if (section === 'ankara') assert.ok(html.includes('name="agens-template" content="pilates-original-v1"'), route);
+  const entry = html.match(/<script type="module"[^>]* src="([^"]+)"/)?.[1];
+  const style = html.match(/<link data-boot-style[^>]* href="([^"]+)"/)?.[1];
+  assert.ok(entry?.startsWith(route + '/assets/') && files.has(entry), route + ': Vite application');
+  assert.ok(style?.startsWith(route + '/assets/'), route + ': studio CSS');
+  assert.equal(files.get(style)?.sha256, '2b0f28ebc4180ecf27170df6d5224bb327e0b6c95fe6e85cd560739469ecc26e', route + ': original FitPit stylesheet');
+  assert.equal(files.get(route + '/assets/mark-05-O_IZbEAV.webp')?.sha256,
+    '579d941cc5b0b2ab3da2c5538327903a9d1a6b3f952e6044f31aed98d47d9ebc', route + ': approved 05 mark');
   assert.ok(html.includes(`<meta name="twitter:image" content="${ogImage}"`));
   assert.ok(!html.includes('canonical" href="https://www.agensstudio.com'));
 }

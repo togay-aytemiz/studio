@@ -4,6 +4,12 @@ The existing Netlify site serves two public routes on `https://demo.agensstudio.
 
 The root `/` and its index aliases redirect to the agency homepage. Google Sheets owns the business list and tracking. Agency, Dicebound, TryOn and `/validate` keep their existing owners. Unknown demo paths return 404. Every demo response carries `noindex`.
 
+## Locked template
+
+Use the original [FitPit](https://demo.agensstudio.com/pilates/fitpit-pilates-training-studio-yenimahalle-114eb6c32e/) application for every Agens Local demo across Pilates, yoga, fitness, health, sport and future verticals. Keep the React layout, theme selector, 05 mark, hero, mobile contact bar and OG template. Adapt the verified business data, sector copy and relevant photography. Only the user can explicitly authorize a different template. A new city, batch, route or sector keeps this rule in force.
+
+Read `docs/protocols/locked-template.md` in the Agens Local source repository before building. Run both the import and [hosting check](../../scripts/check-local-demos.mjs). Reject alternate layouts, including the former static Ankara renderer. The first 217 published pages predate the marker. Verify their existing hashes. For each updated page verify the live HTTPS response, original template, canonical URL, correct business and contacts, noindex, OG and KVKK. Refresh the actual mobile screenshot at 390 × 844 and 3× after publication. Check the rendered result before using it. Sending any message requires separate authorization.
+
 ## Refresh the selected package
 
 In the Agens Local repository, use Node.js 24 and the explicit expanded Pilates selection. The default pilot selects only 10 businesses. Rebuilding the Pilates package recreates the output directory, so keep the verified Ankara input outside it and include all Ankara pages that should stay live.
@@ -27,7 +33,7 @@ node scripts/check-dicebound.mjs
 
 The import accepts only the public index, metadata, robots file and selected business folders. It requires the production origin and root base path and writes a hash and size allowlist. Hidden files and `aistudio` authoring history are excluded. Keep source Excel, Google Sheets tracking, verification records and other private files outside the package.
 
-Vite copies `public/_sites/local-demos/` to `dist`. The existing `inject-canonical` edge entry calls `serveLocalDemos` before agency metadata handling. Both routes preserve their canonical URL, nested assets, KVKK page and relative links after Pretty URL rewriting. Pilates previews use `brand/pilates/og-<hash>.jpg` and Ankara previews use `brand/og-<hash>.jpg` under their own public route. Update the manifest only by importing a verified package.
+Vite copies `public/_sites/local-demos/` to `dist`. The existing `inject-canonical` edge entry calls `serveLocalDemos` before agency metadata handling. Both routes preserve their canonical URL, nested assets, KVKK page and relative links after Pretty URL rewriting. All verticals use the original FitPit Pilates Vite application and `brand/pilates/og-<hash>.jpg` under their own route. The import requires the approved CSS and 05 wordmark, a Vite entry point and the `pilates-original-v1` marker on the Ankara cohort. Keep the original 217 pages intact. Only explicit user approval can change the template. Update the manifest only by importing a verified package.
 
 ## Domain activation
 
