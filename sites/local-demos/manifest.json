@@ -2080,6 +2080,398 @@
       "district": "Çankaya",
       "city": "Ankara",
       "section": "ankara"
+    },
+    {
+      "slug": "bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe",
+      "name": "Bordo Pilates Academy",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "mona-pilates-studio-etlik-kecioren-d9a30b0afa",
+      "name": "Mona Pilates Studio",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35",
+      "name": "Fit Club Reformer Pilates Akcenter",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "dilan-sahin-pilates-studio-mamak-3c4347abb3",
+      "name": "Dilan Şahin Pilates Studio",
+      "district": "Mamak",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "say-studio-ankara-etimesgut-2cd8297a55",
+      "name": "Say Studio",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "zinde-egzersiz-danismanlik-cankaya-95f74fddf5",
+      "name": "Zinde Egzersiz Danışmanlık",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae",
+      "name": "Kavaklıdere Reformer",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a",
+      "name": "Vivien Pilates & Fizyoterapi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "atolye-ruhun-nefesi-cankaya-926d3c735b",
+      "name": "Atölye Ruhun Nefesi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "cukurambar-pilates-cankaya-ed778d4818",
+      "name": "Çukurambar Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "melodi-yoga-mat-pilates-cankaya-f5d6c177fd",
+      "name": "Melodi Yoga & Mat Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "ashtangayoga-tr-cankaya-b345364823",
+      "name": "AshtangaYoga.Tr",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fit-flex-pilates-studio-beypazari-aaf8868bcf",
+      "name": "Fit Flex Pilates Studio",
+      "district": "Beypazarı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "gulumser-yoga-cankaya-1d585d05a8",
+      "name": "Gülümser Yoga",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyohit-pilates-nursel-yapi-golbasi-68241da381",
+      "name": "FizyoHit Pilates",
+      "district": "Gölbaşı",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "duru-pilates-studio-kahramankazan-415a8aeb5c",
+      "name": "Duru Pilates Studio",
+      "district": "Kahramankazan",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "mizu-pilates-wellness-yenimahalle-b823ea8692",
+      "name": "Mizu Pilates & Wellness",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "expressfit-ems-pilates-studio-pursaklar-ad1e891b1c",
+      "name": "ExpressFit EMS & Pilates Studio",
+      "district": "Pursaklar",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "s-pilates-wellness-studio-kecioren-c99d510587",
+      "name": "S Pilates & Wellness Studio",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "zhen-meditation-etimesgut-45b78f216b",
+      "name": "Zhen Meditation",
+      "district": "Sincan",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "love-pilates-yenimahalle-ea91cf0f68",
+      "name": "Love Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "restore-ayurveda-cankaya-12ff21a028",
+      "name": "Restore Ayurveda",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoblu-pilates-salonu-cankaya-aa7b8c2c61",
+      "name": "FizyoBlu Pilates Salonu",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5",
+      "name": "Fizyoyaşam Yaşam Merkezi",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae",
+      "name": "Vision Fit Body Twin Reformer Pilates Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "main-core-pilates-studio-cankaya-f48291a9d9",
+      "name": "Main Core Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c",
+      "name": "Skosteo Sağlıklı Yaşam Merkezi",
+      "district": "Keçiören",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "viva-da-pilates-studio-cankaya-b175a5d35b",
+      "name": "Viva Da Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634",
+      "name": "Cat Gym Fitness ve Pilates Salonu",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "niyo-pilates-salonu-cankaya-61b1228c79",
+      "name": "Niyo Pilates Salonu",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "axe-sports-club-cankaya-90db3b523e",
+      "name": "Axe Sports Club",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d",
+      "name": "Stüdyo Wings Reformer Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "bubble-pilates-turgut-ozal-yenimahalle-185a3fd555",
+      "name": "Bubble Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d",
+      "name": "FizyoWay Sağlıklı Yaşam Merkezi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992",
+      "name": "Onur Özer VIP Estetik Merkezi Pilates & Yoga",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "teaser-pilates-studio-sincan-1b35dc3820",
+      "name": "Teaser Pilates Studio",
+      "district": "Sincan",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "tria-pilates-studyo-cankaya-8ce621ba14",
+      "name": "Tria Pilates Stüdyo",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fizyobluovecler-cankaya-8b1d30dbc7",
+      "name": "FizyoBlu Öveçler",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "lavie-pilates-yenimahalle-718d898f54",
+      "name": "Lavie Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "mrc-fight-pilates-studio-mamak-41e8c23b5a",
+      "name": "MRC Fight Pilates Studio",
+      "district": "Mamak",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "fame-pilates-studio-cankaya-d7c1934a0c",
+      "name": "Fame Pilates Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "peak-pilates-house-cankaya-7a8a1feae7",
+      "name": "Peak Pilates House",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "zen-pilates-yenimahalle-7987db77bd",
+      "name": "Zen Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "anka-pilates-studios-cankaya-d7b6e2f2a2",
+      "name": "Anka Pilates Studios",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517",
+      "name": "Restart Sağlıklı Yaşam Merkezi",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "enform-pilates-studio-yenimahalle-30a730ca91",
+      "name": "Enform Pilates Studio",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "complete-pilates-yenimahalle-93321cc106",
+      "name": "Complete Pilates",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "tara-pilates-cankaya-2ebefd4778",
+      "name": "Tara Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79",
+      "name": "Herbalife Beslenme Koçu Tuğba Yavuz",
+      "district": "Yenimahalle",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "feryogapilates-studyosu-cankaya-d288a059e7",
+      "name": "Fer Yoga Pilates Stüdyosu",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "g-pilates-cankaya-21d986ba03",
+      "name": "G Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "yogasa-yoga-studio-cankaya-d54ed39e60",
+      "name": "Yogasa Yoga Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "anthera-pilates-cankaya-8b65b98790",
+      "name": "Anthera Pilates",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "refresh-pilates-etimesgut-57bfe76acf",
+      "name": "Refresh Pilates",
+      "district": "Etimesgut",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "yum-yoga-studio-cankaya-adbeddf163",
+      "name": "Yum Yoga Studio",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
+    },
+    {
+      "slug": "sadhana-yoga-ankara-cankaya-0d4eff0bfe",
+      "name": "Sadhana Yoga",
+      "district": "Çankaya",
+      "city": "Ankara",
+      "section": "ankara"
     }
   ],
   "files": [
@@ -2124,6 +2516,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/anka-pilates-studios-cankaya-d7b6e2f2a2/brand/og-3e50936e53706e5953d5.jpg",
+      "size": 133785,
+      "sha256": "3e50936e53706e5953d5405775069b3af8909765322e7aede33c5493e3c78201"
+    },
+    {
+      "path": "/ankara/anka-pilates-studios-cankaya-d7b6e2f2a2/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/anka-pilates-studios-cankaya-d7b6e2f2a2/index.html",
+      "size": 9609,
+      "sha256": "ff43dc07932fd87ae972363ce69912a2ed783cd98ec23cfc30b0ce84c2445141"
+    },
+    {
+      "path": "/ankara/anka-pilates-studios-cankaya-d7b6e2f2a2/kvkk.html",
+      "size": 4735,
+      "sha256": "03c2a42afd78119087c1585b1420c72cf0ae015a12e4b8ae3634fa9bb94b6d9b"
+    },
+    {
+      "path": "/ankara/anka-pilates-studios-cankaya-d7b6e2f2a2/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/anka-pilates-studios-cankaya-d7b6e2f2a2/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/anka-pilates-studios-cankaya-d7b6e2f2a2/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/anka-pilates-studios-cankaya-d7b6e2f2a2/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/ankara-yoga-mandala-yasam-cankaya-11f96a3d14/brand/og-cf7915d5c50aae44f11f.jpg",
       "size": 123719,
       "sha256": "cf7915d5c50aae44f11ffa578f2e96e14c5cc296448b00e30bf9488dcf076917"
@@ -2164,6 +2596,46 @@
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
+      "path": "/ankara/anthera-pilates-cankaya-8b65b98790/brand/og-773f152fbf9652660754.jpg",
+      "size": 128935,
+      "sha256": "773f152fbf9652660754e6c98e1b0b21eb4920309739a54790cba0473b688410"
+    },
+    {
+      "path": "/ankara/anthera-pilates-cankaya-8b65b98790/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/anthera-pilates-cankaya-8b65b98790/index.html",
+      "size": 9545,
+      "sha256": "cb2b2b81a928ea2f8d2f8001b2a7d15c69bf2e8d8cfcb6f9a34effb474552eaf"
+    },
+    {
+      "path": "/ankara/anthera-pilates-cankaya-8b65b98790/kvkk.html",
+      "size": 4670,
+      "sha256": "a40cfeed9339a97aa1c389790643db87e829ebaf201c13ad0386483b6ca5e66d"
+    },
+    {
+      "path": "/ankara/anthera-pilates-cankaya-8b65b98790/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/anthera-pilates-cankaya-8b65b98790/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/anthera-pilates-cankaya-8b65b98790/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/anthera-pilates-cankaya-8b65b98790/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/art-of-physiotherapy-umitkoy-manuel-skolyoz-terapi-ve-reformer-klinik-ge-acc0e47613/brand/og-32d29f0061d519b908bb.jpg",
       "size": 126964,
       "sha256": "32d29f0061d519b908bbec9d860538fd589ec6c3e3773317b7ffac093ce84af9"
@@ -2202,6 +2674,126 @@
       "path": "/ankara/art-of-physiotherapy-umitkoy-manuel-skolyoz-terapi-ve-reformer-klinik-ge-acc0e47613/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
       "size": 81722,
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/ashtangayoga-tr-cankaya-b345364823/brand/og-052769683f10b38b0dfb.jpg",
+      "size": 108603,
+      "sha256": "052769683f10b38b0dfbb825a581d120ef8efbf0490bdbd0d19d6951a3b79d28"
+    },
+    {
+      "path": "/ankara/ashtangayoga-tr-cankaya-b345364823/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/ashtangayoga-tr-cankaya-b345364823/index.html",
+      "size": 9641,
+      "sha256": "c296433a693bb756fa3c751b2eb5838794f0c429877d2c3cabc4de6c7bdbd57b"
+    },
+    {
+      "path": "/ankara/ashtangayoga-tr-cankaya-b345364823/kvkk.html",
+      "size": 4670,
+      "sha256": "d3b7681efa0c16a3393cc617e2e1a41ff49f799985faedda7da5b46589064f68"
+    },
+    {
+      "path": "/ankara/ashtangayoga-tr-cankaya-b345364823/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/ashtangayoga-tr-cankaya-b345364823/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/ashtangayoga-tr-cankaya-b345364823/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/ashtangayoga-tr-cankaya-b345364823/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/atolye-ruhun-nefesi-cankaya-926d3c735b/brand/og-cb4596915191960a1578.jpg",
+      "size": 112237,
+      "sha256": "cb4596915191960a1578b6c489763c6f6c09c4fc56993c8cd457e870bbed7b9a"
+    },
+    {
+      "path": "/ankara/atolye-ruhun-nefesi-cankaya-926d3c735b/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/atolye-ruhun-nefesi-cankaya-926d3c735b/index.html",
+      "size": 9719,
+      "sha256": "a12c3b3a85b363073876789f2af143e685daef9b4afd59cd68bc0537db1ae3c5"
+    },
+    {
+      "path": "/ankara/atolye-ruhun-nefesi-cankaya-926d3c735b/kvkk.html",
+      "size": 4731,
+      "sha256": "f1eb2abddaa6771b18ed082d83bc68636e58acc7ce7a1c7bb4b063126fda0ba1"
+    },
+    {
+      "path": "/ankara/atolye-ruhun-nefesi-cankaya-926d3c735b/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/atolye-ruhun-nefesi-cankaya-926d3c735b/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/atolye-ruhun-nefesi-cankaya-926d3c735b/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/atolye-ruhun-nefesi-cankaya-926d3c735b/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/axe-sports-club-cankaya-90db3b523e/brand/og-bc9cd75b5f8e4c19d788.jpg",
+      "size": 130265,
+      "sha256": "bc9cd75b5f8e4c19d7883a2ae91421036007a0d196327bfbcbe418a272f99cf1"
+    },
+    {
+      "path": "/ankara/axe-sports-club-cankaya-90db3b523e/index.html",
+      "size": 9698,
+      "sha256": "ac9e3587a34b4041c96064004dc778d98f2fc7ff3775de7153645bc56db9529f"
+    },
+    {
+      "path": "/ankara/axe-sports-club-cankaya-90db3b523e/kvkk.html",
+      "size": 4670,
+      "sha256": "5e5febb05c0435a5db4eb5f784f9ff9b7b1f54486cec724496f345269559ee8d"
+    },
+    {
+      "path": "/ankara/axe-sports-club-cankaya-90db3b523e/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/axe-sports-club-cankaya-90db3b523e/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/axe-sports-club-cankaya-90db3b523e/site-d9891092ad1e7e058a16.css",
+      "size": 8787,
+      "sha256": "d9891092ad1e7e058a161cf5c5d73a9e65689da18425e93b03c2f570de0d3a11"
+    },
+    {
+      "path": "/ankara/axe-sports-club-cankaya-90db3b523e/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/axe-sports-club-cankaya-90db3b523e/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
       "path": "/ankara/bambam-fitness-reformer-yenimahalle-a8b56acd28/brand/og-37ad7661aa306e5c4c66.jpg",
@@ -2324,6 +2916,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe/brand/og-8a8b46881cd4d6176170.jpg",
+      "size": 136353,
+      "sha256": "8a8b46881cd4d6176170229d877006e82a6814af0317ca8f2b4072e12235d28e"
+    },
+    {
+      "path": "/ankara/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe/index.html",
+      "size": 9763,
+      "sha256": "6b34debaadfda7636025d4076561c7702e12f6d4e2129723d911da84a9974d66"
+    },
+    {
+      "path": "/ankara/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe/kvkk.html",
+      "size": 4868,
+      "sha256": "c48e84c4528281799336dc862c3c401120c73ead5ed04537f9933f1291baea08"
+    },
+    {
+      "path": "/ankara/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/br-reformer-pilates-mamak-2e23bb5a24/brand/og-11783b0e197cae8c1531.jpg",
       "size": 132615,
       "sha256": "11783b0e197cae8c1531cce18bc70b5c2b065b0de51e91af0aee4ab7321e4997"
@@ -2360,6 +2992,46 @@
     },
     {
       "path": "/ankara/br-reformer-pilates-mamak-2e23bb5a24/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555/brand/og-620943a62ffc54870a40.jpg",
+      "size": 127420,
+      "sha256": "620943a62ffc54870a4060a12f3545afa0f76481a7c3a976f9bae792f8458f35"
+    },
+    {
+      "path": "/ankara/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555/index.html",
+      "size": 9648,
+      "sha256": "66b68852bcacc3d4912ab848a4cae4f9381c1aebe6c1b6775a84a67385f9ee9f"
+    },
+    {
+      "path": "/ankara/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555/kvkk.html",
+      "size": 4733,
+      "sha256": "b8e1fb4cbcac9f0bab9eab8f7433a2888b77052c70f96f330aceb374c904afd4"
+    },
+    {
+      "path": "/ankara/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
@@ -2484,6 +3156,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634/brand/og-fdd1bc21946a6c516d7a.jpg",
+      "size": 145136,
+      "sha256": "fdd1bc21946a6c516d7ac31a866f1024cf488106d16b720122d7d3a08c5cbecd"
+    },
+    {
+      "path": "/ankara/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634/index.html",
+      "size": 10022,
+      "sha256": "134f7feba499d2500af28050c191793aa7637cb4baaef0a67ba551ca786acc68"
+    },
+    {
+      "path": "/ankara/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634/kvkk.html",
+      "size": 4972,
+      "sha256": "313f57fdde57d44419772cbc8b43221dee3945e859565feca4bb95bad5a9558f"
+    },
+    {
+      "path": "/ankara/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634/site-d9891092ad1e7e058a16.css",
+      "size": 8787,
+      "sha256": "d9891092ad1e7e058a161cf5c5d73a9e65689da18425e93b03c2f570de0d3a11"
+    },
+    {
+      "path": "/ankara/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/cayyolu-yoga-cankaya-23c9a06c78/brand/og-bdc5c5ac7ab3b2b2e819.jpg",
       "size": 106856,
       "sha256": "bdc5c5ac7ab3b2b2e819e1f0d665eac7d2153385ffb6d3680b7a44dc9752f2ee"
@@ -2564,6 +3276,86 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/complete-pilates-yenimahalle-93321cc106/brand/og-c41a14ca15757e8309b1.jpg",
+      "size": 130567,
+      "sha256": "c41a14ca15757e8309b193683c089e79feac78819dfbbe5ac4820669fae7c693"
+    },
+    {
+      "path": "/ankara/complete-pilates-yenimahalle-93321cc106/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/complete-pilates-yenimahalle-93321cc106/index.html",
+      "size": 9601,
+      "sha256": "e6e8a58445ea270b64ebda1b0a1ad947dbf7b011a5c3b5dbef358c9826ef4927"
+    },
+    {
+      "path": "/ankara/complete-pilates-yenimahalle-93321cc106/kvkk.html",
+      "size": 4711,
+      "sha256": "3650d862c4b3c6fa9a58608dbd524c035360d5871ec2ed56c6d2c79bba7c1492"
+    },
+    {
+      "path": "/ankara/complete-pilates-yenimahalle-93321cc106/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/complete-pilates-yenimahalle-93321cc106/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/complete-pilates-yenimahalle-93321cc106/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/complete-pilates-yenimahalle-93321cc106/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/cukurambar-pilates-cankaya-ed778d4818/brand/og-3f4c6c63216d11321f5a.jpg",
+      "size": 132718,
+      "sha256": "3f4c6c63216d11321f5a998f818d8b235995b60c774c0450fc11232fd7096165"
+    },
+    {
+      "path": "/ankara/cukurambar-pilates-cankaya-ed778d4818/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/cukurambar-pilates-cankaya-ed778d4818/index.html",
+      "size": 9611,
+      "sha256": "6283c84e1cd0cdb1f87efca93ebc3ea77a49ba6afbe40e9b4585cff25b7fc316"
+    },
+    {
+      "path": "/ankara/cukurambar-pilates-cankaya-ed778d4818/kvkk.html",
+      "size": 4718,
+      "sha256": "eea065667bc3d5b89afdf98c31abea1bdedbb92d665043c8622dae231067b232"
+    },
+    {
+      "path": "/ankara/cukurambar-pilates-cankaya-ed778d4818/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/cukurambar-pilates-cankaya-ed778d4818/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/cukurambar-pilates-cankaya-ed778d4818/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/cukurambar-pilates-cankaya-ed778d4818/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/dila-yener-studio-yoga-mindfulness-sefkat-meditasyon-nefes-duygu-ayurved-82e2319396/brand/og-cbf9238202bf2bfadefd.jpg",
       "size": 109727,
       "sha256": "cbf9238202bf2bfadefdd4447eca786b2f14cb6660d8de8474e23619034c0714"
@@ -2640,6 +3432,46 @@
     },
     {
       "path": "/ankara/dilan-kara-pilates-yenimahalle-0117ca7f97/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/dilan-sahin-pilates-studio-mamak-3c4347abb3/brand/og-e787a88e8376dba87689.jpg",
+      "size": 138096,
+      "sha256": "e787a88e8376dba87689cdbb1f50c789f53311dad528dcb43441cf810db1277b"
+    },
+    {
+      "path": "/ankara/dilan-sahin-pilates-studio-mamak-3c4347abb3/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/dilan-sahin-pilates-studio-mamak-3c4347abb3/index.html",
+      "size": 9682,
+      "sha256": "2be07c39e59b0c472edb0d097c2e6c08113c2146b3fa38cc74b612e53ae977b4"
+    },
+    {
+      "path": "/ankara/dilan-sahin-pilates-studio-mamak-3c4347abb3/kvkk.html",
+      "size": 4802,
+      "sha256": "46cb1d21f2ddedd23b05f1b77a7c4f8ac91100497329de2ffd1afbe8310eb766"
+    },
+    {
+      "path": "/ankara/dilan-sahin-pilates-studio-mamak-3c4347abb3/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/dilan-sahin-pilates-studio-mamak-3c4347abb3/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/dilan-sahin-pilates-studio-mamak-3c4347abb3/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/dilan-sahin-pilates-studio-mamak-3c4347abb3/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
@@ -2804,6 +3636,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/duru-pilates-studio-kahramankazan-415a8aeb5c/brand/og-0b5fbcef613cf35672d8.jpg",
+      "size": 133151,
+      "sha256": "0b5fbcef613cf35672d81d0b27f3bea1682e3bfc47a296825055f1085ab95b58"
+    },
+    {
+      "path": "/ankara/duru-pilates-studio-kahramankazan-415a8aeb5c/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/duru-pilates-studio-kahramankazan-415a8aeb5c/index.html",
+      "size": 9661,
+      "sha256": "2687687ab937c6ba4114e30e09886e9e94503358fc412822e8469374c7632bd0"
+    },
+    {
+      "path": "/ankara/duru-pilates-studio-kahramankazan-415a8aeb5c/kvkk.html",
+      "size": 4766,
+      "sha256": "73b47a56e87c78c281d60b1309a583f054f1e5cbcf473fea5e4987bcf6f81cd3"
+    },
+    {
+      "path": "/ankara/duru-pilates-studio-kahramankazan-415a8aeb5c/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/duru-pilates-studio-kahramankazan-415a8aeb5c/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/duru-pilates-studio-kahramankazan-415a8aeb5c/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/duru-pilates-studio-kahramankazan-415a8aeb5c/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/ebruli-pilates-studio-cankaya-5efc38246c/brand/og-11629ff948466a76d7b0.jpg",
       "size": 133460,
       "sha256": "11629ff948466a76d7b0698962c3948ec764a5997e004f9f12f7771248b106d0"
@@ -2884,6 +3756,126 @@
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
+      "path": "/ankara/enform-pilates-studio-yenimahalle-30a730ca91/brand/og-63a9e6dfd3fed4290342.jpg",
+      "size": 135179,
+      "sha256": "63a9e6dfd3fed4290342f7c1907bd00aa72d714da997b02c66dfcd21ef39717e"
+    },
+    {
+      "path": "/ankara/enform-pilates-studio-yenimahalle-30a730ca91/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/enform-pilates-studio-yenimahalle-30a730ca91/index.html",
+      "size": 9677,
+      "sha256": "994a8a888ffa3acbf0635a6f9f33091b2342c672293ebda424965bcbf528a366"
+    },
+    {
+      "path": "/ankara/enform-pilates-studio-yenimahalle-30a730ca91/kvkk.html",
+      "size": 4776,
+      "sha256": "d76ace374a99a05a2dea27f2268b3c0542ff009b7e26af648a480e072ab5238a"
+    },
+    {
+      "path": "/ankara/enform-pilates-studio-yenimahalle-30a730ca91/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/enform-pilates-studio-yenimahalle-30a730ca91/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/enform-pilates-studio-yenimahalle-30a730ca91/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/enform-pilates-studio-yenimahalle-30a730ca91/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c/brand/og-3f32d6618597dc3f6813.jpg",
+      "size": 145578,
+      "sha256": "3f32d6618597dc3f6813bd61a3960d39e6d8320c9da0294dfb144932dc56291b"
+    },
+    {
+      "path": "/ankara/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c/index.html",
+      "size": 9805,
+      "sha256": "7639d0e764749c5fdb75450f9a40521994b108d9deb214766151890d1afa6d6e"
+    },
+    {
+      "path": "/ankara/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c/kvkk.html",
+      "size": 4918,
+      "sha256": "f1c0e0a1ba9ff102369b5fc8ca6d79d42e3a7beb7c0c4e1154e4a4e389d6f373"
+    },
+    {
+      "path": "/ankara/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/fame-pilates-studio-cankaya-d7c1934a0c/brand/og-c9ffa5e1371a19f9b25e.jpg",
+      "size": 132961,
+      "sha256": "c9ffa5e1371a19f9b25e79e8cfb143ba03e78446f3fbf03034e898ea2ce0cb3a"
+    },
+    {
+      "path": "/ankara/fame-pilates-studio-cankaya-d7c1934a0c/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/fame-pilates-studio-cankaya-d7c1934a0c/index.html",
+      "size": 9625,
+      "sha256": "9922a892840e8c98ff3ad824aff76faf8a876d55ab31c92a194e3801a2954e50"
+    },
+    {
+      "path": "/ankara/fame-pilates-studio-cankaya-d7c1934a0c/kvkk.html",
+      "size": 4722,
+      "sha256": "16f80228629a790db7ce46e072372292caea6932691a6c01f98f8600215227a7"
+    },
+    {
+      "path": "/ankara/fame-pilates-studio-cankaya-d7c1934a0c/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/fame-pilates-studio-cankaya-d7c1934a0c/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/fame-pilates-studio-cankaya-d7c1934a0c/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/fame-pilates-studio-cankaya-d7c1934a0c/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/fang-sport-social-club-yenimahalle-e95079013d/brand/og-a16262faf1d419da84ad.jpg",
       "size": 138823,
       "sha256": "a16262faf1d419da84ad0417acbe3e33d302a6120f745a12e8d0037d2bec256f"
@@ -2922,6 +3914,46 @@
       "path": "/ankara/fang-sport-social-club-yenimahalle-e95079013d/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/feryogapilates-studyosu-cankaya-d288a059e7/brand/og-e8e715255d49287838c6.jpg",
+      "size": 117917,
+      "sha256": "e8e715255d49287838c68a4efc89436bf3bcdf854f9ab3bea4c969385a7392bb"
+    },
+    {
+      "path": "/ankara/feryogapilates-studyosu-cankaya-d288a059e7/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/feryogapilates-studyosu-cankaya-d288a059e7/index.html",
+      "size": 9775,
+      "sha256": "30f42a18de8432d6f0061f57ab522d02d929d504d03906e9cde110408e060098"
+    },
+    {
+      "path": "/ankara/feryogapilates-studyosu-cankaya-d288a059e7/kvkk.html",
+      "size": 4801,
+      "sha256": "8a65073db13a6d0b174298be0e6517f4d3a87563b74f2f89cfdaaa71788752f7"
+    },
+    {
+      "path": "/ankara/feryogapilates-studyosu-cankaya-d288a059e7/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/feryogapilates-studyosu-cankaya-d288a059e7/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/feryogapilates-studyosu-cankaya-d288a059e7/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/feryogapilates-studyosu-cankaya-d288a059e7/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
       "path": "/ankara/fi-yoga-studio-polatli-20a336bb68/brand/og-80f27eff11918a34a8ff.jpg",
@@ -2964,6 +3996,46 @@
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
+      "path": "/ankara/fit-flex-pilates-studio-beypazari-aaf8868bcf/brand/og-9d685aec3cc6a1481a9e.jpg",
+      "size": 134572,
+      "sha256": "9d685aec3cc6a1481a9ece474832a8adad3cc323938050697e8f755ae2f7258a"
+    },
+    {
+      "path": "/ankara/fit-flex-pilates-studio-beypazari-aaf8868bcf/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/fit-flex-pilates-studio-beypazari-aaf8868bcf/index.html",
+      "size": 9674,
+      "sha256": "c7411a899a0142f29cf89fcf6d6a49d567fa15630b88b99588deb3cb1bb4feb3"
+    },
+    {
+      "path": "/ankara/fit-flex-pilates-studio-beypazari-aaf8868bcf/kvkk.html",
+      "size": 4790,
+      "sha256": "5597d47c16bad3349507b776351934385eedd5428bd4a91aa4632e8f3d890793"
+    },
+    {
+      "path": "/ankara/fit-flex-pilates-studio-beypazari-aaf8868bcf/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/fit-flex-pilates-studio-beypazari-aaf8868bcf/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/fit-flex-pilates-studio-beypazari-aaf8868bcf/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/fit-flex-pilates-studio-beypazari-aaf8868bcf/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/fitclub-plus-fitness-gym-kick-boks-reformer-fonksiyonel-antrenan-etimesg-1c14f02def/brand/og-49e38298f09b13728423.jpg",
       "size": 138243,
       "sha256": "49e38298f09b137284230eeacf132a67b1549c079beaffa4764aaae81847271b"
@@ -3000,6 +4072,46 @@
     },
     {
       "path": "/ankara/fitclub-plus-fitness-gym-kick-boks-reformer-fonksiyonel-antrenan-etimesg-1c14f02def/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35/brand/og-60109b108e381524be3a.jpg",
+      "size": 142672,
+      "sha256": "60109b108e381524be3a2757c5c31428588d3fb8e95ef32f2204df9bbc527a6a"
+    },
+    {
+      "path": "/ankara/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35/index.html",
+      "size": 9802,
+      "sha256": "246064fa82b11633123221ac5d786c275e8a3fd3ac797ec1fe8567ed9b61f978"
+    },
+    {
+      "path": "/ankara/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35/kvkk.html",
+      "size": 4925,
+      "sha256": "d614da176964a9edefded873c18723fde93c2b676e9e0de04857b164c75108b7"
+    },
+    {
+      "path": "/ankara/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
@@ -3284,6 +4396,46 @@
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
+      "path": "/ankara/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61/brand/og-5541e65165b43c8d9ac8.jpg",
+      "size": 129613,
+      "sha256": "5541e65165b43c8d9ac80e68fee2d953ea0dbc732fe06095ca2464c84d2cc8df"
+    },
+    {
+      "path": "/ankara/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61/index.html",
+      "size": 9833,
+      "sha256": "8ae8d46def93f9b92e949a5571df8b5db64741486bbe93d065752cc73e95e935"
+    },
+    {
+      "path": "/ankara/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61/kvkk.html",
+      "size": 4774,
+      "sha256": "9f872f44e7d658c185a7edd7951d9cbffe8ef7cdaf3036d95b1a9efbb91821ee"
+    },
+    {
+      "path": "/ankara/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/fizyobluhosdere-cankaya-e172a4237e/brand/og-c44b32ed7b9992693882.jpg",
       "size": 113790,
       "sha256": "c44b32ed7b9992693882992c650d3b5d043cb6f7907f69ba4214913cc1fc81e5"
@@ -3320,6 +4472,46 @@
     },
     {
       "path": "/ankara/fizyobluhosdere-cankaya-e172a4237e/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/fizyobluovecler-cankaya-8b1d30dbc7/brand/og-37a1836d35c5b94c6ef7.jpg",
+      "size": 124246,
+      "sha256": "37a1836d35c5b94c6ef75bbf769af3aa382a322f487f42fbf805afe3f73c8700"
+    },
+    {
+      "path": "/ankara/fizyobluovecler-cankaya-8b1d30dbc7/index.html",
+      "size": 9724,
+      "sha256": "783b2a40df47ef3f315e1c3de291c8985479532c18aef710be5486dcb6261441"
+    },
+    {
+      "path": "/ankara/fizyobluovecler-cankaya-8b1d30dbc7/kvkk.html",
+      "size": 4697,
+      "sha256": "3705e07f003e5a8f47d920add60da1dbc9e584ab9b5d8e8ff45698cf45f717db"
+    },
+    {
+      "path": "/ankara/fizyobluovecler-cankaya-8b1d30dbc7/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/fizyobluovecler-cankaya-8b1d30dbc7/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/fizyobluovecler-cankaya-8b1d30dbc7/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/fizyobluovecler-cankaya-8b1d30dbc7/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/fizyobluovecler-cankaya-8b1d30dbc7/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
       "size": 81722,
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
@@ -3440,6 +4632,46 @@
     },
     {
       "path": "/ankara/fizyohit-beytepe-nursel-yapi-cankaya-56b68865ac/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/fizyohit-pilates-nursel-yapi-golbasi-68241da381/brand/og-e1f13ffd27ea7b03cfff.jpg",
+      "size": 120679,
+      "sha256": "e1f13ffd27ea7b03cfffa158836fc20c134fe3f72294da0cf52c1920b43bfb25"
+    },
+    {
+      "path": "/ankara/fizyohit-pilates-nursel-yapi-golbasi-68241da381/index.html",
+      "size": 9781,
+      "sha256": "d22d1e72e92f96a9bad0ddaa83805165d88f3e219e38ffd5d5e9967076ea0b6b"
+    },
+    {
+      "path": "/ankara/fizyohit-pilates-nursel-yapi-golbasi-68241da381/kvkk.html",
+      "size": 4739,
+      "sha256": "f29205ad978f9d391b29f85fb41762a05e733b4259b0f6b1760e32bae011de7e"
+    },
+    {
+      "path": "/ankara/fizyohit-pilates-nursel-yapi-golbasi-68241da381/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/fizyohit-pilates-nursel-yapi-golbasi-68241da381/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/fizyohit-pilates-nursel-yapi-golbasi-68241da381/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/fizyohit-pilates-nursel-yapi-golbasi-68241da381/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/fizyohit-pilates-nursel-yapi-golbasi-68241da381/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
       "size": 81722,
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
@@ -4044,6 +5276,86 @@
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
+      "path": "/ankara/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d/brand/og-bb4f4bdee06b287814a7.jpg",
+      "size": 142796,
+      "sha256": "bb4f4bdee06b287814a7f491377071a24de6d601af50e844a13eaf1eb208c268"
+    },
+    {
+      "path": "/ankara/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d/index.html",
+      "size": 9956,
+      "sha256": "f93a84fa9c1b31b005f57ff43ad1f46f6ae00820b9949e304149f5dc4de389fb"
+    },
+    {
+      "path": "/ankara/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d/kvkk.html",
+      "size": 4914,
+      "sha256": "f5216a3eb50196bdacbf613eeb998683f5eb86c02d522504d87fb38307f217f5"
+    },
+    {
+      "path": "/ankara/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5/brand/og-b004b1a5007a239ee8a7.jpg",
+      "size": 136718,
+      "sha256": "b004b1a5007a239ee8a72fb93bb74993aff6dd43572f13e0274dc50fc4887a17"
+    },
+    {
+      "path": "/ankara/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5/index.html",
+      "size": 9864,
+      "sha256": "6cf230dcd724152c7d1b0885f801f3bec591a1b4388f3b4f3b4957c72c2b32f9"
+    },
+    {
+      "path": "/ankara/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5/kvkk.html",
+      "size": 4833,
+      "sha256": "887fc01c307f70a6ee7ebee36502db7d9e9773d256965574c8c1d033b61c224b"
+    },
+    {
+      "path": "/ankara/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/frezya-fizyoterapi-ve-pilates-merkezi-cankaya-2cf0d0ed95/brand/og-bb88fcce0de6ef651e2c.jpg",
       "size": 144001,
       "sha256": "bb88fcce0de6ef651e2c6d832428eef321184b0ac3b74d7f5b178e604ee8f99f"
@@ -4162,6 +5474,46 @@
       "path": "/ankara/fzt-rumeysa-verep-beydilli-pursaklar-663d0f7dd6/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
       "size": 81722,
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/g-pilates-cankaya-21d986ba03/brand/og-18e46273b327d1502627.jpg",
+      "size": 122433,
+      "sha256": "18e46273b327d15026279c79b7f6eb2a0769778ef3c0763aa77ff2843f7fc5b6"
+    },
+    {
+      "path": "/ankara/g-pilates-cankaya-21d986ba03/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/g-pilates-cankaya-21d986ba03/index.html",
+      "size": 9495,
+      "sha256": "e56dcc0cd3df362b2547a8a9d20cb8551f44d986623462c85888cd52dc27b6c6"
+    },
+    {
+      "path": "/ankara/g-pilates-cankaya-21d986ba03/kvkk.html",
+      "size": 4592,
+      "sha256": "fcefc57f9adc00c01fa617730f2511192519acab84370ddc2888fd00379589d3"
+    },
+    {
+      "path": "/ankara/g-pilates-cankaya-21d986ba03/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/g-pilates-cankaya-21d986ba03/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/g-pilates-cankaya-21d986ba03/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/g-pilates-cankaya-21d986ba03/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
       "path": "/ankara/gizem-gokdemir-sports-yenimahalle-e7bf4c8827/brand/og-53fd46e288b85f102e53.jpg",
@@ -4324,6 +5676,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/gulumser-yoga-cankaya-1d585d05a8/brand/og-ec03bef9ef4dd2073640.jpg",
+      "size": 108037,
+      "sha256": "ec03bef9ef4dd2073640a593fe4c5d6795c0fd601ce2d72089532ee3aee2733b"
+    },
+    {
+      "path": "/ankara/gulumser-yoga-cankaya-1d585d05a8/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/gulumser-yoga-cankaya-1d585d05a8/index.html",
+      "size": 9646,
+      "sha256": "09d4bf4dcd2524dca04fc10135c83249cddee0c076534108f98afba9923d5291"
+    },
+    {
+      "path": "/ankara/gulumser-yoga-cankaya-1d585d05a8/kvkk.html",
+      "size": 4662,
+      "sha256": "3cee14d1c67a3222bdddac7fafd70db36155d69f5a0003e423df91599779b0d8"
+    },
+    {
+      "path": "/ankara/gulumser-yoga-cankaya-1d585d05a8/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/gulumser-yoga-cankaya-1d585d05a8/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/gulumser-yoga-cankaya-1d585d05a8/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/gulumser-yoga-cankaya-1d585d05a8/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/gymard-pilates-spor-salonu-fitness-personal-training-cankaya-0ce52cff61/brand/og-0e40a0610346d98675ca.jpg",
       "size": 129487,
       "sha256": "0e40a0610346d98675ca5b82563c0e60d3a27a77c88485d65e4150a876f2a5a1"
@@ -4482,6 +5874,46 @@
       "path": "/ankara/helya-yoga-studyosu-cankaya-6462179ea7/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
       "size": 81722,
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79/brand/og-48805ad684624f771fa9.jpg",
+      "size": 150086,
+      "sha256": "48805ad684624f771fa90f0123a6c55ebd79e903f0c673e35c8aac994eb07135"
+    },
+    {
+      "path": "/ankara/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79/index.html",
+      "size": 9864,
+      "sha256": "9cfa75c1190f05452aef155e259a12c085b44a4b14e203dc864bf0e99f54c9dd"
+    },
+    {
+      "path": "/ankara/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79/kvkk.html",
+      "size": 4976,
+      "sha256": "e97ef6ba460e25457e4826b826b9dd3e1abe3a4c54a6cab0c9757701ae82bf94"
+    },
+    {
+      "path": "/ankara/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
       "path": "/ankara/hk-pilates-yenimahalle-yenimahalle-72a5c509dc/brand/og-7c31800cae5a28a84a0e.jpg",
@@ -4644,6 +6076,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae/brand/og-d526b2cbdbd99303f608.jpg",
+      "size": 128938,
+      "sha256": "d526b2cbdbd99303f6085e1478de191ab4873264a5b875c2d94bc29c6ce10ac7"
+    },
+    {
+      "path": "/ankara/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae/index.html",
+      "size": 9941,
+      "sha256": "38bceb34adadb74524b49d39b2f95f8e0843ea05fe350eee9540abdf0c79650d"
+    },
+    {
+      "path": "/ankara/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae/kvkk.html",
+      "size": 4916,
+      "sha256": "ed24b2eb8440be4f7d05399579e2705e9680746dc87aa86285b16d3af23b090e"
+    },
+    {
+      "path": "/ankara/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/lav-fitness-yenimahalle-fcc4f5daac/brand/og-106901243f1e6b2e6d67.jpg",
       "size": 126936,
       "sha256": "106901243f1e6b2e6d671041408364d43122ca0ac90fcd5e820273b61ed08475"
@@ -4680,6 +6152,46 @@
     },
     {
       "path": "/ankara/lav-fitness-yenimahalle-fcc4f5daac/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/lavie-pilates-yenimahalle-718d898f54/brand/og-2a6434db128d1fddea70.jpg",
+      "size": 126082,
+      "sha256": "2a6434db128d1fddea7091a3af3bb08bdaffb301e1b11fffb52a98e7b74bf17f"
+    },
+    {
+      "path": "/ankara/lavie-pilates-yenimahalle-718d898f54/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/lavie-pilates-yenimahalle-718d898f54/index.html",
+      "size": 9580,
+      "sha256": "953da56bb6d46f0f623f168c179115ff61f7ddf47c3f9cad967b577c74432c85"
+    },
+    {
+      "path": "/ankara/lavie-pilates-yenimahalle-718d898f54/kvkk.html",
+      "size": 4672,
+      "sha256": "d82b3db7f255bef0a0ae35b791c7e5c3d8ee0f289073f8e9c1d6cec8995eb5f4"
+    },
+    {
+      "path": "/ankara/lavie-pilates-yenimahalle-718d898f54/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/lavie-pilates-yenimahalle-718d898f54/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/lavie-pilates-yenimahalle-718d898f54/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/lavie-pilates-yenimahalle-718d898f54/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
@@ -4804,6 +6316,126 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/love-pilates-yenimahalle-ea91cf0f68/brand/og-91cd421f37dc603211ae.jpg",
+      "size": 124684,
+      "sha256": "91cd421f37dc603211ae6eed28ed69623603fd45b7d0c9633e4c3895308ea899"
+    },
+    {
+      "path": "/ankara/love-pilates-yenimahalle-ea91cf0f68/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/love-pilates-yenimahalle-ea91cf0f68/index.html",
+      "size": 9544,
+      "sha256": "4ce56f24eb96580d8de2508a202da2544c8ddf329ce8f9b67b835d0dc52e6055"
+    },
+    {
+      "path": "/ankara/love-pilates-yenimahalle-ea91cf0f68/kvkk.html",
+      "size": 4659,
+      "sha256": "e571ff063f7a538f9edbab470a8df19ce8a3466ef8c5801c6ca4335ad1ae1a6b"
+    },
+    {
+      "path": "/ankara/love-pilates-yenimahalle-ea91cf0f68/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/love-pilates-yenimahalle-ea91cf0f68/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/love-pilates-yenimahalle-ea91cf0f68/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/love-pilates-yenimahalle-ea91cf0f68/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/main-core-pilates-studio-cankaya-f48291a9d9/brand/og-0e8c3b2afb9b07f21f72.jpg",
+      "size": 137561,
+      "sha256": "0e8c3b2afb9b07f21f727cedb94197f953ae2d28b831c857f340ed4f20136b70"
+    },
+    {
+      "path": "/ankara/main-core-pilates-studio-cankaya-f48291a9d9/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/main-core-pilates-studio-cankaya-f48291a9d9/index.html",
+      "size": 9665,
+      "sha256": "77e7f614837c486d3e919557f8172056f7bba6dbb95a687d280f9787a766f123"
+    },
+    {
+      "path": "/ankara/main-core-pilates-studio-cankaya-f48291a9d9/kvkk.html",
+      "size": 4787,
+      "sha256": "d285cea2dab8bb45bb4d6e533fbf8801301b0c521bb9cd43ed516cb34fb06521"
+    },
+    {
+      "path": "/ankara/main-core-pilates-studio-cankaya-f48291a9d9/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/main-core-pilates-studio-cankaya-f48291a9d9/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/main-core-pilates-studio-cankaya-f48291a9d9/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/main-core-pilates-studio-cankaya-f48291a9d9/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/melodi-yoga-mat-pilates-cankaya-f5d6c177fd/brand/og-e10352c8b66a2fa07631.jpg",
+      "size": 118467,
+      "sha256": "e10352c8b66a2fa076315988db227944e7b9ded3c6341f8c9819a6565efa8915"
+    },
+    {
+      "path": "/ankara/melodi-yoga-mat-pilates-cankaya-f5d6c177fd/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/melodi-yoga-mat-pilates-cankaya-f5d6c177fd/index.html",
+      "size": 9844,
+      "sha256": "69e320b728dc944f999ab447d03b1a48e6e3eb76b625314d71eb2c559e5bff51"
+    },
+    {
+      "path": "/ankara/melodi-yoga-mat-pilates-cankaya-f5d6c177fd/kvkk.html",
+      "size": 4828,
+      "sha256": "611584e4264c7e3b2a92f4bfe6f5367d89034f02a979d47908cfda75fd3287c0"
+    },
+    {
+      "path": "/ankara/melodi-yoga-mat-pilates-cankaya-f5d6c177fd/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/melodi-yoga-mat-pilates-cankaya-f5d6c177fd/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/melodi-yoga-mat-pilates-cankaya-f5d6c177fd/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/melodi-yoga-mat-pilates-cankaya-f5d6c177fd/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/misss-pilates-studio-yenimahalle-30f13cffed/brand/og-67dd371ae1cc6e9604b9.jpg",
       "size": 133860,
       "sha256": "67dd371ae1cc6e9604b9e63f9c64dd3c592904982be59ba7b30cd3b95aa319a0"
@@ -4844,6 +6476,86 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/mizu-pilates-wellness-yenimahalle-b823ea8692/brand/og-76381381adce47d1f8ea.jpg",
+      "size": 130399,
+      "sha256": "76381381adce47d1f8eaa7d5a29190ba830a3b6ee6972bd1c8fd48994e3f9d84"
+    },
+    {
+      "path": "/ankara/mizu-pilates-wellness-yenimahalle-b823ea8692/index.html",
+      "size": 9869,
+      "sha256": "77c1a00fde989f6c43236142b317682ceff2dd609320389929d2595b844aaddd"
+    },
+    {
+      "path": "/ankara/mizu-pilates-wellness-yenimahalle-b823ea8692/kvkk.html",
+      "size": 4830,
+      "sha256": "1da33e736b729168a93ae6b197064203206c4676a6e55e938bd546f2a80890bc"
+    },
+    {
+      "path": "/ankara/mizu-pilates-wellness-yenimahalle-b823ea8692/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/mizu-pilates-wellness-yenimahalle-b823ea8692/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/mizu-pilates-wellness-yenimahalle-b823ea8692/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/mizu-pilates-wellness-yenimahalle-b823ea8692/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/mizu-pilates-wellness-yenimahalle-b823ea8692/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/mona-pilates-studio-etlik-kecioren-d9a30b0afa/brand/og-2fe1989c4e3b2a5a8b80.jpg",
+      "size": 133105,
+      "sha256": "2fe1989c4e3b2a5a8b80a24aad520c5453a8aea77385af25987b559aaba0dd29"
+    },
+    {
+      "path": "/ankara/mona-pilates-studio-etlik-kecioren-d9a30b0afa/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/mona-pilates-studio-etlik-kecioren-d9a30b0afa/index.html",
+      "size": 9682,
+      "sha256": "54c5743912346bde195675da849fab2c0591d307115e8d7803448acca3157430"
+    },
+    {
+      "path": "/ankara/mona-pilates-studio-etlik-kecioren-d9a30b0afa/kvkk.html",
+      "size": 4758,
+      "sha256": "8cac1e8a6f15ad6c898766c26ed3b574873805d91a0f9f9eb1222faffb7caae9"
+    },
+    {
+      "path": "/ankara/mona-pilates-studio-etlik-kecioren-d9a30b0afa/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/mona-pilates-studio-etlik-kecioren-d9a30b0afa/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/mona-pilates-studio-etlik-kecioren-d9a30b0afa/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/mona-pilates-studio-etlik-kecioren-d9a30b0afa/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/moona-pilates-ems-fitness-cankaya-70f4723942/brand/og-458e79a05455e11cf179.jpg",
       "size": 142478,
       "sha256": "458e79a05455e11cf179b3d9fd13719ef99bb74ac0bd28390e5703d1b82c9627"
@@ -4880,6 +6592,46 @@
     },
     {
       "path": "/ankara/moona-pilates-ems-fitness-cankaya-70f4723942/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/mrc-fight-pilates-studio-mamak-41e8c23b5a/brand/og-6721de1703c5d4d9e6b3.jpg",
+      "size": 144720,
+      "sha256": "6721de1703c5d4d9e6b3fdcbd989c380f108a41c8cea6f8a2aee0d8ed1efc1d6"
+    },
+    {
+      "path": "/ankara/mrc-fight-pilates-studio-mamak-41e8c23b5a/index.html",
+      "size": 9619,
+      "sha256": "ea34ad705d8f150a3adf9913d8ab39494ee19eba2c0db7b435914549ff60af3e"
+    },
+    {
+      "path": "/ankara/mrc-fight-pilates-studio-mamak-41e8c23b5a/kvkk.html",
+      "size": 4767,
+      "sha256": "348a2d395aec91893eff389496fec9738733a0f38df1597e1f846e9157c2ac44"
+    },
+    {
+      "path": "/ankara/mrc-fight-pilates-studio-mamak-41e8c23b5a/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/mrc-fight-pilates-studio-mamak-41e8c23b5a/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/mrc-fight-pilates-studio-mamak-41e8c23b5a/site-7138f43b374722d8ee01.css",
+      "size": 8787,
+      "sha256": "7138f43b374722d8ee01c5250d4b25d76059c858eec8c44955a59c2e3a7543a0"
+    },
+    {
+      "path": "/ankara/mrc-fight-pilates-studio-mamak-41e8c23b5a/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/mrc-fight-pilates-studio-mamak-41e8c23b5a/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
@@ -5004,6 +6756,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/niyo-pilates-salonu-cankaya-61b1228c79/brand/og-307f53beb5227ea47948.jpg",
+      "size": 132240,
+      "sha256": "307f53beb5227ea47948a3362e4f399c43ae4fb56b0bd4c3b2d4a7523a23d294"
+    },
+    {
+      "path": "/ankara/niyo-pilates-salonu-cankaya-61b1228c79/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/niyo-pilates-salonu-cankaya-61b1228c79/index.html",
+      "size": 9607,
+      "sha256": "39c8e53214c903ee23081d214612e2c599be82fa4a36465a0f51b5c4aa52c0b3"
+    },
+    {
+      "path": "/ankara/niyo-pilates-salonu-cankaya-61b1228c79/kvkk.html",
+      "size": 4722,
+      "sha256": "d379b6f4cde3935a6078d42b835737f2d15ea3606c4b15bbd8264f21670ef782"
+    },
+    {
+      "path": "/ankara/niyo-pilates-salonu-cankaya-61b1228c79/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/niyo-pilates-salonu-cankaya-61b1228c79/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/niyo-pilates-salonu-cankaya-61b1228c79/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/niyo-pilates-salonu-cankaya-61b1228c79/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/nt-yoga-studyosu-cankaya-366db18314/brand/og-06aba01b8f5c919618f4.jpg",
       "size": 111638,
       "sha256": "06aba01b8f5c919618f44709cdff51cf1731b9808233353c906074078cb6d65d"
@@ -5124,6 +6916,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992/brand/og-0118ddd45964e1c21a92.jpg",
+      "size": 151172,
+      "sha256": "0118ddd45964e1c21a9264bf27659a3eac6fde81244d63803f796183c7606cd9"
+    },
+    {
+      "path": "/ankara/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992/index.html",
+      "size": 10242,
+      "sha256": "28960050703bba9d8da02a3a241e1b750d0b2618e46eff1bf54047cf2a20a292"
+    },
+    {
+      "path": "/ankara/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992/kvkk.html",
+      "size": 5168,
+      "sha256": "23cebdeb0f79f24c1da8a899cb19f179f6fb714b8b60f23648ea3605079e8ed4"
+    },
+    {
+      "path": "/ankara/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/paze-pilates-cankaya-0d4b44ddfa/brand/og-c0de7fe820b0cccc4346.jpg",
       "size": 126137,
       "sha256": "c0de7fe820b0cccc4346eaf5af71584b9c757605f13417c056e3d25684f29e8c"
@@ -5160,6 +6992,46 @@
     },
     {
       "path": "/ankara/paze-pilates-cankaya-0d4b44ddfa/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/peak-pilates-house-cankaya-7a8a1feae7/brand/og-eac8f940a308a6124608.jpg",
+      "size": 131809,
+      "sha256": "eac8f940a308a61246087f86e38d03354c6a701a09dc42a4e4f2851a174a70c6"
+    },
+    {
+      "path": "/ankara/peak-pilates-house-cankaya-7a8a1feae7/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/peak-pilates-house-cankaya-7a8a1feae7/index.html",
+      "size": 9602,
+      "sha256": "4dba13fc764ee156906df53516fb3779a68cf197773e2bb71e011f14313bbcd0"
+    },
+    {
+      "path": "/ankara/peak-pilates-house-cankaya-7a8a1feae7/kvkk.html",
+      "size": 4709,
+      "sha256": "8ebabb103bc3687600da3fcf6dd649440094ec7034ad8bbda9d267bbc6a9c969"
+    },
+    {
+      "path": "/ankara/peak-pilates-house-cankaya-7a8a1feae7/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/peak-pilates-house-cankaya-7a8a1feae7/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/peak-pilates-house-cankaya-7a8a1feae7/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/peak-pilates-house-cankaya-7a8a1feae7/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
@@ -5484,6 +7356,126 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/refresh-pilates-etimesgut-57bfe76acf/brand/og-8db446ce63ce7f763543.jpg",
+      "size": 129064,
+      "sha256": "8db446ce63ce7f763543ed8df41634bdb00cd67c4656cac636f034964933650f"
+    },
+    {
+      "path": "/ankara/refresh-pilates-etimesgut-57bfe76acf/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/refresh-pilates-etimesgut-57bfe76acf/index.html",
+      "size": 9554,
+      "sha256": "6efbf83d218bc081db31251c49b777a441b2c773352d270f6a78b9823084657b"
+    },
+    {
+      "path": "/ankara/refresh-pilates-etimesgut-57bfe76acf/kvkk.html",
+      "size": 4682,
+      "sha256": "dedd7f734cbd1aa2703212ce1d82c149e6f756382d731fa880bf9fee47b92987"
+    },
+    {
+      "path": "/ankara/refresh-pilates-etimesgut-57bfe76acf/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/refresh-pilates-etimesgut-57bfe76acf/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/refresh-pilates-etimesgut-57bfe76acf/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/refresh-pilates-etimesgut-57bfe76acf/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517/brand/og-b9f40cf344d7eb6ae23a.jpg",
+      "size": 145790,
+      "sha256": "b9f40cf344d7eb6ae23a35cfae4024ec5c4c74d774820fb122d4b4dc815f7b2d"
+    },
+    {
+      "path": "/ankara/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517/index.html",
+      "size": 9829,
+      "sha256": "6fb612c2913ed1e8935754af23d9579e6c6fd1c85652db6f14cf0cc8e9408658"
+    },
+    {
+      "path": "/ankara/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517/kvkk.html",
+      "size": 4941,
+      "sha256": "325f1bddefdd16fbf3abc48c4e869b2c7aff0114cc5722ee6766801f71ecaf5c"
+    },
+    {
+      "path": "/ankara/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/restore-ayurveda-cankaya-12ff21a028/brand/og-83588adf9a0a96ab96d5.jpg",
+      "size": 123655,
+      "sha256": "83588adf9a0a96ab96d549ada0957750516583203e1f3235d8fe6a4e8f953b1f"
+    },
+    {
+      "path": "/ankara/restore-ayurveda-cankaya-12ff21a028/index.html",
+      "size": 9499,
+      "sha256": "897228b3096a961e01fc703180209141592ffe066d25ffd856b1dc28986dda25"
+    },
+    {
+      "path": "/ankara/restore-ayurveda-cankaya-12ff21a028/kvkk.html",
+      "size": 4583,
+      "sha256": "f2abcd7971b30428293195c9b4a44bd2dbc42e9ec798528c9af03d21d97b286b"
+    },
+    {
+      "path": "/ankara/restore-ayurveda-cankaya-12ff21a028/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/restore-ayurveda-cankaya-12ff21a028/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/restore-ayurveda-cankaya-12ff21a028/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/restore-ayurveda-cankaya-12ff21a028/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/restore-ayurveda-cankaya-12ff21a028/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/rset-athletic-cankaya-14e29f8413/brand/og-772a848f5e9adef32098.jpg",
       "size": 128328,
       "sha256": "772a848f5e9adef320984036f32436878a5804bb10107d5c97ba86fdf83cb54a"
@@ -5520,6 +7512,126 @@
     },
     {
       "path": "/ankara/rset-athletic-cankaya-14e29f8413/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/s-pilates-wellness-studio-kecioren-c99d510587/brand/og-bb9d5f2a6f92e4198589.jpg",
+      "size": 133597,
+      "sha256": "bb9d5f2a6f92e419858901334abd89eae6205407f1e12182af69ccc206c4d424"
+    },
+    {
+      "path": "/ankara/s-pilates-wellness-studio-kecioren-c99d510587/index.html",
+      "size": 9905,
+      "sha256": "20206f2e84bb6049ab6e162613b807ce2773d97bc598bf662c5307d4a7747353"
+    },
+    {
+      "path": "/ankara/s-pilates-wellness-studio-kecioren-c99d510587/kvkk.html",
+      "size": 4866,
+      "sha256": "9aac8bf14495a6e4b1123993713604bfc0fad7092505284038a0973ec3fa1ced"
+    },
+    {
+      "path": "/ankara/s-pilates-wellness-studio-kecioren-c99d510587/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/s-pilates-wellness-studio-kecioren-c99d510587/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/s-pilates-wellness-studio-kecioren-c99d510587/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/s-pilates-wellness-studio-kecioren-c99d510587/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/s-pilates-wellness-studio-kecioren-c99d510587/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/sadhana-yoga-ankara-cankaya-0d4eff0bfe/brand/og-4bac42276d7c6107975c.jpg",
+      "size": 107035,
+      "sha256": "4bac42276d7c6107975ce76c810e0bfb2316da76dd582dd8c2bbc4f3cdcb6cbf"
+    },
+    {
+      "path": "/ankara/sadhana-yoga-ankara-cankaya-0d4eff0bfe/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/sadhana-yoga-ankara-cankaya-0d4eff0bfe/index.html",
+      "size": 9483,
+      "sha256": "1cfc62fa66afad3d2262a06cf636e6c3a8dd489c94a14b508e2b75c8fa31ddba"
+    },
+    {
+      "path": "/ankara/sadhana-yoga-ankara-cankaya-0d4eff0bfe/kvkk.html",
+      "size": 4559,
+      "sha256": "452dd8d0b08602c172cfc4697e436972882a72677538493a84d6a659d0cdcd2d"
+    },
+    {
+      "path": "/ankara/sadhana-yoga-ankara-cankaya-0d4eff0bfe/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/sadhana-yoga-ankara-cankaya-0d4eff0bfe/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/sadhana-yoga-ankara-cankaya-0d4eff0bfe/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/sadhana-yoga-ankara-cankaya-0d4eff0bfe/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/say-studio-ankara-etimesgut-2cd8297a55/brand/og-5455a6d0baaacfe75096.jpg",
+      "size": 123300,
+      "sha256": "5455a6d0baaacfe75096ea4a9b988d8884d7138382c7827a45c941b7e489271e"
+    },
+    {
+      "path": "/ankara/say-studio-ankara-etimesgut-2cd8297a55/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/say-studio-ankara-etimesgut-2cd8297a55/index.html",
+      "size": 9436,
+      "sha256": "ac8eff10ec024ccfdbbdaa481df9ae562a3484ffd57c3ab59bf0e7ec51b4b683"
+    },
+    {
+      "path": "/ankara/say-studio-ankara-etimesgut-2cd8297a55/kvkk.html",
+      "size": 4545,
+      "sha256": "92d140a2ce30e61c152a5a1a224322dec77a1be2f4b2561afeb1d4a545dd97d4"
+    },
+    {
+      "path": "/ankara/say-studio-ankara-etimesgut-2cd8297a55/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/say-studio-ankara-etimesgut-2cd8297a55/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/say-studio-ankara-etimesgut-2cd8297a55/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/say-studio-ankara-etimesgut-2cd8297a55/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
@@ -5684,6 +7796,46 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c/brand/og-09cf9b7fa2b51fe4de48.jpg",
+      "size": 141663,
+      "sha256": "09cf9b7fa2b51fe4de488e1f5307cb7f7ba9e13e265dfecc184f9fe935e9aa65"
+    },
+    {
+      "path": "/ankara/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c/index.html",
+      "size": 10080,
+      "sha256": "bc66bd8fb0e088ee5cf82a5db92d8d11aacb4d8992b440bcc3fa491e260541fb"
+    },
+    {
+      "path": "/ankara/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c/kvkk.html",
+      "size": 5045,
+      "sha256": "a99e88171c723a35e073ba62f605cf9aac9c4ab9d623b99314459a3291fedfb8"
+    },
+    {
+      "path": "/ankara/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/so-chill-pilates-studio-yenimahalle-1ed49423f2/brand/og-ce0cff6c22445807fd4a.jpg",
       "size": 134230,
       "sha256": "ce0cff6c22445807fd4acc227a3720caddfd3d67185b6ee227a1c3cee15bbbea"
@@ -5804,6 +7956,46 @@
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
+      "path": "/ankara/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d/brand/og-030620684ede92d34f8a.jpg",
+      "size": 145270,
+      "sha256": "030620684ede92d34f8a9ea37c7a72a3af8940c4fbf9510e866f7e0bea8109c9"
+    },
+    {
+      "path": "/ankara/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d/index.html",
+      "size": 9867,
+      "sha256": "ca4782cb5b48ab586437713e453c254a01cdcc4f648e6e9adeb578c0b07bc130"
+    },
+    {
+      "path": "/ankara/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d/kvkk.html",
+      "size": 4953,
+      "sha256": "af62c369373de813e39ea1321ed0fecb581de1091615b76d989eecc806e582cd"
+    },
+    {
+      "path": "/ankara/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
       "path": "/ankara/talents-cimnastik-yoga-ve-pilates-cankaya-f2f3c1fda6/brand/og-ae5fbd351a1237d1c354.jpg",
       "size": 153932,
       "sha256": "ae5fbd351a1237d1c3543797185df9ff900e7e8a8dece0ebec61066c0f20112f"
@@ -5840,6 +8032,86 @@
     },
     {
       "path": "/ankara/talents-cimnastik-yoga-ve-pilates-cankaya-f2f3c1fda6/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/tara-pilates-cankaya-2ebefd4778/brand/og-064e4d89fb87ead60a36.jpg",
+      "size": 125507,
+      "sha256": "064e4d89fb87ead60a369b8870fe3b14cf6c729102b927bfffdcea392c33753c"
+    },
+    {
+      "path": "/ankara/tara-pilates-cankaya-2ebefd4778/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/tara-pilates-cankaya-2ebefd4778/index.html",
+      "size": 9550,
+      "sha256": "b4bf0a7881a6776d487a1e7b2e1025e65732c89f0b3e5e8a9bfeeb600f0263cd"
+    },
+    {
+      "path": "/ankara/tara-pilates-cankaya-2ebefd4778/kvkk.html",
+      "size": 4631,
+      "sha256": "16b2660c167a7bbfeddf52784765a1919500c8b97244307aae8bd875f6df6700"
+    },
+    {
+      "path": "/ankara/tara-pilates-cankaya-2ebefd4778/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/tara-pilates-cankaya-2ebefd4778/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/tara-pilates-cankaya-2ebefd4778/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/tara-pilates-cankaya-2ebefd4778/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/teaser-pilates-studio-sincan-1b35dc3820/brand/og-1c498887873f05f1f617.jpg",
+      "size": 133326,
+      "sha256": "1c498887873f05f1f617ff46f11e3ca95ff8ccde05a78c0447d87b6a03a3ad40"
+    },
+    {
+      "path": "/ankara/teaser-pilates-studio-sincan-1b35dc3820/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/teaser-pilates-studio-sincan-1b35dc3820/index.html",
+      "size": 9630,
+      "sha256": "3e2288fedf5b2245967fc6e2de923e78314094020d6a603a83ebc1a42b4847f8"
+    },
+    {
+      "path": "/ankara/teaser-pilates-studio-sincan-1b35dc3820/kvkk.html",
+      "size": 4736,
+      "sha256": "f8e57d1626f9e365d89e77840e21321bd45b3004e90ac29a273c3b0ac5a4a98b"
+    },
+    {
+      "path": "/ankara/teaser-pilates-studio-sincan-1b35dc3820/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/teaser-pilates-studio-sincan-1b35dc3820/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/teaser-pilates-studio-sincan-1b35dc3820/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/teaser-pilates-studio-sincan-1b35dc3820/studio_props_cork_1796830813181-a043c538d3-1024.webp",
       "size": 124536,
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
@@ -6000,6 +8272,46 @@
     },
     {
       "path": "/ankara/trend-pro-terapi-reformer-pilates-yenikent-sube-sincan-228cf91113/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/tria-pilates-studyo-cankaya-8ce621ba14/brand/og-f4810105b6dae46def67.jpg",
+      "size": 125895,
+      "sha256": "f4810105b6dae46def67eb1fc4c8446b60289aeb3f9f678c0da12805562980dc"
+    },
+    {
+      "path": "/ankara/tria-pilates-studyo-cankaya-8ce621ba14/index.html",
+      "size": 9760,
+      "sha256": "fcd1035bdacb0c863c553a408564d8769d514283554918a071682c7c934dc4d4"
+    },
+    {
+      "path": "/ankara/tria-pilates-studyo-cankaya-8ce621ba14/kvkk.html",
+      "size": 4731,
+      "sha256": "4c7b63bdc77e23924744db391b6c8394079405e3990ac43c5c3930e715f6bb8b"
+    },
+    {
+      "path": "/ankara/tria-pilates-studyo-cankaya-8ce621ba14/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/tria-pilates-studyo-cankaya-8ce621ba14/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/tria-pilates-studyo-cankaya-8ce621ba14/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/tria-pilates-studyo-cankaya-8ce621ba14/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/tria-pilates-studyo-cankaya-8ce621ba14/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
       "size": 81722,
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
@@ -6244,6 +8556,126 @@
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
+      "path": "/ankara/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae/brand/og-5926f437091186131e75.jpg",
+      "size": 155821,
+      "sha256": "5926f437091186131e75619b9cf747ca48784ba0597a1a94bb7fba5e7657b71a"
+    },
+    {
+      "path": "/ankara/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae/index.html",
+      "size": 9958,
+      "sha256": "20336cd5cbc12d857279ab0c1586dc64b997a5a7455fd795da103a3ae0f3eb39"
+    },
+    {
+      "path": "/ankara/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae/kvkk.html",
+      "size": 5067,
+      "sha256": "b24faf3e2c7078aabef6daba6df207e8a2fe86f6d35f3adab4e0238c6b06ef37"
+    },
+    {
+      "path": "/ankara/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/viva-da-pilates-studio-cankaya-b175a5d35b/brand/og-5c74077a0d5e4fa0e699.jpg",
+      "size": 134481,
+      "sha256": "5c74077a0d5e4fa0e69904c8def5439e77b382669cab4fd31af731d0811645c7"
+    },
+    {
+      "path": "/ankara/viva-da-pilates-studio-cankaya-b175a5d35b/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/viva-da-pilates-studio-cankaya-b175a5d35b/index.html",
+      "size": 9662,
+      "sha256": "27f234a70451d9f24fa9ff5d2e3d61cff43a18f4c6b79900c6e96c43083c5bdc"
+    },
+    {
+      "path": "/ankara/viva-da-pilates-studio-cankaya-b175a5d35b/kvkk.html",
+      "size": 4761,
+      "sha256": "fc2bf862c1239b672390fc4c579ec0d322dfb47e03e9960f624636858114d1ed"
+    },
+    {
+      "path": "/ankara/viva-da-pilates-studio-cankaya-b175a5d35b/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/viva-da-pilates-studio-cankaya-b175a5d35b/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/viva-da-pilates-studio-cankaya-b175a5d35b/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/viva-da-pilates-studio-cankaya-b175a5d35b/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a/brand/og-7cf748aa7a46e560a2f0.jpg",
+      "size": 134709,
+      "sha256": "7cf748aa7a46e560a2f0ec43666ddf00c9cef2ff4f6bd265a451c360bbd43ded"
+    },
+    {
+      "path": "/ankara/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a/index.html",
+      "size": 9679,
+      "sha256": "e42d70cd96a8da7cbef3cbe0b6b04a092142e41f32a643fdfa375ec4a0712176"
+    },
+    {
+      "path": "/ankara/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a/kvkk.html",
+      "size": 4767,
+      "sha256": "e235d06835e3927c718ccd6d3a479fe6f9f746a340c757ef228c1010615cd34c"
+    },
+    {
+      "path": "/ankara/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/west-fizyoterapi-pilates-cankaya-b75281aeda/brand/og-495a39fed16963e91eb0.jpg",
       "size": 130229,
       "sha256": "495a39fed16963e91eb026dc083a981e203c1f1612f5eb87e3ed2f09eb79a583"
@@ -6484,6 +8916,46 @@
       "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
     },
     {
+      "path": "/ankara/yogasa-yoga-studio-cankaya-d54ed39e60/brand/og-d130e37d94ed60c5d3fd.jpg",
+      "size": 113540,
+      "sha256": "d130e37d94ed60c5d3fde434e0d7a70ea65d9258c018302b342938eb84a0c8fa"
+    },
+    {
+      "path": "/ankara/yogasa-yoga-studio-cankaya-d54ed39e60/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/yogasa-yoga-studio-cankaya-d54ed39e60/index.html",
+      "size": 9687,
+      "sha256": "abdda95cbf396cfb472bc7ccc00aba6319707cd53dfe36aa314c2129b01b4a5b"
+    },
+    {
+      "path": "/ankara/yogasa-yoga-studio-cankaya-d54ed39e60/kvkk.html",
+      "size": 4709,
+      "sha256": "1bc9259186763206a6858a23802638fc8154be296c4000ad6907973381ae37f6"
+    },
+    {
+      "path": "/ankara/yogasa-yoga-studio-cankaya-d54ed39e60/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/yogasa-yoga-studio-cankaya-d54ed39e60/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/yogasa-yoga-studio-cankaya-d54ed39e60/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/yogasa-yoga-studio-cankaya-d54ed39e60/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/ankara/yuksel-baydar-pilates-salonu-kecioren-af627e087a/brand/og-074848914f371ca96d48.jpg",
       "size": 141853,
       "sha256": "074848914f371ca96d48ad83e465413560fb940e9ac16444f1b16c33eaf3f808"
@@ -6524,14 +8996,174 @@
       "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
     },
     {
+      "path": "/ankara/yum-yoga-studio-cankaya-adbeddf163/brand/og-502cae12a22d8c855491.jpg",
+      "size": 110050,
+      "sha256": "502cae12a22d8c8554918e24bb3f4370b66198f2d4121b77913d626e86508fb9"
+    },
+    {
+      "path": "/ankara/yum-yoga-studio-cankaya-adbeddf163/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/yum-yoga-studio-cankaya-adbeddf163/index.html",
+      "size": 9488,
+      "sha256": "3300387f149211d1e0234320c8760849409afeb78fee897143e76c8cbe269d24"
+    },
+    {
+      "path": "/ankara/yum-yoga-studio-cankaya-adbeddf163/kvkk.html",
+      "size": 4570,
+      "sha256": "247c0879170fb57075da19f5db0d2b2fad8c4060a9fdffe129ca6f68fd1fc138"
+    },
+    {
+      "path": "/ankara/yum-yoga-studio-cankaya-adbeddf163/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/yum-yoga-studio-cankaya-adbeddf163/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/yum-yoga-studio-cankaya-adbeddf163/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/yum-yoga-studio-cankaya-adbeddf163/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/zen-pilates-yenimahalle-7987db77bd/brand/og-b7f584e0e46ab33e88c9.jpg",
+      "size": 124758,
+      "sha256": "b7f584e0e46ab33e88c9ec42c7cca9d7182f65596e2aef66cb6a1943fc2e1e95"
+    },
+    {
+      "path": "/ankara/zen-pilates-yenimahalle-7987db77bd/hero_reformer_studio_1796819527894-d6b4932f7c-1376.webp",
+      "size": 89718,
+      "sha256": "a5460781d96bc59a0eeeafe386313f773154413d18717cee7cf1de85fe53d7da"
+    },
+    {
+      "path": "/ankara/zen-pilates-yenimahalle-7987db77bd/index.html",
+      "size": 9547,
+      "sha256": "e5555278e311c1336b87cbbd51b747487429dda586b272ecce0e287212edb0e9"
+    },
+    {
+      "path": "/ankara/zen-pilates-yenimahalle-7987db77bd/kvkk.html",
+      "size": 4646,
+      "sha256": "9ff7c50c3ae1a501aca5cfd947dea3860b3aeec2df986fc7be8f25b7ae3e8efe"
+    },
+    {
+      "path": "/ankara/zen-pilates-yenimahalle-7987db77bd/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/zen-pilates-yenimahalle-7987db77bd/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/zen-pilates-yenimahalle-7987db77bd/site-111242edf12c05f5545f.css",
+      "size": 8787,
+      "sha256": "111242edf12c05f5545f7bc69d9dbdb26b28736d3baae1136722aba3ecc233ef"
+    },
+    {
+      "path": "/ankara/zen-pilates-yenimahalle-7987db77bd/studio_props_cork_1796830813181-a043c538d3-1024.webp",
+      "size": 124536,
+      "sha256": "0a89eb6c3524e0be6ded8d9238712261bdddd41ef5ebd5d9468c0dac0ca21822"
+    },
+    {
+      "path": "/ankara/zhen-meditation-etimesgut-45b78f216b/brand/og-e968094cb25b58849afa.jpg",
+      "size": 108766,
+      "sha256": "e968094cb25b58849afa7081794f957712e0ef07346a60cac7295f59c173ab17"
+    },
+    {
+      "path": "/ankara/zhen-meditation-etimesgut-45b78f216b/class_mat_yoga_1796819530736-a85dfec7e4-1200.webp",
+      "size": 71936,
+      "sha256": "3a51bf62df9d73d25d747970ba551e4f2d4e6495bbf8d5962902edf835ca7f7d"
+    },
+    {
+      "path": "/ankara/zhen-meditation-etimesgut-45b78f216b/index.html",
+      "size": 9581,
+      "sha256": "82e738f00e1f86497876c2883bd307af66a0bd31a1d21fdc9e5db2601e356872"
+    },
+    {
+      "path": "/ankara/zhen-meditation-etimesgut-45b78f216b/kvkk.html",
+      "size": 4670,
+      "sha256": "fab0454574e595e9727d0a094408c776dbcb6960a668c7e940c8214ff423cfb8"
+    },
+    {
+      "path": "/ankara/zhen-meditation-etimesgut-45b78f216b/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/zhen-meditation-etimesgut-45b78f216b/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/zhen-meditation-etimesgut-45b78f216b/site-99effb0a3c1a288be804.css",
+      "size": 8787,
+      "sha256": "99effb0a3c1a288be8045f8fe2d4183e1ea35fe62216c582c85a72a315631542"
+    },
+    {
+      "path": "/ankara/zhen-meditation-etimesgut-45b78f216b/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
+      "path": "/ankara/zinde-egzersiz-danismanlik-cankaya-95f74fddf5/brand/og-ea83eed79069f5f1092e.jpg",
+      "size": 135910,
+      "sha256": "ea83eed79069f5f1092e08d2e5fa542a837c3d8f237733e91b9cda7ca586c8e3"
+    },
+    {
+      "path": "/ankara/zinde-egzersiz-danismanlik-cankaya-95f74fddf5/index.html",
+      "size": 9862,
+      "sha256": "c27dfd58ab71473fc955b33060df20bd38431684976cb8dc6e90695cfdc12b6a"
+    },
+    {
+      "path": "/ankara/zinde-egzersiz-danismanlik-cankaya-95f74fddf5/kvkk.html",
+      "size": 4840,
+      "sha256": "61ded85cef966791595516c6b1a4cc4e665295611498e0b1eea68b8bc92bd2c8"
+    },
+    {
+      "path": "/ankara/zinde-egzersiz-danismanlik-cankaya-95f74fddf5/OFL.txt",
+      "size": 4404,
+      "sha256": "b6b2292aa580937fb63796878d65a027a27f8c3db2d97601d0c34d9031f4ca17"
+    },
+    {
+      "path": "/ankara/zinde-egzersiz-danismanlik-cankaya-95f74fddf5/serif.ttf",
+      "size": 70012,
+      "sha256": "498efd461f6ddfcb7a111bf9a565709d2085d48201d501ead960d93e84ffbb88"
+    },
+    {
+      "path": "/ankara/zinde-egzersiz-danismanlik-cankaya-95f74fddf5/site-1b22f23cca003c9c6ecc.css",
+      "size": 8787,
+      "sha256": "1b22f23cca003c9c6eccf1cff7c5085b17a10020a2c7108ca28bd7f9b3ced183"
+    },
+    {
+      "path": "/ankara/zinde-egzersiz-danismanlik-cankaya-95f74fddf5/studio_changing_sanctuary_1796830813983-862951d588-1200.webp",
+      "size": 68656,
+      "sha256": "f537e32031a25f98b6039de9a44779dfcc46b351b149702fc946da2e70e2cb53"
+    },
+    {
+      "path": "/ankara/zinde-egzersiz-danismanlik-cankaya-95f74fddf5/studio_lounge_tea_1796830809868-76846e92ac-1200.webp",
+      "size": 81722,
+      "sha256": "b03af51abb7175efff8e4b5f6d00c02e850917e233548fe1d4e4d397c81cd38c"
+    },
+    {
       "path": "/demos.json",
-      "size": 57663,
-      "sha256": "946f551a60422c3e1bf8c26943a47dcda768cba50647d1a4d2fcd6ddb9fd6d86"
+      "size": 68664,
+      "sha256": "b570b4507117162328ce5c0382a08705a059132314306d8f51f8e3a99103e603"
     },
     {
       "path": "/index.html",
-      "size": 65145,
-      "sha256": "2f92cecb66ba3e3016934fb8c91f2d468435c0bcef76d51ff220901387e5cbcd"
+      "size": 76170,
+      "sha256": "f82dfdf0e498f820f6881829e80a01f49850bf0b30faae7aec896c78f26caeca"
     },
     {
       "path": "/pilates/aa-pilates-studio-cankaya-c96abf67b9/assets/index-fNN5Zsu-.js",
