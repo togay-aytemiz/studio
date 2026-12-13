@@ -38,15 +38,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/the-pilates-studio-etimesgut-7e8bec5529.png",
         "ready": true,
-        "sha256": "4fbf9292de880e980f8af112389ff29c10b35769d966953f615c978e11b5149a",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "fbcc958ed7531f1a38b329686a6a5fc8a2699b093925c120dac9309caa024e88",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/the-pilates-studio-etimesgut-7e8bec5529/"
       }
     },
@@ -81,15 +81,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/ncm-fight-academy-2-batikent-yenimahalle-35671a02ed.png",
         "ready": true,
-        "sha256": "ffa28411e220e7236255d8e99d29e7fe8cd18346c12891f222a1e274f0803afd",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "a36014ed4d97390f8449f92aa1fc5bcf366a5012a8ac9dda673c5e33ae68f89c",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/ncm-fight-academy-2-batikent-yenimahalle-35671a02ed/"
       }
     },
@@ -124,15 +124,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/mono-pilates-studio-cankaya-9792722707.png",
         "ready": true,
-        "sha256": "573819dffcd9821ccd02c26ddab4424a41df1e2930503ed74ea3d8036b644ad4",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "fb97b69454af51db6fb8f596c1030d096c3275f02fecb20444551ea17ecdeaf2",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/mono-pilates-studio-cankaya-9792722707/"
       }
     },
@@ -167,15 +167,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/lotus-pilates-ovacik-kecioren-052112c01c.png",
         "ready": true,
-        "sha256": "6c743a5bcfbe967c1db3044629e15c71c11ba115c6222823f69fbb2e71ab09e4",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "b05a8a7074a5a57af6ffa6ccb9766a5729cc4892b5e67cd40c77113ed3e0d0ff",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/lotus-pilates-ovacik-kecioren-052112c01c/"
       }
     },
@@ -210,15 +210,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/elmas-pilates-studyo-yenimahalle-63e45fc22c.png",
         "ready": true,
-        "sha256": "285031f434a65dc3af51b5b0d3d62763fade91c87fb2e739adb9430f46d49e63",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "8a707bed8e379b0b246abc3f2fbfd0e2678845840ecb8a181ba95e8162c095bf",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/elmas-pilates-studyo-yenimahalle-63e45fc22c/"
       }
     },
@@ -253,15 +253,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/lauro-pilates-yenimahalle-663544b2cc.png",
         "ready": true,
-        "sha256": "68fb7bdc7164a6410bb4fc83ae4b7b00fae47620e7d3257a73775d195cd60a2c",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "76dd3e76ae032e2091d9e8f1735573ea76a611070f0197847beb9ebed681a288",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/lauro-pilates-yenimahalle-663544b2cc/"
       }
     },
@@ -296,15 +296,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/luxas-pilates-etlik-kecioren-a7497325ff.png",
         "ready": true,
-        "sha256": "c189f6c51ea661ef499b3e3939c426602e204592a0b7215719b3969c27f4ead6",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "c0a082597a67edd3f476648241552454f4aa10bdc57f8bf70274a567b586f4ee",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/luxas-pilates-etlik-kecioren-a7497325ff/"
       }
     },
@@ -339,15 +339,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/melo-pilates-studio-cankaya-75f8ad8b65.png",
         "ready": true,
-        "sha256": "61238a76834b3369b633bab926cf87825fc665483c0d330c8a4e7ab66f1f1e45",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "cde2f82f2b975b197581a45d779ca08515611640bc6a5bec535bae0ad20a622a",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/melo-pilates-studio-cankaya-75f8ad8b65/"
       }
     },
@@ -382,15 +382,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/tuu-pilates-cankaya-e33fbb16f7.png",
         "ready": true,
-        "sha256": "656b18a77443012adc438cbe4cd4513be381e60c98dc329f3e1b566af909f5cc",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "6ec9bc447266e2cc31e0af054085a083c15ab76f65cb66cf27276595b015856a",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/tuu-pilates-cankaya-e33fbb16f7/"
       }
     },
@@ -425,15 +425,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/line-pilates-studio-cankaya-fb6531a3b3.png",
         "ready": true,
-        "sha256": "ae58469d87878c2898c6e59f4e1ba5fdae5758d93d63cca56d994c3c69d2ee6d",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "86c19b6977f4ac1ecc925e80e1ddcb88a7293deb49961cdb4b9a0e45242c2e6b",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/line-pilates-studio-cankaya-fb6531a3b3/"
       }
     },
@@ -468,15 +468,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/luna-pilates-studio-pursaklar-c4c24ddff0.png",
         "ready": true,
-        "sha256": "270c1f46691429352f98d0e00ea7056cdcd60a2569cadefa839971691bfad78c",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "725d76eb84f75acc128d6680c16791305dd113a83df064d2bb4ff68545e96132",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/luna-pilates-studio-pursaklar-c4c24ddff0/"
       }
     },
@@ -511,15 +511,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/venus-pilates-kecioren-44c37c6a10.png",
         "ready": true,
-        "sha256": "0e914b1af2bf736b031c674bcfb6afcf3252c532d1ea99cddf92c4c31f41ef6e",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "cb9bd6c12f984b8b138a9195b9262c2be97ea321af9e5956a203a7aad1b59f61",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/venus-pilates-kecioren-44c37c6a10/"
       }
     },
@@ -554,15 +554,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/sorelle-pilates-studio-etimesgut-bd8ffa86d4.png",
         "ready": true,
-        "sha256": "8f1fd0c1ab2d0b6c72abd1d18e106aeb46484d2531ea10d1ce7ebf948fbe6c83",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "c3b43bab803aa7ca05a97a565d11a392ee21f1d8120a76345bdb1e2f5d5104a6",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/sorelle-pilates-studio-etimesgut-bd8ffa86d4/"
       }
     },
@@ -597,15 +597,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/always-pilates-studio-cankaya-c6ad9a9d48.png",
         "ready": true,
-        "sha256": "042bb0f6d98e2b5de439c72dd05f9283e790b9e31ca84e4e13246585fe1906d1",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "e07dd5325eb5e003aa183148fe69aae189b87ebaffd10583538c29ce7e25426f",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/always-pilates-studio-cankaya-c6ad9a9d48/"
       }
     },
@@ -640,15 +640,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/ari-pilates-studyo-kecioren-10b7038be8.png",
         "ready": true,
-        "sha256": "6d75d074520625131c1463976dc01d0b0ecd885768c1556d47ff00f419a3dbea",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "8d300c9017a014e88c8b89757303c71c525cad994f16aa5ae515b770dd670add",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/ari-pilates-studyo-kecioren-10b7038be8/"
       }
     },
@@ -683,15 +683,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/joyy-pilates-studio-subayevleri-kecioren-e3c1f121fb.png",
         "ready": true,
-        "sha256": "481bd52f1f4950f747b5e519fddd6eaf4966e8c2d9257ab429e6ba7f6f6b1772",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "65c020741edb50a87d59ef6edd92996f5dbd39b6efa93a810561fb53277760a2",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/joyy-pilates-studio-subayevleri-kecioren-e3c1f121fb/"
       }
     },
@@ -726,15 +726,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/the-pilatesclass-studio-etimesgut-4c4a80f7ad.png",
         "ready": true,
-        "sha256": "266a88430e5faefe812ea709e4ce337eea0121cd6c1fc1faba8334bd92231366",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "3ae08afdb5af4d016dcd89a0125c707bc73516b7b96fa304e6c50ea96125996b",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/the-pilatesclass-studio-etimesgut-4c4a80f7ad/"
       }
     },
@@ -769,15 +769,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/h-e-pilates-golbasi-golbasi-aeb468d455.png",
         "ready": true,
-        "sha256": "5882f5d61b67046320938cb02de131a2acee04893b8073a8207a95587c47f370",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "b752f0f9080942da31a889083989032e9296a28b1bd92f87eb5e6b8f317e3004",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/h-e-pilates-golbasi-golbasi-aeb468d455/"
       }
     },
@@ -812,15 +812,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/limon-pilates-kecioren-8d2254b6b2.png",
         "ready": true,
-        "sha256": "77eb4d66c45d7415ffe7267ac6929500b90cd45d7150383b403a2718707b95bf",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "6f66a6895a1ec3eed60cb4f77a36b93f405d2eeca463b91e742a3ede730f8d06",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/limon-pilates-kecioren-8d2254b6b2/"
       }
     },
@@ -855,15 +855,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/seyma-toker-pilates-kecioren-f46e6ad16d.png",
         "ready": true,
-        "sha256": "919ad6ea3363ba744f0aaec0e192c3f9a612b74526ab14bd1cfdb0f04b4b83f9",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "53e25a46849476879af92196532e12b5e7859b905cb97b2195f7bef9fa934bbf",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/seyma-toker-pilates-kecioren-f46e6ad16d/"
       }
     },
@@ -898,15 +898,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/gul-pilates-studyosu-pursaklar-b20881b8ae.png",
         "ready": true,
-        "sha256": "720a16e6cf7fdb74976ac08e3a393e332713e035a1e88a8d75d34d7bf508f0d9",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "8f1439bce7e37c80e6ce48101bdb9968ab340217d47d4e0a5bb6d8133b1186c1",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/gul-pilates-studyosu-pursaklar-b20881b8ae/"
       }
     },
@@ -941,15 +941,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/kirkkonaklar-pilates-cardio-cankaya-dba722fc9d.png",
         "ready": true,
-        "sha256": "43d2b5f7fb761e63a32b5840e8a7c45928807301ed698a9e4744d2cc5acc15b8",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "73fbdb7176dd525340f39659a45fea7717e23b23c43c5678829c221a7bc02d98",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/kirkkonaklar-pilates-cardio-cankaya-dba722fc9d/"
       }
     },
@@ -984,15 +984,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/berf-pilates-kecioren-086c743b55.png",
         "ready": true,
-        "sha256": "3fcff6c1c5811d543c26d069aacc6de1e0d895e680c1eb1cae3cff66af9d6893",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "f1577bbe2ff870d78a323687b3ecb25751c1c801f676647512a3996c8559f304",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/berf-pilates-kecioren-086c743b55/"
       }
     },
@@ -1027,15 +1027,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/ceyda-kaya-pilates-training-studio-cankaya-7e28ac20d2.png",
         "ready": true,
-        "sha256": "6864964db9aadcc1c0d5e41ca9743954be0a5ce2b076730804f2aea07caa5fc9",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "a505abe92df76cdb9c24f12a0b7ba7c9587a3486bb1fdc5fc03562af18a165e2",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/ceyda-kaya-pilates-training-studio-cankaya-7e28ac20d2/"
       }
     },
@@ -1070,15 +1070,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/asli-celik-pilates-studio-etimesgut-6b853baae7.png",
         "ready": true,
-        "sha256": "1fdd31d6d5e913bba5dd17113083d0c2dabb82ccafbc3d8ffa372b90c6c7a1fa",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "cbfdfbdbef9dc719048822aea2be52f41e9443e9f6a70900b3435181eeae6043",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/asli-celik-pilates-studio-etimesgut-6b853baae7/"
       }
     },
@@ -1113,15 +1113,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/le-nuage-studio-pilates-yoga-cankaya-1bb293dba2.png",
         "ready": true,
-        "sha256": "d2813fb4e10640abbf73703efd573631ec0cca70b44e744f2ee7f62c5b839d58",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "ed0d1b3f234aa7d8a132df8d7e6505b9ee020217d72d63069b46002dd2bb3254",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/le-nuage-studio-pilates-yoga-cankaya-1bb293dba2/"
       }
     },
@@ -1156,15 +1156,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/hava-pilates-studio-kahramankazan-8613b8e832.png",
         "ready": true,
-        "sha256": "eb6aa7624726c63d032cf7b2f307d97e069acd26ad70f05b6acfe76d8a549f88",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "c4b7e08fbd252200180116dccaa6b7ccac6c2882a9b67e2c72e83686bd571b20",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/hava-pilates-studio-kahramankazan-8613b8e832/"
       }
     },
@@ -1199,15 +1199,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/lina-pilates-studio-kecioren-a2b0663061.png",
         "ready": true,
-        "sha256": "ce43f6b27cee49e59279d3131d3120858e3316617782e7822454feacfc54c82d",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "9bf112bda64b2211e73f05dd11c6ad57353434a914056e9985d577b7fb5a8287",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/lina-pilates-studio-kecioren-a2b0663061/"
       }
     },
@@ -1242,15 +1242,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/dus-pilates-studyo-yenimahalle-31c98de4ee.png",
         "ready": true,
-        "sha256": "78eee01d4bc8c02854371fad702ad15493667d5a9199c090552da4a3a47b8d05",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "20b2ff242ad99c4315dbcf7a453ffd6561e928faab2c1214b75d8b68a1a2685f",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/dus-pilates-studyo-yenimahalle-31c98de4ee/"
       }
     },
@@ -1285,15 +1285,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/four-souls-training-ve-pilates-studio-cankaya-3cde61ab30.png",
         "ready": true,
-        "sha256": "1da0d4c2a01e8cac70e8add9ef702f484d5653793d71fb3fd65a76485515f5ca",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "1a69f2a29928e6f78c39fabd456fffcbcadf9a2f07e96b47120c5d46a55dcb2f",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/four-souls-training-ve-pilates-studio-cankaya-3cde61ab30/"
       }
     },
@@ -1328,15 +1328,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/lunera-by-hasibe-reformer-pilates-studio-kecioren-64a1b41412.png",
         "ready": true,
-        "sha256": "383c1c4c857b553dc88e9bf003f394b58421ce39bebba79917d33383ed89fc5b",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "b5e3ea46d3cb9fcd834a73e1f125cac7ad14165faaac2a741dde97e3eae872d8",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/lunera-by-hasibe-reformer-pilates-studio-kecioren-64a1b41412/"
       }
     },
@@ -1371,15 +1371,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/milkmoon-pilates-studio-kecioren-cc9fb7153c.png",
         "ready": true,
-        "sha256": "bf60472c4aa3c95c9548c1267537fa8b15a70ac2e0bdd2ddd399d4220008be0c",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "cbd0992db505da271282fbc9ff8a74c9065f239a8f124382bc8039011bada994",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/milkmoon-pilates-studio-kecioren-cc9fb7153c/"
       }
     },
@@ -1414,15 +1414,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/ay-pilates-etimesgut-02f7ac3d8e.png",
         "ready": true,
-        "sha256": "ccd979c3d5763734525caefd4b27d45dda3a4c8cb9a7bd37b5139fbeb0f16255",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "396d8d8357c593820b2507248a2552b95e2cfd65271bb06db6ec1520f0112fa0",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/ay-pilates-etimesgut-02f7ac3d8e/"
       }
     },
@@ -1457,15 +1457,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/the-pilates-vibe-cankaya-b8f8576246.png",
         "ready": true,
-        "sha256": "9bb76ceef912dfbe304b1681b0b51fdc090e70a87be3bbb199e0911d05ee6968",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "d58b576680074357572d9f35f8df11ce0a3ba955fd33d469f8e538dc0f612b41",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/the-pilates-vibe-cankaya-b8f8576246/"
       }
     },
@@ -1500,15 +1500,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/ludus-pilates-by-sena-aslan-cankaya-850773101a.png",
         "ready": true,
-        "sha256": "9156feee37c90fe14f158a7ccee783e57cf0049461e66c5baaabf68324dd14dc",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "96d5cc98dfac4c8b60b3fe55476b161518bdbaa5b0093d9414ee5cea35f84b5a",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/ludus-pilates-by-sena-aslan-cankaya-850773101a/"
       }
     },
@@ -1543,15 +1543,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/fi-pilates-golbasi-6d1518ae8f.png",
         "ready": true,
-        "sha256": "5d3bc60a5780b507da71fe7c0df83608a0dd93413ad4f0d90d2475bbb211d8ec",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "f5a7dfdb78dd311c098bab2f6a93815e5ce266cbc88e36256f0224b4e4a96089",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/fi-pilates-golbasi-6d1518ae8f/"
       }
     },
@@ -1586,15 +1586,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/fisiolab-pilates-eryaman-etimesgut-9b6989539d.png",
         "ready": true,
-        "sha256": "e94bd0e73617a36d4315fb205bda64284d402f9e95fd3a6c62983b5dce4ab837",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "53387efd1b4f068eebc4ab09bc0a80425dee98f36762e0176d35fb4d8a7116c3",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/fisiolab-pilates-eryaman-etimesgut-9b6989539d/"
       }
     },
@@ -1629,15 +1629,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/the-beats-pilates-cankaya-722761c06f.png",
         "ready": true,
-        "sha256": "a443e58a0e9f5da414fbe1cb4ff2a84dc01f5d5ae444f9731cf64cb5ae460349",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "fbaafe3a583a013c9e1681d56efc0a0ade59a585f6aad505f5558fea9fc18324",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/the-beats-pilates-cankaya-722761c06f/"
       }
     },
@@ -1672,15 +1672,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/miyu-pilates-studio-cankaya-cc095906f3.png",
         "ready": true,
-        "sha256": "ab1ae89a5f83dc470f1b6f0f633d0d1d640dd0b2321dd371bdc0521394263b69",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "fa70060b530eda7ceac914558d32a6391b58d54bb2bda202edb2cce535b0166e",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/miyu-pilates-studio-cankaya-cc095906f3/"
       }
     },
@@ -1715,15 +1715,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/casa-studio-cankaya-db08fe737b.png",
         "ready": true,
-        "sha256": "dac327555e2476fbe61ec0b30d3b78709ccea8b0eb61934e545dfc1ac6c9a41b",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "2c6250e12c93f7d715319eb3810175f7d5f739aae4106b2add0d5649cc1fc52e",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/casa-studio-cankaya-db08fe737b/"
       }
     },
@@ -1758,15 +1758,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/moon-studio-etimesgut-eb87733028.png",
         "ready": true,
-        "sha256": "e868dd1d074d12488a585e7aa01a0896db30746919c6f5c79309093619a7c7ea",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "3d38fb054177307d5ae7abb59ff6a1d8aa99f5c439bd7682e040a4567e535363",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/moon-studio-etimesgut-eb87733028/"
       }
     },
@@ -1801,15 +1801,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/kedi-pilates-cankaya-07e5a5d468.png",
         "ready": true,
-        "sha256": "ecf96bf00fd26d48c328da4fc87e8d844cff411dd1375fc477746d7566672a86",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "fd1c4ee96be0748bb695b6742b4234fb4d5376fb76bfa4ef44abee5a3e7bb313",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/kedi-pilates-cankaya-07e5a5d468/"
       }
     },
@@ -1844,15 +1844,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/space-pilates-training-studio-cankaya-0b55797f85.png",
         "ready": true,
-        "sha256": "05abd44a049c1ebc21887874c0190eeae39c054fbd531063c4b746fa5d6bfd5a",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "e8b23324058ad46fd73da87f00e8dcef3479983e947f0bf642edac4425518215",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/space-pilates-training-studio-cankaya-0b55797f85/"
       }
     },
@@ -1887,15 +1887,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/gunes-pilates-sincan-5648f501d4.png",
         "ready": true,
-        "sha256": "efc23a155d8392a6c511fa17ae2cb0f98fd04f8e5c3366f6afb02ae3db77466c",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "7065a3acb89cadd19eb5a45087e5cf6adf07683399cf9363effa93900ba6148d",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/gunes-pilates-sincan-5648f501d4/"
       }
     },
@@ -1930,15 +1930,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/astra-pilates-torekent-sincan-755c54b11e.png",
         "ready": true,
-        "sha256": "911e049f7de3ab11d760cf5fe898f7eb1ae8a34aebaaba19e9ec61b6956b2a06",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "5b6007b2b1351e34fe44e6ff5b2ffb55ccdf7363a578c39247c6ec50afbf1a2c",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/astra-pilates-torekent-sincan-755c54b11e/"
       }
     },
@@ -1973,15 +1973,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/t-boss-pilates-mamak-fac28029c1.png",
         "ready": true,
-        "sha256": "6fceccba215c503efc6fcbdca300f9f3c8a2d76ec8eb90434f7ab116deb1a393",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "19c5a55fdfa04c5a2602c19622b3c86ed5add10f0a00a3119b7f7d4cccce79c6",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/t-boss-pilates-mamak-fac28029c1/"
       }
     },
@@ -2016,15 +2016,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/golden-circle-pilates-studyosu-cankaya-b9c77239b8.png",
         "ready": true,
-        "sha256": "03232e79413e553d123223bbf86dcdf6dca56b7524aebf1ba32ce3efa2b18e85",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "342d4df8032655fa867a378bb9703cbc0d10db9c64ee799bfbaca131695ec269",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/golden-circle-pilates-studyosu-cankaya-b9c77239b8/"
       }
     },
@@ -2059,15 +2059,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/buse-arslan-pilates-studyosu-cankaya-2201983ea3.png",
         "ready": true,
-        "sha256": "2671f8ec7981edc28655fb2ead73205f1fbeffd290957eb302d56f5376130cb0",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "76b83c6dec64da975e271bb2c67f7c0945f363e5fefa6f68c1c1f63af4355f9a",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/buse-arslan-pilates-studyosu-cankaya-2201983ea3/"
       }
     },
@@ -2102,15 +2102,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/liven-up-studio-cankaya-1b2a18ddcd.png",
         "ready": true,
-        "sha256": "2d46c5eeed8ae2886c6eb74ec2d33793bc68cdffed212846e0e004a1b4ccca7a",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "5684cf7c68d560d251c31dc89fef381b61fdb7fc097a49de2efdc981dc44c5bb",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/liven-up-studio-cankaya-1b2a18ddcd/"
       }
     },
@@ -2145,15 +2145,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/white-pilates-house-cankaya-57cf6626b5.png",
         "ready": true,
-        "sha256": "f04a2e448ca5938d85744f3174ea75afc2f0d16632ac32c6f757cb69b90227f2",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "2d38e1aa68b158a2fff7adae153303d66e31cd52772e4ec1807bbc03d5f0def9",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/white-pilates-house-cankaya-57cf6626b5/"
       }
     },
@@ -2233,15 +2233,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/dg-pilates-kecioren-1858b6a522.png",
         "ready": true,
-        "sha256": "e6e98e111d820c3a7f2fe62fd16f5406a230bbc188e55bd8f6573a963a24a333",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "adb6c2bbeca5e156a312a2163fa9dc61bb1a267c85dc10d1d3b751035215155b",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/dg-pilates-kecioren-1858b6a522/"
       }
     },
@@ -2276,15 +2276,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/strong-slim-pilates-yasamkent-konutkent-cankaya-155313529e.png",
         "ready": true,
-        "sha256": "4b7292ae02c2933f9498cf07af60f18a75c7ad99f233796d31b503f02c3c424b",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "a7c373ce329faac014d7421db6b12223a400fed7563bc34738253641ddf7f883",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/strong-slim-pilates-yasamkent-konutkent-cankaya-155313529e/"
       }
     },
@@ -2319,15 +2319,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/pelvica-pilates-kecioren-e534bc6e47.png",
         "ready": true,
-        "sha256": "0821fb310efa5adf17d5da75124d25e7356ce6e933cccd019b525e97268c413d",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "e42b49a67ddca2c6de2c2509c946b6744f366a571cdcb3e9cde28e1624225a5d",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/pelvica-pilates-kecioren-e534bc6e47/"
       }
     },
@@ -2362,15 +2362,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/selora-pilates-studio-by-selin-arslan-cankaya-e74e9a962a.png",
         "ready": true,
-        "sha256": "de24a905ecf597bf90ff8ce0c5c6b8683612fb55ab5f041fb60e6016ca9ef8c3",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "eff9580b0a82f4731d81e1bd73447e9f03179190f4c24042f4d98b792fc0ac9c",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/selora-pilates-studio-by-selin-arslan-cankaya-e74e9a962a/"
       }
     },
@@ -2405,15 +2405,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/xl-pilates-studio-cankaya-0ce6c9f590.png",
         "ready": true,
-        "sha256": "533c3a8caa05738d19fad92d7702e1bdcd4b981afa397015369d8090613e1c9b",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "f8eb0d9d398bed6d17c78a48180b0d28577c194641957cc6ca5a39c74bacd17e",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/xl-pilates-studio-cankaya-0ce6c9f590/"
       }
     },
@@ -2448,15 +2448,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/heal-inn-pilates-kecioren-2394322c64.png",
         "ready": true,
-        "sha256": "adcfd78636c2b53b817492718ac32ca89cf0d1c6c58880514432bff77c929679",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "68f55a2c7db2a97a94004f8525f85a94b8eccc61020d3812a0b1170e3aa1d22d",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/heal-inn-pilates-kecioren-2394322c64/"
       }
     },
@@ -2536,15 +2536,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/aa-pilates-studio-cankaya-c96abf67b9.png",
         "ready": true,
-        "sha256": "045da5ebe7d6b6fd534f8f925830ce00b359decc3b80b63217edd67ce2650d1d",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "67a3aacb5a35d33d6aa29bb0cc1ea42dabf12db69452166e3caf97c4cb4696b1",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/aa-pilates-studio-cankaya-c96abf67b9/"
       }
     },
@@ -2579,15 +2579,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/tune-up-pilates-studio-cankaya-275c688da5.png",
         "ready": true,
-        "sha256": "e0c2da690e6b9d1af752c5f6c23623572aac05642f5837395dffdd0b959a3902",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "182ef683fd76b4b70f226d27937e582cd5ec7b4a664f83923597ad75dcfefe9c",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/tune-up-pilates-studio-cankaya-275c688da5/"
       }
     },
@@ -2622,15 +2622,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/betul-parildi-pilates-etimesgut-73191685cb.png",
         "ready": true,
-        "sha256": "29c873140db71c1d300be1e352c6e11dd420a396691f959392b87c1f7a516b91",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "e7613fb6bb4912e8407b5d66b706b2454646ed2eaf8cb45f241fa9cbaad4cd89",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/betul-parildi-pilates-etimesgut-73191685cb/"
       }
     },
@@ -2665,15 +2665,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/nefes-pilates-zumba-kecioren-c15d668718.png",
         "ready": true,
-        "sha256": "23b103864073524a550e0159326313e1ff9e0111cc658e41377e7de2369e6e2e",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "bf095e3076bee11bbda3457a6bf7689bd720819972e847f75e24466d8445cbf0",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/nefes-pilates-zumba-kecioren-c15d668718/"
       }
     },
@@ -2708,15 +2708,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/zena-pilates-studio-kecioren-b4642e6398.png",
         "ready": true,
-        "sha256": "ccabdfebc9469377a5107b2afdb83906a20fb40170a309c5a35c3eafb7e2348e",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "81da0f5d6afc124fd9f5ddae3485c74e6fa54d29ca720fe03519de5fa02d9d68",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/zena-pilates-studio-kecioren-b4642e6398/"
       }
     },
@@ -2751,15 +2751,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/dikmen-pilates-cankaya-33fc570573.png",
         "ready": true,
-        "sha256": "96665c2db532f9c78f91f16932717333402c4b864db8d27ebba7ab317413bf92",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "0f58b81f641a468669184e7b718e4aa6b96d0895f3cc27cb8fda53a0e75edb42",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/dikmen-pilates-cankaya-33fc570573/"
       }
     },
@@ -2794,15 +2794,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/zenlinepilates-yenimahalle-366ffbdf96.png",
         "ready": true,
-        "sha256": "f568626dc27330c6bf56f980247b2d05f2a443b1ef71ceb72507b4e0dba2279a",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "6cf0f77b2b609c39eaee3905ef25c2ebdcced21ccffc06ffb4a865c66de9284e",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/zenlinepilates-yenimahalle-366ffbdf96/"
       }
     },
@@ -2837,15 +2837,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/body-x-craft-studio-etimesgut-66f90a3891.png",
         "ready": true,
-        "sha256": "c22e0dc48c46b1a88b58ba8c7551a5eb99048f0fe3b2b76102fb020a20471fe2",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "4012a15d64ebb98a25fc76862e410fab477e0b3ca72ffd6ddc329c31e8f1e14f",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/body-x-craft-studio-etimesgut-66f90a3891/"
       }
     },
@@ -2880,15 +2880,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/seyla-okmen-pilates-studio-yenimahalle-d863d9bc9a.png",
         "ready": true,
-        "sha256": "a868a6f31abb6bdecbb240ad0cb877870260da5b04fae35e4c940987d282b809",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "11a147048db30aef6c747cebf26cb40800e3c04de75ae46059a180497ebef757",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/seyla-okmen-pilates-studio-yenimahalle-d863d9bc9a/"
       }
     },
@@ -2923,15 +2923,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/irem-nur-celik-pilates-cankaya-6d999d9ca5.png",
         "ready": true,
-        "sha256": "64afb490b470826b9e731b6c48c99b84dc9f2f1162c6e2c4b3a81409a6784efa",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "d1116c32bd8f8185d38a50a59cef4a0d7fbc60a5a5138c59280bc215643b5902",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/irem-nur-celik-pilates-cankaya-6d999d9ca5/"
       }
     },
@@ -2966,15 +2966,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/mg-pilates-studyo-kecioren-bf433c242f.png",
         "ready": true,
-        "sha256": "8124a9ab6c0150f3ff3598fec2459c730d2eb82c83891de296f755e210274c52",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "8f51846e67dee48d6b91a7fcef7bb08462fa4b34fed125c14966cd027a2cf2fe",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/mg-pilates-studyo-kecioren-bf433c242f/"
       }
     },
@@ -3009,15 +3009,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/pilates-glow-eryaman-etimesgut-0891f40d8b.png",
         "ready": true,
-        "sha256": "54831426ce7a8f58e247497f819baddeeb0eb409d122110acf15bdc69e47b0e9",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "9dd36183d6edd34bbf9f0f198f66166bfc72f1c1efdc21f1980073c261823c7f",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/pilates-glow-eryaman-etimesgut-0891f40d8b/"
       }
     },
@@ -3052,15 +3052,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/cyc-training-pilates-cankaya-cba63f4c17.png",
         "ready": true,
-        "sha256": "caabfe26f3d3762421e9fea514d570d35d8aae31f6e05bcf37c49523a6a56a76",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "cb8b65c03fe17e4c7aa3274642c0093d5a758d77d9493aee83f91b80eb6fe440",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/cyc-training-pilates-cankaya-cba63f4c17/"
       }
     },
@@ -3095,15 +3095,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/zenpilatesankara-etimesgut-7c9ce18476.png",
         "ready": true,
-        "sha256": "a2d2153ea67854dc5312b123103d1cf328c404782c302ba0efca2002288daca3",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "e224235e4d95abc5f3d67a27fbfdbf9ba5f30837a3e1d864c8909fca66e4367a",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/zenpilatesankara-etimesgut-7c9ce18476/"
       }
     },
@@ -3138,15 +3138,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/valentis-pilates-cankaya-220bbc8b9b.png",
         "ready": true,
-        "sha256": "bff704c7d16a2f05172ef3dcc50c2e2f346bb27d185ec831b5c416b4dc84c464",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "f37c965d288e994e67450825be85f9cab2fe0a98aa1eb95b2a8196396acfa127",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/valentis-pilates-cankaya-220bbc8b9b/"
       }
     },
@@ -3181,15 +3181,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/pilates-lab-studio-ankara-reformer-pilates-yenimahalle-597f5b5a07.png",
         "ready": true,
-        "sha256": "80f50a40e134801b62ed8d4f30e6b21ea0c89271e13ae9214afdc8b9ae38939b",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "02fa96f1d964993233d5ad8e153b6771178d0d0cd4f39c37e9216072b4fd4152",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/pilates-lab-studio-ankara-reformer-pilates-yenimahalle-597f5b5a07/"
       }
     },
@@ -3224,15 +3224,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/relaxbody-pilates-cankaya-1cad78c705.png",
         "ready": true,
-        "sha256": "d226f4d2782456a7989e7d3c1aa1f00ec2ce23584e8278e595aba851d057d6cc",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "060ee154b0f3a053816dc54e5706a878748ccdde0b5917f0f5ff3e16275ceeb3",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/relaxbody-pilates-cankaya-1cad78c705/"
       }
     },
@@ -3267,15 +3267,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/valora-pilates-etimesgut-c852b619b7.png",
         "ready": true,
-        "sha256": "0165f5fbb15d1b7ca5681e69592563ada0c73bc262ac53d5bc73cfda00792a5a",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "95e211a833b7eabb00534c1716db0dd50916dd0542dcf58560fd208dfa984d26",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/valora-pilates-etimesgut-c852b619b7/"
       }
     },
@@ -3310,15 +3310,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/forme-pilates-studio-cankaya-1ecb1af858.png",
         "ready": true,
-        "sha256": "d240aac12455864d2fe9204f80ca3e395e33353e0a2313c06031e3eb8f2b836b",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "a744589298783a889218f3c19ed0d4e4fd6e37f6eedd08768ed64f34c27058d5",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/forme-pilates-studio-cankaya-1ecb1af858/"
       }
     },
@@ -3353,15 +3353,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/twins-pilates-cankaya-78d11f1839.png",
         "ready": true,
-        "sha256": "fbfe14254f9b8d48ed01b4556b14fe5d1a22e0959b27d13e7f6acd03967b47e0",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "a3cf6f4061dfaa29cdf0851e3a539c27ec992f45d4506c89bcd3d9b466c741c1",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/twins-pilates-cankaya-78d11f1839/"
       }
     },
@@ -3396,15 +3396,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/azur-pilates-cankaya-f541826950.png",
         "ready": true,
-        "sha256": "7090cf81d51a4c96b8a179769a1226a4dcefbb2dedf37002021e55165532cee9",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "c895713355b31dd50fc1757799abf1afff6c69aefa2f638472786b85f1c223eb",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/azur-pilates-cankaya-f541826950/"
       }
     },
@@ -3439,15 +3439,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/melive-pilates-studio-cankaya-46f5a65616.png",
         "ready": true,
-        "sha256": "6359172e001cd27efe4333809a5a174bffbff6cd452418bc01e10f6f80ee2b8b",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "a13bbe3c310e7e685dd0560ab33373a6afef42d1ad11728da82e926c46ef8472",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/melive-pilates-studio-cankaya-46f5a65616/"
       }
     },
@@ -3482,15 +3482,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/muv-studio-pilates-more-cankaya-177c6fe464.png",
         "ready": true,
-        "sha256": "80887019f7b33e8a2c376b8e95f60dfde2b071be34e666b81a63687219e5b6c0",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "3ac4fae6b62e1cb9be01cff4536dcd92b5e350071e607da8745a3072ec6836c6",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/muv-studio-pilates-more-cankaya-177c6fe464/"
       }
     },
@@ -3525,15 +3525,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/daphne-pilates-baglica-etimesgut-21a6f266fe.png",
         "ready": true,
-        "sha256": "9009a213f57905e5716a0bbb7a233438bd0f34396046f1bae3459cff5c44dc73",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "98d445cd6ddd49b5c743e7eb9e5e155eaf84823103d4645ae2a8ca69101561de",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/daphne-pilates-baglica-etimesgut-21a6f266fe/"
       }
     },
@@ -3613,15 +3613,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/koru-fit-cankaya-8042d4a383.png",
         "ready": true,
-        "sha256": "ff455ca4dc0aff62e56f2e063517dadf920a58b7bca8c61ce192a44656d1a227",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "72fa067906a722bae9215f7c870a30ea7ea95d9089f9d75185094dace5d989a4",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/koru-fit-cankaya-8042d4a383/"
       }
     },
@@ -3656,15 +3656,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/hd-pilates-studio-pursaklar-7e84b7f2a2.png",
         "ready": true,
-        "sha256": "f844d964bfea10531b6ff081d2509948da8813a44b0db0577d23c85353e28e73",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "bc9ab434d1b8e092e7beb1ce0fd88dc42f82b2a02d379997edfcb86bff3cd284",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/hd-pilates-studio-pursaklar-7e84b7f2a2/"
       }
     },
@@ -3699,15 +3699,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/flowe-pilates-studio-cankaya-00d35b6393.png",
         "ready": true,
-        "sha256": "2217f84049c1a8779ca831d5797921293529ac3d4b95ce3b6a1fc57399c540d2",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "e5164a85f7ee58d3e49de52b9f618d634f8eb691f67d1c55d2b7419b84d75286",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/flowe-pilates-studio-cankaya-00d35b6393/"
       }
     },
@@ -3742,15 +3742,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/aysenur-keklik-balgat-pilates-cankaya-pilates-salonu-cankaya-34a1f38a74.png",
         "ready": true,
-        "sha256": "882112c72a48354f9544d498e1b8302f661444d0c9673ca97334116cc23ca222",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "0e49b80c865ebd6922a0fccb118725a57da3369ec69a3cb6ea2cd69ee9b40365",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/aysenur-keklik-balgat-pilates-cankaya-pilates-salonu-cankaya-34a1f38a74/"
       }
     },
@@ -3785,15 +3785,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/happy-bones-pilates-cankaya-48d8b81fdf.png",
         "ready": true,
-        "sha256": "433c1dc4e768ea3d8ed733f67d1e9f56478f510f17a5a07e99fa9a221f3b9add",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "33abd9dcc433cdc5253f22bd166a2386df42416313fc6499606aa4f3c9ae4d46",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/happy-bones-pilates-cankaya-48d8b81fdf/"
       }
     },
@@ -3828,15 +3828,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/up-pilates-studio-cankaya-594c8498e1.png",
         "ready": true,
-        "sha256": "599f78c9cd88be3870fe6d9f9d33ed44f3c192745b9be0d3e182c7675d12c964",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "d6a6b9c8519798311123f3943bef05be6e6f5b8af1671def355970ad17edddec",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/up-pilates-studio-cankaya-594c8498e1/"
       }
     },
@@ -3871,15 +3871,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/studio-mi-pilates-cankaya-ee7c22906b.png",
         "ready": true,
-        "sha256": "28488140cd91b54a46b0acb0ab84e32313ee25b7286223370ffbc0b9ee22af45",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "97ca2ad796998aeefad4beaaeb7dee8aa39dfeb459ed5fa5c00e51c37e1c5d85",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/studio-mi-pilates-cankaya-ee7c22906b/"
       }
     },
@@ -3914,15 +3914,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/granola-pilates-workshop-studio-ankara-yasamkent-cankaya-66ed1fb67b.png",
         "ready": true,
-        "sha256": "67ce5faa5a0df3817c1d713aa04de9c53329f4df0df03ab92948e96742881a61",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "5152143b2199625abb775cbb6ad21f77b045acc6093c79f59af8131041f270b5",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/granola-pilates-workshop-studio-ankara-yasamkent-cankaya-66ed1fb67b/"
       }
     },
@@ -3957,15 +3957,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/peri-pilates-cankaya-b824b77ccb.png",
         "ready": true,
-        "sha256": "292210126a4b86962950b18b1e7b6e237bf8cba58647a18d25b4ef1a2dceaae8",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "9ea1405a9039702705acbba0a88703c4257e7bf1b037916e94fadf2997832001",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/peri-pilates-cankaya-b824b77ccb/"
       }
     },
@@ -4000,15 +4000,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/st-pilates-studio-cankaya-e54c3c983c.png",
         "ready": true,
-        "sha256": "918ddf01671ebe25cc644dce3969bc0bd4c25955ecc5da1297fc43ff6a7fd427",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "c7beae007edc3eac29148c6a2bbcd7248abab1873e9920f5729976fb406d8bb8",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/st-pilates-studio-cankaya-e54c3c983c/"
       }
     },
@@ -4043,15 +4043,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/pilates-club-house-of-performance-cankaya-834f9d0994.png",
         "ready": true,
-        "sha256": "10bf32af24e315d75119dc62150469a74f42cf1b3391f383137ce77e25678fc3",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "2b9bce9af14f7a2dffb190c6183381ce6c2b88c33dc111467814fb937d8981ff",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/pilates-club-house-of-performance-cankaya-834f9d0994/"
       }
     },
@@ -4221,15 +4221,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/mjora-pilates-training-studio-yenimahalle-952f661b8d.png",
         "ready": true,
-        "sha256": "ea767e2058bc591757166fe5a877adcbd9f74f865405b2e103d7370e247b91de",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "c6f030be1e9c138f1a76f4343935af9f9d57c501630062596834e45486c0ea29",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/mjora-pilates-training-studio-yenimahalle-952f661b8d/"
       }
     },
@@ -4264,15 +4264,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/angora-pilates-yenimahalle-07ececd639.png",
         "ready": true,
-        "sha256": "cbd7166f21574856d03a4bd03b57b642c132cef1025afc03157da87526cb44b9",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "89a97313352968e5733bfa4eaa91d1da5b71169ab26a4cdd83bb227318b0ed1a",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/angora-pilates-yenimahalle-07ececd639/"
       }
     },
@@ -4307,15 +4307,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/lizpilates-yenimahalle-4634542387.png",
         "ready": true,
-        "sha256": "f82089032c9ed7b511c6b189c2db66136e5a9af37a480d20deb9223042985c3d",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "1be29d598e55cc952540e9195019aceace540fe5c4d236db22e6c5714158558e",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/lizpilates-yenimahalle-4634542387/"
       }
     },
@@ -4350,15 +4350,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/the-flow-pilates-studio-cankaya-335959b7b0.png",
         "ready": true,
-        "sha256": "94d140e7d1cdbfcea633ac408f493781602d9d59bfe24e3ef49c51d83050a782",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "415c5a18ab6287fb9b7ae5ca7743457eb1d048fcf46c5383145df2fa383b8ff4",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/the-flow-pilates-studio-cankaya-335959b7b0/"
       }
     },
@@ -4393,15 +4393,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/doga-pilates-mamak-9a83cc1f2a.png",
         "ready": true,
-        "sha256": "c684be37461914e228af4f4f3d6718e7e9c22c8531979a0a15e908eb7f55565f",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "e8307cb51940d2278514ce685231b46eb064326e2ab7895254e0338eefce7f93",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/doga-pilates-mamak-9a83cc1f2a/"
       }
     },
@@ -4436,15 +4436,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/se-pilates-studio-yenimahalle-0d5aeac4eb.png",
         "ready": true,
-        "sha256": "3da2f5b22d88ccb25c5d41a8b511608380fa4f637bb1af5f8a1b89499be1594f",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "2935dbf97245e228e00126172e38608d6a3986867fa3110546ee1357e0b81729",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/se-pilates-studio-yenimahalle-0d5aeac4eb/"
       }
     },
@@ -4479,15 +4479,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/yesim-akbulut-pilates-studio-cankaya-66decd523a.png",
         "ready": true,
-        "sha256": "101710681e2af3d543cbadd6404157d6acf6ac6725fc54cc1fa110254ba6cea0",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "4dd9167fed8b539cb816745b48f5784b317ec74811e9c920c03a7f00ba507248",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/yesim-akbulut-pilates-studio-cankaya-66decd523a/"
       }
     },
@@ -4522,15 +4522,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/mira-pilates-cankaya-880c760eaa.png",
         "ready": true,
-        "sha256": "70863e25b85247a10493e5e2a61a8495d7b395c9c5d9b4d5c33700ea74a78b96",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "bf21a4450311eebc0931d22b6defa1f8324dca5ca2a70d587919c14b6b982bab",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/mira-pilates-cankaya-880c760eaa/"
       }
     },
@@ -4565,15 +4565,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/betul-atak-pilates-cankaya-6b819f84f9.png",
         "ready": true,
-        "sha256": "5a2ac386c40b29396b1f4000d021b15bdd18d79467825c731a2fa0dd24036609",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "9fd62b6107d33dbe917fdfb6e73db9e6207ca948461f9fcc730f274fd8a7388a",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/betul-atak-pilates-cankaya-6b819f84f9/"
       }
     },
@@ -4608,15 +4608,15 @@
       "firstMessageAsset": {
         "type": "mobile_website_screenshot",
         "viewport": {
-          "width": 390,
-          "height": 844,
+          "width": 480,
+          "height": 704,
           "scale": 3
         },
         "file": "output/mobile/ankara-kalan/studio-fee-pilates-cankaya-8b3fe74434.png",
         "ready": true,
-        "sha256": "6198de6cee2da63aaafa82e90270b4919848a71a3eef03435223528c5b20c995",
-        "width": 1170,
-        "height": 2532,
+        "sha256": "58011a7dcb402e6d1bfce6edbb6f2e0e7d9901a2cca47a6bd920f9e187880393",
+        "width": 1440,
+        "height": 2112,
         "captureUrl": "https://demo.agensstudio.com/pilates/studio-fee-pilates-cankaya-8b3fe74434/"
       }
     }

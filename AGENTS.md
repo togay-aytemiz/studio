@@ -18,6 +18,8 @@
 
 - Demo hazırlama talebi, mevcut demo altyapısında canlı yayını ve HTTPS bağlantılarının doğrulanmasını da kapsar; ayrıca yayın onayı bekleme. Kullanıcı yalnız yerel çalışma isterse bu sınırı koru. Müşteriye mesaj/PDF gönderimi ayrı açık talimat gerektirir. Ayrıntılar: [demo hazırlama ve yayın yetkisi](docs/protocols/whatsapp-sales.md#demo-hazırlama-ve-yayın-yetkisi).
 
+- İlk temas görselini hazırlarken, yenilerken veya seçerken testler dahil [480 × 704 CSS piksel çekim kilidini ve kare önizleme kontrolünü](docs/protocols/whatsapp-sales.md#ilk-temas-görselinde-şablon-kontrolü) uygula.
+
 - Yapilan her isten sonra:
   - 1 satirlik commit mesaji oner.
   - Yapilan isi plain Turkce acikla.
