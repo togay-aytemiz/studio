@@ -5,7 +5,8 @@
 - Basitten basla, gereksiz mimari karmasikliga girme.
 - Tek repo, tek deploy oncelikli; ayrisma ihtiyaci dogarsa sonra ele alinir.
 - Ortak katmanlar tasarimsiz olmalidir: auth, api client, utils, types.
-- Her demo kendi layoutunu kurar; tema ve UI standartlari zorunlu degildir.
+- Agens Local işletme demolarında her dikey için [kilitli özgün şablon](sites/local-demos/README.md#locked-template) zorunludur. Yeni işletme, sektör, şehir, toplu hazırlık, içe aktarma, yayın ve mobil ekran çekiminde bu kuralı uygula. Yalnız kullanıcı açıkça şablon değişikliği isterse değiştir.
+- Agens Local dışındaki demolar kendi yerleşimlerini kurabilir.
 - `/validate` sayfasi demo degildir, asla subdomain'e tasinmaz.
 - DRY (Don't Repeat Yourself): Ortak mantik birden fazla yerde tekrar ediyorsa
   tasarimsiz ortak katmana alin.
