@@ -1,7 +1,7 @@
 {
   "day": "2026-12-13",
-  "deployment": "6b1e57d52bc8767b23db7fb1",
-  "published": "2026-12-13T08:31:50.563Z",
+  "deployment": "6b1ed28a22a9aee57cbb4546",
+  "published": "2026-12-13T17:15:19.020Z",
   "scope": "Ankara ek seçki",
   "previousDemos": 217,
   "newDemos": 167,
@@ -41,6 +41,55 @@
       "apiInternalExcluded": 4,
       "apiPathCaseAliases": 1035,
       "actualOgScriptHashPaths": 56
+    },
+    {
+      "result": "PASS",
+      "productionDeployId": "6b1ecf51c0b34fdea351923a",
+      "fingerprint": "adf078cbc4daa32a7151eafa9af00955e0315640932c0d40afa25fd5ce3ca8de",
+      "newActualHttpsMetadataContactKvkkOg": 167,
+      "oldActualMainRoutes": 217,
+      "oldPayloadPathsPreserved": 24304,
+      "nonDemoPreserved": 109,
+      "apiPublicFiles": 43120,
+      "apiInternalExcluded": 4,
+      "apiPathCaseAliases": 1534,
+      "actualOgScriptHashPaths": 334,
+      "originalTemplateProofCount": 167,
+      "noWhatsappCompiledBlank": 8
+    },
+    {
+      "result": "PASS",
+      "productionDeployId": "6b1ed1669bed7ddb2d519265",
+      "fingerprint": "85e0890a27b2f52245b4e3a1f164f64410fd7de4796bdb4f339747bf31ca439f",
+      "newActualHttpsMetadataContactKvkkOg": 1,
+      "oldActualMainRoutes": 383,
+      "oldPayloadPathsPreserved": 24304,
+      "nonDemoPreserved": 109,
+      "apiPublicFiles": 43120,
+      "apiInternalExcluded": 4,
+      "apiPathCaseAliases": 1534,
+      "actualOgScriptHashPaths": 2,
+      "protectedOtherAnkaraCount": 166,
+      "protectedPreviousPublicPaths": 43008,
+      "originalTemplateProofCount": 167,
+      "noWhatsappCompiledBlank": 8
+    },
+    {
+      "result": "PASS",
+      "productionDeployId": "6b1ed28a22a9aee57cbb4546",
+      "fingerprint": "bd4c41b05f9ecbcfeb1ee99df4860d806a45daeec643cbcd635cabda95adea8a",
+      "newActualHttpsMetadataContactKvkkOg": 1,
+      "oldActualMainRoutes": 383,
+      "oldPayloadPathsPreserved": 24304,
+      "nonDemoPreserved": 109,
+      "apiPublicFiles": 43120,
+      "apiInternalExcluded": 4,
+      "apiPathCaseAliases": 1534,
+      "actualOgScriptHashPaths": 2,
+      "protectedOtherAnkaraCount": 166,
+      "protectedPreviousPublicPaths": 43008,
+      "originalTemplateProofCount": 167,
+      "noWhatsappCompiledBlank": 8
     }
   ],
   "mobilePixels": [
@@ -61,7 +110,7 @@
       "verifiedAt": "2026-12-13T07:35:13.418Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fitclub-plus-fitness-gym-kick-boks-reformer-fonksiyonel-antrenan-etimesg-1c14f02def.png",
-      "sha256": "dbcc2b1cf471b369b525d6de155c15cf70a6cff8a9b5465d42d76733a2d87e3f"
+      "sha256": "37283c35f9b28a8c9dbd9d24ca3409344b21f3df672e1e715a4fa6b3aaf6a4dc"
     },
     {
       "row": 4,
@@ -76,7 +125,7 @@
       "verifiedAt": "2026-12-13T07:35:59.147Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/bambam-fitness-reformer-yenimahalle-a8b56acd28.png",
-      "sha256": "608ffdf82ab43216bb0964b8fbc987248e96873ea5b5d7ac6760d0374717756a"
+      "sha256": "f3514792a58d514627db747b0e319fef1b60016cf4b452a779ec2655c511f41a"
     },
     {
       "row": 13,
@@ -91,7 +140,7 @@
       "verifiedAt": "2026-12-13T07:36:06.129Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/dila-yener-studio-yoga-mindfulness-sefkat-meditasyon-nefes-duygu-ayurved-82e2319396.png",
-      "sha256": "14f9e1b0ab363feb216dd9374e71902597a6c2d00fdf9dcabde371a967eed13e"
+      "sha256": "952ace49264409a696e42f0c244394a6fce6ee48d8ad74a3d88ed1d82071facf"
     },
     {
       "row": 16,
@@ -106,7 +155,7 @@
       "verifiedAt": "2026-12-13T07:36:11.426Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/pump-station-gym-pilates-gop-ankara-cankaya-ffad3f6d3c.png",
-      "sha256": "142ed8a762e0e32b4ebe8a7bbed3f3048426f5214b12e7360e83f916d595f1b3"
+      "sha256": "1ee8777c1045cbbd7ec7dd3aa257ba14e734d2d621ee3e1d8aa418be5af785ee"
     },
     {
       "row": 17,
@@ -121,7 +170,7 @@
       "verifiedAt": "2026-12-13T07:36:16.623Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/karma-sports-center-kecioren-1829983092.png",
-      "sha256": "f6796837a882be023ab96fa3d72e6a0f689d3fa372e43f76a441c91f3c84ce32"
+      "sha256": "dca94abe7ac0380ddf0b6efc56eb4f9658539018ed885555baa924365e899cce"
     },
     {
       "row": 24,
@@ -136,7 +185,7 @@
       "verifiedAt": "2026-12-13T07:36:23.811Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-hatice-salih-kilic-saglik-meslek-hizmet-birimi-etimesgut-ff06f538d8.png",
-      "sha256": "ceadc6d04cf111dc4162930b672d49ef343bdd5bfbb7dae44f31c43cb4ba3ae5"
+      "sha256": "cc394d628b95b727e0c3c4db035f886e4a746a2339545ded70eb3ffb400c4132"
     },
     {
       "row": 29,
@@ -151,7 +200,7 @@
       "verifiedAt": "2026-12-13T07:36:28.683Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyorenn-klinik-pilates-fizyoterapi-danismanlik-merkezi-fizyoren-cankay-1415b3ab42.png",
-      "sha256": "5aef25e8705df7730b71453988e8d6adb27218bbccfbddba1d983bba12826239"
+      "sha256": "37acf6f1a1d49cdca8e8a17088150e99476d40895ebdd12eef24c8df33947753"
     },
     {
       "row": 31,
@@ -166,7 +215,7 @@
       "verifiedAt": "2026-12-13T07:36:34.153Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fzt-rumeysa-verep-beydilli-pursaklar-663d0f7dd6.png",
-      "sha256": "bd23bf75414519c55a499cbc64bf89640e3e9ccd7274c90586f1a5de179a592b"
+      "sha256": "0be36102f89b73d7abecc790c39fe1a418c7e8def5b378a03d495a8abbb737d9"
     },
     {
       "row": 40,
@@ -181,7 +230,7 @@
       "verifiedAt": "2026-12-13T07:36:39.027Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/holly-life-pilates-etimesgut-598ff19c30.png",
-      "sha256": "6216b4b20a5d3bcbd9f621f146f66ffb3e2f9476aa49d5e3166458794a9199ba"
+      "sha256": "b2939350671383311acc9eb8f189a4674997467b5c30a0ae36119d7eca976552"
     },
     {
       "row": 42,
@@ -196,7 +245,7 @@
       "verifiedAt": "2026-12-13T07:37:13.800Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/onset-pilates-anittepe-cankaya-4028ce0c2f.png",
-      "sha256": "7b104d6b7b9c8fd28bb1b7ceb9cc00fe02a6056a01051ca0a9582b09021d6092"
+      "sha256": "ff7cb255be4dc126ddfb652e293e36e4ef0ee4c34d204ea70d10a8c79295819d"
     },
     {
       "row": 44,
@@ -211,7 +260,7 @@
       "verifiedAt": "2026-12-13T07:37:18.742Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/dosha-pilates-kecioren-e9e22a8dd1.png",
-      "sha256": "ac488c9ffccb11437643af02d0b98f6ba5f3b66fb9d8e8602a78ae057f589143"
+      "sha256": "01fcf0b1e9d5d4a0925f8f412ba5c243750c6d7aca58722224ae71797d2908a7"
     },
     {
       "row": 46,
@@ -226,7 +275,7 @@
       "verifiedAt": "2026-12-13T07:37:23.888Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/ebruli-pilates-studio-cankaya-5efc38246c.png",
-      "sha256": "5654ad5c87035515e4f27f15906e9981c144052ddafcf89820498ad9f964ede9"
+      "sha256": "c2b4a498ea5abd40f6dc6282378921906cd28f9b74965dca179bc60c9000cc96"
     },
     {
       "row": 49,
@@ -241,7 +290,7 @@
       "verifiedAt": "2026-12-13T07:37:28.804Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/sila-yilmaz-pilates-studio-emek-cankaya-5580667b0a.png",
-      "sha256": "3ed51b97b4146e12b360d2187db735366560fe3f41d64f05564caff644671484"
+      "sha256": "9b4adf98c5b9adeb587cabc03b707e83155fb9dee7513f012eebf41ac2bbefae"
     },
     {
       "row": 52,
@@ -256,7 +305,7 @@
       "verifiedAt": "2026-12-13T07:37:34.040Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/karma-sports-center-ovacik-kecioren-56d7ec2381.png",
-      "sha256": "ab766fffa365969b1b123afdc26b97b7beac35a353dbc301671faf892724a313"
+      "sha256": "be4bbf8e37b2939078ef0052d63d552f6a0c6f3695c9a740d238e66b4d6ce283"
     },
     {
       "row": 70,
@@ -271,7 +320,7 @@
       "verifiedAt": "2026-12-13T07:37:39.012Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyolem-pilates-studio-kecioren-ed076cd43b.png",
-      "sha256": "64623490769991880a015c602bbcd1710297278e6352e9e7b65465c60d2089af"
+      "sha256": "0d52dada5fc3acfe4d9f34aa565d6db6aa39cf29d2f34bf3f9c1633a6c0eaaa2"
     },
     {
       "row": 78,
@@ -286,7 +335,7 @@
       "verifiedAt": "2026-12-13T07:37:44.038Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/yagmur-pilates-studyo-ovacik-kecioren-af0e2d068c.png",
-      "sha256": "b8a0beefda200cac6b40729a24afb7a99b3928103b615ac06483a21ff4291e20"
+      "sha256": "75f109a965f004f8c7c47acf8aa1fd3dd7a721a24dd1c2f23fbaaf069974fafa"
     },
     {
       "row": 80,
@@ -301,7 +350,7 @@
       "verifiedAt": "2026-12-13T07:37:48.843Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/trend-pro-terapi-reformer-pilates-yenikent-sube-sincan-228cf91113.png",
-      "sha256": "70e669b4c2229f202d1ac6e7312f6001f237731bd8f50aac0efb69281868584e"
+      "sha256": "8db687e25088a0aaad556813a0b9ab4ddda785dcdfc7df74969d95121a781072"
     },
     {
       "row": 81,
@@ -316,7 +365,7 @@
       "verifiedAt": "2026-12-13T07:37:53.901Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/skosteo-cayyolu-pilates-studio-cankaya-273beba80e.png",
-      "sha256": "901cc18702d094c3b1eed76033efa781989035dee84528de8fd03629105d609d"
+      "sha256": "8e9e26ee6d97422381d5f6b610e46b4d2daaad4a8fc4c5662ef8ee64a460b7dd"
     },
     {
       "row": 85,
@@ -331,7 +380,7 @@
       "verifiedAt": "2026-12-13T07:37:58.794Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/so-chill-pilates-studio-yenimahalle-1ed49423f2.png",
-      "sha256": "7a38f4df4335a536f10c6b56be1ac359a6d41fe55e9b989e63da84f9d416942d"
+      "sha256": "9368e790c89675d8098846761d91e01f39000d3fdf828e56b4c68d613c2a9d5b"
     },
     {
       "row": 86,
@@ -346,7 +395,7 @@
       "verifiedAt": "2026-12-13T07:38:08.662Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/reactive-personal-training-pilates-studio-cankaya-474c4a814c.png",
-      "sha256": "147df23e0af154d9d98061e276eb13a13236469ebd80585ef3f5f774ff0a49b2"
+      "sha256": "536a9a55a787ef64d5f27d94bbf0be452c473cffc4a222b9885359e2cecb220d"
     },
     {
       "row": 89,
@@ -361,7 +410,7 @@
       "verifiedAt": "2026-12-13T07:38:13.978Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-ozge-nur-yavas-klinik-pilates-yenimahalle-7dc441379c.png",
-      "sha256": "e1d2aaeb2db068845ff892bbfe0cfd0aed7c06024e4175f8ed680c5093de7775"
+      "sha256": "f7ca7a08898d35b448c2032340e02ae1fc91034446ba6cf7bfd2014a7bd23383"
     },
     {
       "row": 91,
@@ -376,7 +425,7 @@
       "verifiedAt": "2026-12-13T07:38:18.904Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-sultan-cam-yenimahalle-4d76b2e861.png",
-      "sha256": "ddb54e943c74461a0301afb2ead32391cbfefe78262c1c43f6a1f8731e64f144"
+      "sha256": "407a9c4dba1090834d715e46e5aae0f4fe401ceeb21b27e01458df260a78e90f"
     },
     {
       "row": 95,
@@ -391,7 +440,7 @@
       "verifiedAt": "2026-12-13T07:38:23.656Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoactive-reformer-pilates-hamile-pilatesi-klinik-pilates-etimesgut-0b82e732e2.png",
-      "sha256": "ec9a33f6df18bf82fa42cb12bae68c6a561df4e1918ae666ef1a3a2227d57bf1"
+      "sha256": "b2cd79efc1910b6ef74e1171187ab7cba66ef3a77b4d6dc336a4baf59f295dd9"
     },
     {
       "row": 97,
@@ -406,7 +455,7 @@
       "verifiedAt": "2026-12-13T07:38:28.684Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/via-fizyo-ankara-etimesgut-hamile-pilatesi-reformer-pilates-fizyoterapis-43cd3911e4.png",
-      "sha256": "a5b350ee91fd3dba2a143dff18e9f12cb20e8ddec8ed74f4102aeb4e229bb74f"
+      "sha256": "e97e9a23ed7b5fbf99dc55bc145103ee320c721555aa76a3bf71962e8fdacdc8"
     },
     {
       "row": 102,
@@ -421,7 +470,7 @@
       "verifiedAt": "2026-12-13T07:38:33.546Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/polatli-fizyoterapist-sude-yucel-polatli-reformer-pilates-polatli-fdb5dfa8fc.png",
-      "sha256": "13308ad47bf186ecfaf807f7b41a951df985099488254b2482cf770a7f631ea1"
+      "sha256": "1133b22370b2212304b98d779ecee68086378f58c37ed1866c1fdc01aca2d297"
     },
     {
       "row": 104,
@@ -436,7 +485,7 @@
       "verifiedAt": "2026-12-13T07:38:38.579Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/leran-pilates-air-yoga-studio-cankaya-f2264c58ac.png",
-      "sha256": "f7aa6247ebe1a060636882d9e23b5116678eb134f93b57d1bbbe819f9aef5c8b"
+      "sha256": "db2c565c67841620c686b5900c567259157612dcc91f05f541e18b81e059d001"
     },
     {
       "row": 105,
@@ -451,7 +500,7 @@
       "verifiedAt": "2026-12-13T07:38:43.474Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/polatli-fizyoterapist-selinay-durak-erin-klinik-reformer-pilates-polatli-9570cc291e.png",
-      "sha256": "da0fbf32dba30c7226a4b48e22e90a2708540e1aaac5d1c8a209c115debe2ccd"
+      "sha256": "ac73774bee1933a8c280aa301e84a4268c336ef53bd1c92c072b6ceda1cd8924"
     },
     {
       "row": 107,
@@ -466,7 +515,7 @@
       "verifiedAt": "2026-12-13T07:38:48.364Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/therapi-pilates-cankaya-fdf276cff8.png",
-      "sha256": "990c6423d20a3ff92460c2d9a571f241c446d72a891e5e654b4ab7272a26bbdd"
+      "sha256": "0c9260640f89edc055af2eac93634069b313f6e63a84d69564baf83b20de86a2"
     },
     {
       "row": 110,
@@ -481,7 +530,7 @@
       "verifiedAt": "2026-12-13T07:38:53.502Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/helya-yoga-studyosu-cankaya-6462179ea7.png",
-      "sha256": "35317301ef35fe7dfcf655727ae9b3bd9d40f81f1994b92d88d9e2b909cb4b53"
+      "sha256": "1d2bca1810ad70916a9167d9020a4a63dc7a0e6fc09583eb6d4efbeacb993a22"
     },
     {
       "row": 114,
@@ -496,7 +545,7 @@
       "verifiedAt": "2026-12-13T07:39:02.956Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoflex-pilates-studio-yenimahalle-f3a59c6c59.png",
-      "sha256": "48452687f583d900e5d8f60ee2877a425588b24fd9d8ba8f8c4e4ac40fc98918"
+      "sha256": "63ed08d88638af849387b487d0953c91aac0143324304a58ac6d15d7d13d45c5"
     },
     {
       "row": 118,
@@ -511,7 +560,7 @@
       "verifiedAt": "2026-12-13T07:39:10.194Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fittown-yenimahalle-b43d9009b3.png",
-      "sha256": "ea20dd989774b20c796caadbe1925d92e4e7a253da21ade7d82e87479ca9192e"
+      "sha256": "eeca0053c4ac48dce5b6b8b70045b400c7dea38a20ba57c9eb0982acaff8619f"
     },
     {
       "row": 122,
@@ -526,7 +575,7 @@
       "verifiedAt": "2026-12-13T07:39:15.142Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/yuksel-baydar-pilates-salonu-kecioren-af627e087a.png",
-      "sha256": "2b7bb842ffde35dcbfa84b97841edf6b994d72c27979629f83debec52aaf57e6"
+      "sha256": "8d993555c5a796da4657f15836974a8653d319c73c9b62802d39fe389bc73975"
     },
     {
       "row": 123,
@@ -541,7 +590,7 @@
       "verifiedAt": "2026-12-13T07:39:22.244Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/diwa-pilates-cebeci-cankaya-589f1c493f.png",
-      "sha256": "119f8c1d6a4636efaa1f1e4f7d875801abe4aa0aaf34f7a650eec7653830fc62"
+      "sha256": "2b1a9e4c525f2e344a2b36c3f26f47378c9cd8217689392f3d984e7a25af37f3"
     },
     {
       "row": 124,
@@ -556,7 +605,7 @@
       "verifiedAt": "2026-12-13T07:39:27.336Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoreformer-pilates-studyosu-yenimahalle-1d76e28519.png",
-      "sha256": "2efeeee71adbe164cefb83f8cd24f1e825f6d91c8c3dcc0082e4d6523fac0553"
+      "sha256": "7f83f5b5a83ad1e52a5e78cd22f64f2fd6e84b85b54fbf7c371605bccb2e8914"
     },
     {
       "row": 125,
@@ -571,7 +620,7 @@
       "verifiedAt": "2026-12-13T07:39:32.182Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyohit-beytepe-nursel-yapi-cankaya-56b68865ac.png",
-      "sha256": "881de85747f2f71a2887f0fe780ca922b58dc1bede7a8e8c14a0d4c8a2e9dc05"
+      "sha256": "c2609cca7e58a4f042a14a8db5330389d51c7c027671971dbad0b7994952a144"
     },
     {
       "row": 129,
@@ -586,7 +635,7 @@
       "verifiedAt": "2026-12-13T07:39:37.054Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/valens-terapi-manuel-terapi-pilates-cankaya-9bfbf564bd.png",
-      "sha256": "af8d4c084d31d7293fa9cfda0b4536cc5d6369267b320823457f2e148fcaa5bd"
+      "sha256": "7440e244e2693f5bd452e505f97b69235b888e75f2192520d9622f88dc26c741"
     },
     {
       "row": 131,
@@ -601,7 +650,7 @@
       "verifiedAt": "2026-12-13T07:39:42.139Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/letsfit-mustafa-kemal-the-royal-athletic-house-cankaya-318ff7e7d4.png",
-      "sha256": "3a6b42303a67730826be4bddda9aedd555b914bdbc724d9c9155136066b97000"
+      "sha256": "093969956b37f8895960ee2b690ab144d69b541ce9ab8ed16a9c72e446075500"
     },
     {
       "row": 134,
@@ -616,7 +665,7 @@
       "verifiedAt": "2026-12-13T07:39:47.476Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-hilal-sahin-dokgoz-klinik-pursaklar-8e033e9d1e.png",
-      "sha256": "75bfa2946a239b20e228abeacd7c2837f65a022918596882dc23c2f485a6e9c6"
+      "sha256": "c8e9eba6d55186be8066a3640107a0325e780c8e001ecea39ad1c7c284061e6e"
     },
     {
       "row": 136,
@@ -631,7 +680,7 @@
       "verifiedAt": "2026-12-13T07:39:52.626Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/gladiator-gym-cankaya-81174f9f8c.png",
-      "sha256": "932aa892ca22284687b3c638d45c0ca0ae6ec68f96c72c4b76413203e058bd71"
+      "sha256": "b8d7f524dd5a1dfaec668d39da1130421567d8d9f98b8553118c208c3496e949"
     },
     {
       "row": 143,
@@ -646,7 +695,7 @@
       "verifiedAt": "2026-12-13T07:40:44.824Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/best-flow-pilates-kecioren-742e01322d.png",
-      "sha256": "031be7ccc09824fd3c36070e522b1a1a2feb75f42e4981bd6b47786bce448344"
+      "sha256": "65bc49337e07c2ccf84c3673e2406364f612b1dd662022ab7fccf2838632a5f7"
     },
     {
       "row": 144,
@@ -661,7 +710,7 @@
       "verifiedAt": "2026-12-13T07:40:49.675Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/art-of-physiotherapy-umitkoy-manuel-skolyoz-terapi-ve-reformer-klinik-ge-acc0e47613.png",
-      "sha256": "8ec840c084d965240006b24eff15ed2e67f0906e253c297201810a0bd8b1b6c1"
+      "sha256": "eaca9ebcae3dedb3963e99e4ad6b1d8ad9385e46c7bbc0ff2d14d392eeec77bc"
     },
     {
       "row": 148,
@@ -676,7 +725,7 @@
       "verifiedAt": "2026-12-13T07:40:56.823Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyobee-pilates-studyosu-etimesgut-977a871c1d.png",
-      "sha256": "997c08d699516187a1791e8074fad15adbbc2a39b1d0bd0366b74165f417cfa6"
+      "sha256": "5d64e0d96ef6d44366c0420f57e0e0f415b705085869ac656e3cc6381a912b05"
     },
     {
       "row": 149,
@@ -691,7 +740,7 @@
       "verifiedAt": "2026-12-13T07:41:03.974Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/gymard-pilates-spor-salonu-fitness-personal-training-cankaya-0ce52cff61.png",
-      "sha256": "e8be6982988716bac9e0c0025b38c44d60753adb686f62d60c40f53c3eec17bc"
+      "sha256": "35c36cdf97feb14c5df89a5ec56e65e5ba6fc6edb7614e1fa231eee1390252f6"
     },
     {
       "row": 152,
@@ -706,7 +755,7 @@
       "verifiedAt": "2026-12-13T07:41:12.858Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/prana-nefes-ve-yoga-merkezi-cankaya-d9a5ef80bb.png",
-      "sha256": "28ba2cc78555027f09cef6dbc617f4e5bb9e7fe1626c9b1042edf0bc8ab74e67"
+      "sha256": "0ec4ad3c6de45bba0ca5a997680e5964b1f6c1219cfb987d5e4e6c48d1a8abfc"
     },
     {
       "row": 154,
@@ -721,7 +770,7 @@
       "verifiedAt": "2026-12-13T07:41:19.908Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/misss-pilates-studio-yenimahalle-30f13cffed.png",
-      "sha256": "188af76c71483ef2bd932f673e99483ed1fee6667884c0fc1b622c131d2dafab"
+      "sha256": "102da3d33be203707ecb5c9327c13f606cbf49a7191599ce083e09b34bf59cf5"
     },
     {
       "row": 158,
@@ -736,7 +785,7 @@
       "verifiedAt": "2026-12-13T07:41:25.007Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/onset-pilates-cevreli-altindag-a7305ca73e.png",
-      "sha256": "9fb0dae5c8b285cce5c2bd889ae9bb61aa3169074b4485162d3cb3913ae54c7b"
+      "sha256": "bc1631c95108d5618e6f3cdf4594bd48d4d91ac90797e0fb0c8b21bbf12c8051"
     },
     {
       "row": 160,
@@ -751,7 +800,7 @@
       "verifiedAt": "2026-12-13T07:41:30.008Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/paze-pilates-cankaya-0d4b44ddfa.png",
-      "sha256": "30f1d0a1bec565f59c604b1e0b996ba255bb9ffc9b2fe9ec5c218c7fc835b1ac"
+      "sha256": "13a64783cd8bd4d3b8282c01ceebcec77e1c2280c07f7bb100c951236920eba5"
     },
     {
       "row": 162,
@@ -766,7 +815,7 @@
       "verifiedAt": "2026-12-13T07:41:35.140Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/moona-pilates-ems-fitness-cankaya-70f4723942.png",
-      "sha256": "5e73bcd72d1729af2b248129def52fc99d097476e000ebe431ff88dc5394621c"
+      "sha256": "577df3bc82658a129f493333e41463aecdbb97dd4967411e92b03086c5328f60"
     },
     {
       "row": 166,
@@ -781,7 +830,7 @@
       "verifiedAt": "2026-12-13T07:41:39.857Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyobluhosdere-cankaya-e172a4237e.png",
-      "sha256": "cabd8c6546c8d7adf68415b9c59885c381b1817b52315ecc7c21288e40f3f1cc"
+      "sha256": "d72ff4a2824a0c6bfdec930fd92ba64bf50d272117be4f8bf1aa60cc966c1958"
     },
     {
       "row": 173,
@@ -796,7 +845,7 @@
       "verifiedAt": "2026-12-13T07:41:46.723Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/dora-dans-akademisi-cankaya-f87bb65348.png",
-      "sha256": "d57eb2c302c84b1fa426645a2916bf6c8fc853d5c0cbcf38f8f2ae81d8a80220"
+      "sha256": "41605b6de08ea4431d2a4d1f2ce5d45f0add337506c0945365def619b9d72c62"
     },
     {
       "row": 174,
@@ -811,7 +860,7 @@
       "verifiedAt": "2026-12-13T07:41:57.191Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/hk-pilates-yenimahalle-yenimahalle-72a5c509dc.png",
-      "sha256": "84d7ffc52524eee46dfc9b3b6ef4605ce85d5e2c3f34517bd79b6a076a30ffd4"
+      "sha256": "42d03f6d0dce0ac1c827f96936f7714fbceee2fc8f718158b4bfa69e99b2e56b"
     },
     {
       "row": 175,
@@ -826,7 +875,7 @@
       "verifiedAt": "2026-12-13T07:42:03.899Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyopark-ankara-cankaya-893defcc75.png",
-      "sha256": "a065d324ea2914e888cc435363c73a2766dce6fe20064940949198dc3ad27d77"
+      "sha256": "3802f080b0adba5733cf5fdd609b424b185f601c18100e4d58d19c63c91082eb"
     },
     {
       "row": 177,
@@ -841,7 +890,7 @@
       "verifiedAt": "2026-12-13T07:42:11.006Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fang-sport-social-club-yenimahalle-e95079013d.png",
-      "sha256": "e38ac2ea454c8c28812a0133a36c138a3c77387e4de884904adc9719bab3c6f0"
+      "sha256": "86a7c082d05a60ef7ad388fa2213e0b337ae64c979f0fe3e8cd5f29334bed4e5"
     },
     {
       "row": 179,
@@ -856,7 +905,7 @@
       "verifiedAt": "2026-12-13T07:42:15.983Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/cenk-fight-spor-kulubu-polatli-70dfd4b893.png",
-      "sha256": "e99d0f43fdcc349b1e598d77b6cb78123397da8817a10b9a639a2d407f605ed6"
+      "sha256": "1a275337e591a318adc1292841f1d813262cd9806bcd6fe29c9d330ff141463d"
     },
     {
       "row": 181,
@@ -871,7 +920,7 @@
       "verifiedAt": "2026-12-13T07:42:21.152Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/senay-aydin-pilates-studio-golbasi-b368a11b0a.png",
-      "sha256": "88cf31ce7a29bec6e74775252e500e275ce61cc62483c702af84e8dee972fcd3"
+      "sha256": "98a610b559d9357110029066ef2bd78dcd653dba2fade00241254fc543d4ca2e"
     },
     {
       "row": 183,
@@ -886,7 +935,7 @@
       "verifiedAt": "2026-12-13T07:42:28.358Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizlates-fizyoterapi-ve-pilates-merkezi-yenimahalle-7b1132eb33.png",
-      "sha256": "8c418d71c09c8abae533d150846e7bb442993bf0ca450b83c8cc47c75e5e99da"
+      "sha256": "e960918edb43eaeed0265aa946ba3fcb3f30f03b4e2141916f0cc1e9e37889ca"
     },
     {
       "row": 192,
@@ -901,7 +950,7 @@
       "verifiedAt": "2026-12-13T07:42:33.338Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/lion-fit-club-cankaya-1acc2e54a9.png",
-      "sha256": "71f1e0a55b1eb65fa658cca3d5a0cd517f5a71a0e21ae7ab052b61f73ffb3015"
+      "sha256": "de7d60150bbc4524c5e9ad30631854a5e6faba578ee932cf0407ab8f313a4508"
     },
     {
       "row": 200,
@@ -916,7 +965,7 @@
       "verifiedAt": "2026-12-13T07:42:38.322Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/harmony-fizyoterapi-ve-klinik-pilates-etimesgut-76ddc0513c.png",
-      "sha256": "bfe746878e6df7f8a6127a327312fafe5b5ce6e094d5aec20400e75491f7f9f5"
+      "sha256": "3c2ffe7de83fc732210dfe372204fe6ade67786dbbf7f2a23544f46ff3316f8a"
     },
     {
       "row": 210,
@@ -931,7 +980,7 @@
       "verifiedAt": "2026-12-13T07:42:43.429Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/enfizyo-pilates-studio-kecioren-9eab980600.png",
-      "sha256": "b29953ed48bf05791ef7183eb038bc5016a325e175ca6d835a002495ec483cef"
+      "sha256": "89be127d126d0962968c61d0fae7a2e008ece8608b6bf0ed830bd3b358bdf93b"
     },
     {
       "row": 211,
@@ -946,7 +995,7 @@
       "verifiedAt": "2026-12-13T07:42:50.266Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-gizem-uyar-reformer-pilates-cankaya-ad125e8f23.png",
-      "sha256": "5922379cd544503ba518f8ac5030709a8ad7781d2e0d4b5121fa2022f4738932"
+      "sha256": "0a3ea3b2d07f8a1ca5aa5ecec1d9c5ca07c67d682a49f519759ab0a6cfc9d71f"
     },
     {
       "row": 217,
@@ -961,7 +1010,7 @@
       "verifiedAt": "2026-12-13T07:42:55.376Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/lav-fitness-yenimahalle-fcc4f5daac.png",
-      "sha256": "b38f4737a4d178b75f5a90754861a4d518cd108690c331e799c8ee895011254a"
+      "sha256": "d45d34a78d5eddf4eac0e1d765a8d0114cadbd3edd79c4dd714ae03049d2fca8"
     },
     {
       "row": 218,
@@ -976,7 +1025,7 @@
       "verifiedAt": "2026-12-13T07:43:05.938Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/dilan-kara-pilates-yenimahalle-0117ca7f97.png",
-      "sha256": "96b7975b85a5a4bd01e4e68874a138020ff1906d500a8dca1b4e8f5c12aa7ab8"
+      "sha256": "22650b428b4c6fd40f4fca063a8ffa28d8ac3cfd736a10e6682f60fd25f309aa"
     },
     {
       "row": 222,
@@ -991,7 +1040,7 @@
       "verifiedAt": "2026-12-13T07:43:12.888Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-selen-kaman-fizyoterapi-pilates-cankaya-fc5c80db5f.png",
-      "sha256": "631b6fd6977b4eb2d7c676e42c1b3d448e524b00cdc40e83b5d572c1857ab527"
+      "sha256": "fb6545641d86142900a0961352b4dfaa55b2fd9f15a34f99ee04ad48371a5bfb"
     },
     {
       "row": 223,
@@ -1006,7 +1055,7 @@
       "verifiedAt": "2026-12-13T07:43:17.834Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/uzman-fizyoterapist-firuze-aygun-evde-fizik-tedavi-pilates-cankaya-2055f765b4.png",
-      "sha256": "19f3efad6ad6a313bf9ef97bec147a58c979ce5b5542104ad1ba24b40e061a89"
+      "sha256": "2aabd5f81d8cab5b3fb9805884e3226eb8de6caa521996cc864509838164e35a"
     },
     {
       "row": 228,
@@ -1021,7 +1070,7 @@
       "verifiedAt": "2026-12-13T07:43:22.779Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyo-dynamic-pilates-studyo-etimesgut-fbcbb73a50.png",
-      "sha256": "032eb1dc07247888e580a095a253561d4f1b42997c0dcb36ecf0be9bc508f7cf"
+      "sha256": "89f5916c8651b67d51123ce3ed80d40246fae98b39a1ee3e0fa4203615ffd1fb"
     },
     {
       "row": 230,
@@ -1036,7 +1085,7 @@
       "verifiedAt": "2026-12-13T07:43:27.772Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fzt-acelya-gunduz-fizyoterapi-klinik-pilates-ozel-saglik-meslek-hizmet-b-cf615854ab.png",
-      "sha256": "e6705745b20a119470251419d48e6cebbf517a7ceb1fe2aeab744055c5e4ff40"
+      "sha256": "ab6b480f170e286cec3a80f17a26b38758e2cc5b2205e21f764415a0bb59d1af"
     },
     {
       "row": 235,
@@ -1051,7 +1100,7 @@
       "verifiedAt": "2026-12-13T07:43:32.550Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/bloom-pilates-studio-cankaya-72abc62e5f.png",
-      "sha256": "b4001f30a550a96eb7b0a65837f9eb8bbbb19cf13c0a2f11ab2a7173ccfb86f5"
+      "sha256": "8b09bff554a534922ecebcb406e0e2f73967fd4475aee220671f88d48bab6169"
     },
     {
       "row": 238,
@@ -1066,7 +1115,7 @@
       "verifiedAt": "2026-12-13T07:43:37.521Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/yogahara-ankara-yenimahalle-9c1efa4299.png",
-      "sha256": "30ee585269cd92b71f905f828b1a090304afa85d6dc18df4e733041dcd354264"
+      "sha256": "aeaab33b3791154820a5075ad0986112d6f31a2f20b35bab4cdc721e4daeb9bc"
     },
     {
       "row": 239,
@@ -1081,7 +1130,7 @@
       "verifiedAt": "2026-12-13T07:43:42.288Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/talents-cimnastik-yoga-ve-pilates-cankaya-f2f3c1fda6.png",
-      "sha256": "d5d462039a13aafa8b9341e655cf2fafc348d354979d5361081132137a30febe"
+      "sha256": "5928a7deff4d7e2f0ce9d70cae021e1c34d39db80a8977a800c31b757a507f2a"
     },
     {
       "row": 246,
@@ -1096,7 +1145,7 @@
       "verifiedAt": "2026-12-13T07:43:47.270Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/soft-pilates-studio-cankaya-7d3ffff32f.png",
-      "sha256": "c8fd3813b3d6b15fb3bb6d9cad9125ab3fb42ec081345bad2f1af06ff737cede"
+      "sha256": "44739ba862548ac34f3e04b523d0bbaa37ecbafbe70475f35e985f585560f0a7"
     },
     {
       "row": 254,
@@ -1111,7 +1160,7 @@
       "verifiedAt": "2026-12-13T07:43:52.354Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyo-flexart-cankaya-38fd487078.png",
-      "sha256": "077dae3fad851fda2a447e1945b05d164b638cbad3de55b2ddbdf346ae29b953"
+      "sha256": "117490c4a20d7402d2dad717dc3dfd416468e98705614105c2eda2e9ce8d44b8"
     },
     {
       "row": 256,
@@ -1126,7 +1175,7 @@
       "verifiedAt": "2026-12-13T07:43:57.343Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/gymon-personal-training-pilates-studio-cankaya-e5b6b411da.png",
-      "sha256": "bc00787879dd8a801906cd7d43ed16f08212e46ed5f0253f137de3aaaaa7aaad"
+      "sha256": "af15f05a971c32a98faa331c51444a8ae93c8ab7919423636db476e1cb8a451e"
     },
     {
       "row": 259,
@@ -1141,7 +1190,7 @@
       "verifiedAt": "2026-12-13T07:44:02.217Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/c-a-clinic-ankara-pilates-cankaya-47986327c9.png",
-      "sha256": "ae4f1efda193c4e5a790e162544559087a9ae23536c27826d15eeb6657f58267"
+      "sha256": "51ee1923116ec51d625f466d4a7a5b022cca4a0cd1c6d1e1b29bcd5a17e7f2d8"
     },
     {
       "row": 263,
@@ -1156,7 +1205,7 @@
       "verifiedAt": "2026-12-13T07:44:12.333Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/uzman-fizyoterapist-nur-barlas-yalcin-fizyoterapi-pilates-etimesgut-8d6fbb28f2.png",
-      "sha256": "4898a88357b5e28c8a92cb6c3932039c96e98e18228b1dfc10b1660af3cf4420"
+      "sha256": "fffe1ff73a14436d7106151d3a8f36e4df0ef2fece102067dcb9392d8e2babe2"
     },
     {
       "row": 266,
@@ -1171,7 +1220,7 @@
       "verifiedAt": "2026-12-13T07:44:17.169Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/gulcin-ince-cimnastik-akademi-golbasi-15201da24d.png",
-      "sha256": "afcb703ac38e92635c449621fd9d3253e88de5bf0df0eea2986777b96ff63d80"
+      "sha256": "e06d2b24e66fe89e662cfb5ffc7fcf5b6f92033484f9c5fa9a0f1f967dd560f2"
     },
     {
       "row": 268,
@@ -1186,7 +1235,7 @@
       "verifiedAt": "2026-12-13T07:44:22.078Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/west-fizyoterapi-pilates-cankaya-b75281aeda.png",
-      "sha256": "10714bffa4772b955f3facab9d3a049951bee45d7b4bc92b232ca627e7bb2bf2"
+      "sha256": "9b94cc8a034268cc13c38828877201965cddfd0bf5be366bc51e47911a4c71e6"
     },
     {
       "row": 269,
@@ -1201,7 +1250,7 @@
       "verifiedAt": "2026-12-13T07:44:29.353Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/power-house-pilates-etimesgut-411d793e07.png",
-      "sha256": "4d44bc4d1a790642588b90fd4f715c303423e3c3f41e5c27a3472294644cc834"
+      "sha256": "c101d27a04d5bc0758e4b524bb9e8d1b8821839e6579e19ad7d45908b4b92998"
     },
     {
       "row": 270,
@@ -1216,7 +1265,7 @@
       "verifiedAt": "2026-12-13T07:44:34.352Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/pow-gym-personal-training-studio-cankaya-176f1040c7.png",
-      "sha256": "93a0257752be627b2c181a451f7fec6dca46a2aca53b19c32187f1cb734acb7d"
+      "sha256": "cfb6bad21012241c06c2bacc22d768bee1e1be64fa2b5d5f5ba19da94b04237e"
     },
     {
       "row": 271,
@@ -1231,7 +1280,7 @@
       "verifiedAt": "2026-12-13T07:44:39.377Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyolady-pilates-incek-golbasi-fcd2aa0397.png",
-      "sha256": "330fe9c16e9f60a6f6795c1cb75fc60aa1dab330e1724f4f8e64bd3332c78d5e"
+      "sha256": "0289528e545317bcf0d746f5d22b6ea5080bf6aefcd1d9566c429e1659a98a14"
     },
     {
       "row": 274,
@@ -1246,7 +1295,7 @@
       "verifiedAt": "2026-12-13T07:44:44.264Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/burcin-yoga-pilates-cankaya-4c0ef77921.png",
-      "sha256": "a5b125e0c5e8b2d2abd26dbd40ccb82cd3a1a289f04f8aa35ade3d2351213d5f"
+      "sha256": "fbd5ba7d02bc863047a4460050ca4f97cc22cc16cdd3b3aefc6ecd97ee91621f"
     },
     {
       "row": 279,
@@ -1261,7 +1310,7 @@
       "verifiedAt": "2026-12-13T07:44:49.084Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/velocity-pilates-cycling-more-cankaya-9e2d11d59f.png",
-      "sha256": "66d13f44f01c7db174a1c9a31707d1cfa080ec996a0c69af08727f5b596b127c"
+      "sha256": "e7985cea66e2612403f09f39cbd16795c92a254c2a7d9332bc19bf701b9248c4"
     },
     {
       "row": 281,
@@ -1276,7 +1325,7 @@
       "verifiedAt": "2026-12-13T07:44:54.050Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-mehmet-ali-kus-egzersiz-fizyoterapi-cankaya-3d358623f5.png",
-      "sha256": "943b943e31366779d43b149c7c604024ecc409fe8e256c651ea9f232fecc5aa9"
+      "sha256": "69dad83103d5e622b51ee5a8e45a2fcc5f9d0f049df426b8ccdd9a68a49636f3"
     },
     {
       "row": 284,
@@ -1291,7 +1340,7 @@
       "verifiedAt": "2026-12-13T07:44:59.236Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/uzman-fizyoterapist-miray-bardakci-pilates-saglikli-yasam-cankaya-e248c7cf51.png",
-      "sha256": "6c4c97959cf002295fc54b70f2024410676257f93fdf550b01a44e09e6f97ce1"
+      "sha256": "597aa34a3f5247a6fb725e883b00b06b51ed3532ab723945ac1fea311030aa53"
     },
     {
       "row": 285,
@@ -1306,7 +1355,7 @@
       "verifiedAt": "2026-12-13T07:45:06.486Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/sincan-fitbody-pilates-studio-gym-sincan-f344e388cf.png",
-      "sha256": "cce5ea0741b0a92911142068cbc119434f017218e2eadb3051651e681351e4cf"
+      "sha256": "081e0aac36e1afd11790aa18e1ddb459d534fb53351ec918e71fd457e7dea147"
     },
     {
       "row": 286,
@@ -1321,7 +1370,7 @@
       "verifiedAt": "2026-12-13T07:45:17.477Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/new-moon-pilates-studyosu-kecioren-5686c5d1de.png",
-      "sha256": "47243919af30a77d793f230eadfd0f41bf9a99b0c2b8d6377db5828ab89df541"
+      "sha256": "d27e980991b674e23efd60d495116203bbb73b028dc33b775fb5d516ece6931c"
     },
     {
       "row": 290,
@@ -1336,7 +1385,7 @@
       "verifiedAt": "2026-12-13T07:45:22.797Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/rset-athletic-cankaya-14e29f8413.png",
-      "sha256": "2bd28619358e608a26dded3ad0f527e2d965c29a9d98f8794a7e062fa50e287d"
+      "sha256": "5df25af54e97782162b8c68fcdeeefd970dc127a27dfc58b17e237dcd5423c03"
     },
     {
       "row": 295,
@@ -1351,7 +1400,7 @@
       "verifiedAt": "2026-12-13T07:45:27.732Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/dogu-yoga-yenimahalle-ea1a537f21.png",
-      "sha256": "b75fa59254877859dad026fedc587845441346b18a2b0e409e9f8d597c45caf1"
+      "sha256": "2de3e5cf02168e872716bd15c8a5c1ef17f1d4bad5e7976954f76160e42bec0f"
     },
     {
       "row": 298,
@@ -1366,7 +1415,7 @@
       "verifiedAt": "2026-12-13T07:45:32.528Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/tgc-fit-studio-umitkoy-cankaya-56701f16b0.png",
-      "sha256": "454847362bbed1dd6055bd3deee8cad05b4ee754f1e137bac82e53506036be24"
+      "sha256": "63abce1f26424944ffb88332219f4f67ceeb96ea0c33ac6f8000c49c402ff339"
     },
     {
       "row": 304,
@@ -1381,7 +1430,7 @@
       "verifiedAt": "2026-12-13T07:45:37.569Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/cagdas-pilates-studio-altindag-470e30d966.png",
-      "sha256": "b27a6e74e06bf7c0c5559366eb8f3fc20e32b1e85425974d1c3f2a135386cef9"
+      "sha256": "bcf05f6270731f5f77324da0c635914488f6f1fb9287cbe9d21ed57adc96f8b1"
     },
     {
       "row": 313,
@@ -1396,7 +1445,7 @@
       "verifiedAt": "2026-12-13T07:45:42.616Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fi-yoga-studio-polatli-20a336bb68.png",
-      "sha256": "5906f8304e5782ac5eb3fa4d031b01576853546628acb748ca18a245d679240a"
+      "sha256": "6f3e19e0bc9888920e6c6952cca26eff76e356d7f4aaf4cac81cb8b5560eb7ae"
     },
     {
       "row": 319,
@@ -1411,7 +1460,7 @@
       "verifiedAt": "2026-12-13T07:45:47.784Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/golbasi-spor-merkezi-boks-pilates-cimnastik-golbasi-d1e599d2c4.png",
-      "sha256": "d8dda5c27e7528f0bacf2ba9b6665e3c551fd1cd432264299dff1bdd0bd798d2"
+      "sha256": "9f51da26dd08bb029a71e441b803dcbc09dd5fb6033ded2c9cdefea50c770de7"
     },
     {
       "row": 324,
@@ -1426,7 +1475,7 @@
       "verifiedAt": "2026-12-13T07:45:52.735Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyogizem-pilates-studio-etimesgut-d6edd04b68.png",
-      "sha256": "3d183f8d763b9d41df7bfce305f97ee16b66e12a119b1898441582be50c42dad"
+      "sha256": "73fe2ecd29c2f919fe0636b601fae65ddc70a81d8edb154a57be0e9ff6a63344"
     },
     {
       "row": 333,
@@ -1441,7 +1490,7 @@
       "verifiedAt": "2026-12-13T07:45:59.677Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fitology-personal-training-pilates-cankaya-92d931dd2f.png",
-      "sha256": "6814c9b7d64e44a5a62e4cc702642166adbfa42fedc835cbab8ccd6bf5d4a2a1"
+      "sha256": "d61127a02d857c7aa1f29ddc7a3afbf0e2ea2bccc39197150653dfc69fc5d486"
     },
     {
       "row": 338,
@@ -1456,7 +1505,7 @@
       "verifiedAt": "2026-12-13T07:46:06.893Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-fatma-guler-ozturk-polatli-f014c7ca9f.png",
-      "sha256": "8b3a6236183300a1f3a95630ff89c0c7a72145be65264537e3d20b8bcef36262"
+      "sha256": "24d3e060e7d7f7d06a3b9d9d46cac2d113218d71eb50efbf82d3e287cd579e35"
     },
     {
       "row": 341,
@@ -1471,7 +1520,7 @@
       "verifiedAt": "2026-12-13T07:46:17.233Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/pure-and-flow-pursaklar-9405ebe334.png",
-      "sha256": "134db3ff889959057b8ae4085e0b4590b3bb9f3dda125554397633ad0009da3c"
+      "sha256": "6324509042d15494c424f86993967714c4a25d949fdc9e966c185b52b8131575"
     },
     {
       "row": 344,
@@ -1486,7 +1535,7 @@
       "verifiedAt": "2026-12-13T07:46:24.211Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/br-reformer-pilates-mamak-2e23bb5a24.png",
-      "sha256": "026d60b515485ee72a8a8c0f44c2bf292814af2e0ce467a589988ca499e3648d"
+      "sha256": "f6730cbba8afa798347edbd896c65ae342de7df5f735ea78dd34ebde9f76f93f"
     },
     {
       "row": 347,
@@ -1501,7 +1550,7 @@
       "verifiedAt": "2026-12-13T07:46:29.017Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/yogaaliaankara-cankaya-155056b5ba.png",
-      "sha256": "17844071f53d6d4d7b3c2ddefcbc9c55794030acec5c8c267e820857e059b8b3"
+      "sha256": "cadb18db4a808d9413b08def1683f1805efe9d93a8bd513f13bb8cb7743473de"
     },
     {
       "row": 352,
@@ -1516,7 +1565,7 @@
       "verifiedAt": "2026-12-13T07:46:33.852Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/yasamkent-fizyo-pilates-cankaya-e294369705.png",
-      "sha256": "ebc1f97463b8dc7f81e484af88b94520f41202dae1c7f67d9e47156307c0b2dd"
+      "sha256": "07886939b38e819f061f36d5838a39360240c618c3efabec419cea350ff8eccb"
     },
     {
       "row": 355,
@@ -1531,7 +1580,7 @@
       "verifiedAt": "2026-12-13T07:46:41.339Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/the-balance-atelier-pilates-studio-etimesgut-a6465a1c58.png",
-      "sha256": "9298d6939726e82e0473b6ceba62d318f81faada1dad8fb0a8e3dda40460a0a5"
+      "sha256": "b64a39d6e936dd4a52c26bd42c4b2f5702b121f3cf3a40e5edd10bbbca99face"
     },
     {
       "row": 357,
@@ -1546,7 +1595,7 @@
       "verifiedAt": "2026-12-13T07:46:46.672Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/frezya-fizyoterapi-ve-pilates-merkezi-cankaya-2cf0d0ed95.png",
-      "sha256": "6083ce9bbe3d86ec6bf5bb560141435f7930efce3d08bed1cf685d3da2ade0ca"
+      "sha256": "55575d8817e92225b3b8759ba1b306b5a282bf7c447357966c48c844542bd2b2"
     },
     {
       "row": 359,
@@ -1561,7 +1610,7 @@
       "verifiedAt": "2026-12-13T07:46:51.849Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoterapist-nilsu-urkmez-manuel-terapi-reformer-pilates-pelvik-taban-s-43565e537a.png",
-      "sha256": "5dc243b1096c99c2e83906d7f1b2afe3f63564d65c484918726f23a087e5ddc9"
+      "sha256": "f0f2375b4e350a3fd91f130de9ab60731365da329eb6731378c9fa7f2eb2d7ca"
     },
     {
       "row": 363,
@@ -1576,7 +1625,7 @@
       "verifiedAt": "2026-12-13T07:46:56.703Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/nt-yoga-studyosu-cankaya-366db18314.png",
-      "sha256": "e456488448de52f5856ee3b85769027d8cba58a7612e29fc911e7f729505e87c"
+      "sha256": "88b71fececa2646620609f64f9cacca01a040177bcd6f8c9b27a8530e2cbe6e4"
     },
     {
       "row": 364,
@@ -1591,7 +1640,7 @@
       "verifiedAt": "2026-12-13T07:47:04.202Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyopilattes-pilates-studyo-yenimahalle-6414083c57.png",
-      "sha256": "7370fdd7978c470e184e7ba00f31f6d1aa7b9bbf948647c4469d1aa4c64a171c"
+      "sha256": "728abe04c1ac93e01f4236db9de808391c2b33f13752d202444d05c702f81cad"
     },
     {
       "row": 381,
@@ -1606,7 +1655,7 @@
       "verifiedAt": "2026-12-13T07:47:17.882Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/gizem-gokdemir-sports-yenimahalle-e7bf4c8827.png",
-      "sha256": "0796ef9480808ae47ece732ce5e74da9494c1fd5df630db53ee8e0d26f09e979"
+      "sha256": "bd138981dde4d0f5a967551c569df163206e83b19c800c908b11fcb632e074cb"
     },
     {
       "row": 383,
@@ -1621,7 +1670,7 @@
       "verifiedAt": "2026-12-13T07:47:22.804Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/mudita-movement-cankaya-06fb50cd64.png",
-      "sha256": "231340e5f0f4f30d86333d1bc68e83daf4bf264ae2df67b3006e678ab359d53e"
+      "sha256": "0ad7df4d0dd267145ca1a1b7d7bb088779d01859b0ac41a0436dc72b1116f7e8"
     },
     {
       "row": 386,
@@ -1636,7 +1685,7 @@
       "verifiedAt": "2026-12-13T07:47:27.684Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/yoga-moon-cankaya-ca54159340.png",
-      "sha256": "33c9d20d7e2e6e29125bbefcd2bcda12eddb0a54e42fd11c3e23ab13cace318e"
+      "sha256": "eeabea1bec9cc054c69abc37eacfba93fff08f04c60b3d0b61018ece86161e0b"
     },
     {
       "row": 387,
@@ -1651,7 +1700,7 @@
       "verifiedAt": "2026-12-13T07:47:36.741Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/n7-training-systems-pilates-yoga-studio-cankaya-f4336250cd.png",
-      "sha256": "f2e47b55b80f8d1b52061e25b95b1ef2fea2eb990394317598697096a128c7d2"
+      "sha256": "7bb0868fa977464df542fc52d71bcb8a0729d41087b97248f90bce363223cb7a"
     },
     {
       "row": 390,
@@ -1666,7 +1715,7 @@
       "verifiedAt": "2026-12-13T07:47:41.576Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/cayyolu-yoga-cankaya-23c9a06c78.png",
-      "sha256": "85ff1be5bc275cfa235ad320f5934285d5688bfcf405d72978bace0967162527"
+      "sha256": "fe6c770fb327912789628c5f79c4836a29110ba9c95d4f9d532cea1f4dcd8b38"
     },
     {
       "row": 391,
@@ -1681,7 +1730,7 @@
       "verifiedAt": "2026-12-13T07:47:46.548Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/ankara-yoga-mandala-yasam-cankaya-11f96a3d14.png",
-      "sha256": "91dd8abb1a281ff88d9fccaa62e5a5829a83539cb288a90344902fdc6373592b"
+      "sha256": "a99bb1be844d18bdae44e2e25881ff5b64ed9c0554bddedeeba5aa9b86b48131"
     },
     {
       "row": 393,
@@ -1696,7 +1745,7 @@
       "verifiedAt": "2026-12-13T07:47:51.566Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/akademik-fight-club-cankaya-b5f9bb1584.png",
-      "sha256": "1f8319c22b820d6673b489b422c6a9aa0a0bf9000320df503e3e9b6087b26b86"
+      "sha256": "728046d582db037a04aabb3650e693684d87a1cb6cb22a0b754c91cbd763456f"
     },
     {
       "row": 394,
@@ -1711,7 +1760,7 @@
       "verifiedAt": "2026-12-13T07:47:59.000Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/spi-pilates-fizyoterapi-danismanlik-merkezi-cankaya-2e92bc0777.png",
-      "sha256": "84ac31394b737105e2cb1debeaa56b6d4ae3d6afefd5ab2275f9cf5b8c2f62f7"
+      "sha256": "03ed7ba3016734da08d7a1daf36de4b287a28c6aa4afae6ac1d4febcd6c2ed60"
     },
     {
       "row": 30,
@@ -1726,7 +1775,7 @@
       "verifiedAt": "2026-12-13T08:29:21.765Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/bordo-pilates-academy-bellstone-hotel-bunyesindedir-cankaya-b4b0db0dbe.png",
-      "sha256": "dffec5551c7f6ab50c65e87220db27774c40538520aaec349f813e794c6a5443"
+      "sha256": "979298afdb79a2d2359ad862a3171bfd3d5594a91e22029156d72fc3dba169ae"
     },
     {
       "row": 32,
@@ -1741,7 +1790,7 @@
       "verifiedAt": "2026-12-13T08:17:33.095Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/mona-pilates-studio-etlik-kecioren-d9a30b0afa.png",
-      "sha256": "fc85cbbd1e76489a432f81b318d464f7ea9bcbc608683e811843ce45170af9dc"
+      "sha256": "2a8b72998e1157061c6eb1f6c7d418e189651e3c5890ac922bb53d3fe71cbd12"
     },
     {
       "row": 93,
@@ -1756,7 +1805,7 @@
       "verifiedAt": "2026-12-13T08:29:31.752Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fitclub-reformer-pilates-akcenter-etimesgut-8d5115aa35.png",
-      "sha256": "32cfb07cca7a6c4798c8da38439708f38892df1145c1b27475de21287f440dd0"
+      "sha256": "dd40af7d8b4711d8d1964f8cd403090634401731a1d46807011748a813f757fb"
     },
     {
       "row": 189,
@@ -1771,7 +1820,7 @@
       "verifiedAt": "2026-12-13T08:17:43.057Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/dilan-sahin-pilates-studio-mamak-3c4347abb3.png",
-      "sha256": "ee226d1fc0324d1cf54cf22cb5e86a24e662a0eeedf84cb5156b7d9cc04233ea"
+      "sha256": "94e7bed5e8ef8fa6489d88b042d77f368cbe8293794649d8b94bdb55517d1ac7"
     },
     {
       "row": 342,
@@ -1786,7 +1835,7 @@
       "verifiedAt": "2026-12-13T08:17:57.067Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/say-studio-ankara-etimesgut-2cd8297a55.png",
-      "sha256": "3f55f0f0d18edbcfabacb8e4d8bc6facd292827e87d054dc35dc6e72c4139237"
+      "sha256": "cba76c341f6281da542f488cf27f0c16ce488505390d290db7eff2b4a5b520c4"
     },
     {
       "row": 395,
@@ -1801,7 +1850,7 @@
       "verifiedAt": "2026-12-13T08:18:06.876Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/zinde-egzersiz-danismanlik-cankaya-95f74fddf5.png",
-      "sha256": "81d6decb67b62ffd64f9e3925fce5d3d3ac1f80d455f160459c68c191e7d8745"
+      "sha256": "53467f165f8d84a81913570d9b3fda3a289aa7663814ef8631d9620a9d757150"
     },
     {
       "row": 403,
@@ -1816,7 +1865,7 @@
       "verifiedAt": "2026-12-13T08:18:17.186Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/kavaklidere-reformer-pilates-yoga-fizyoterapi-psikoterapi-event-cankaya-0bbd2708ae.png",
-      "sha256": "a2a56572ef6aaada65c22cb099dd3f8af303bd256badfd5e683ed44b4099a7ff"
+      "sha256": "ec009a7500fb6be55f6119aee80fdeb4c13c4679ac89651ff3656930f616260d"
     },
     {
       "row": 406,
@@ -1831,7 +1880,7 @@
       "verifiedAt": "2026-12-13T08:18:30.096Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/vivien-pilates-fizyoterapi-cankaya-d5d43c6f6a.png",
-      "sha256": "74f55aa7f71fae378ab73d30c6c25bef3809ef219b1360915077110928693029"
+      "sha256": "3b92da26ddb05d1e415fddebc0a62c1c81d0cac02a4f7b034067cb3b16507f73"
     },
     {
       "row": 409,
@@ -1846,7 +1895,7 @@
       "verifiedAt": "2026-12-13T08:18:39.912Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/atolye-ruhun-nefesi-cankaya-926d3c735b.png",
-      "sha256": "6e02fd3cbf0cfa0cccab693cb15b3b362fe570ac77dcefd86220c9c673764e2b"
+      "sha256": "68b5e944e60ce65cb4498cea28c9f14af61e4444925fab1c833636fc28eda3ef"
     },
     {
       "row": 415,
@@ -1861,7 +1910,7 @@
       "verifiedAt": "2026-12-13T08:18:51.754Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/cukurambar-pilates-cankaya-ed778d4818.png",
-      "sha256": "850017b2c46ff3573abca5bb43692f8035898c5d45d8c927ea5f7e84524b8083"
+      "sha256": "5ffe0a586affc38dc16e59146a69139c3363c5dda40d151e186a075ac868d09d"
     },
     {
       "row": 418,
@@ -1876,7 +1925,7 @@
       "verifiedAt": "2026-12-13T08:19:01.512Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/melodi-yoga-mat-pilates-cankaya-f5d6c177fd.png",
-      "sha256": "18fb000009840df8fdaa12db733e7a600f309e34b4e5ebfd19b6bec78533b908"
+      "sha256": "fc49933afa78137a851a06c6bb00513857869d35357dab09b2a9d5e8725defd1"
     },
     {
       "row": 428,
@@ -1891,7 +1940,7 @@
       "verifiedAt": "2026-12-13T08:19:11.548Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/ashtangayoga-tr-cankaya-b345364823.png",
-      "sha256": "f179d3ef7139747fc16045a37b9c4b381495f6dec6a80a08e87690a329fd60cd"
+      "sha256": "dc51f0d51fae521729e5e0d80c65209e6e5c32ebacacc485146078719558c197"
     },
     {
       "row": 429,
@@ -1906,7 +1955,7 @@
       "verifiedAt": "2026-12-13T08:19:21.494Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fit-flex-pilates-studio-beypazari-aaf8868bcf.png",
-      "sha256": "c8c95737bb2d0a7b2b3b43e1dd854b240681f294149ed8f0ff1abbe71f9119cf"
+      "sha256": "e2f27e6afe5df773dbecb6608df5b14b234cb4d7122b1a056326126f6e8288b4"
     },
     {
       "row": 435,
@@ -1921,7 +1970,7 @@
       "verifiedAt": "2026-12-13T08:19:31.430Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/gulumser-yoga-cankaya-1d585d05a8.png",
-      "sha256": "e78284fa4d2c2d5b1db3f06818e3443476e55670b1286432172e8b1fb8709af1"
+      "sha256": "65258a47ef9cbd882022c69662c9f3ef9a1dd0cdc13c0dcd7a1bdea8a21578e8"
     },
     {
       "row": 442,
@@ -1936,7 +1985,7 @@
       "verifiedAt": "2026-12-13T08:19:41.491Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyohit-pilates-nursel-yapi-golbasi-68241da381.png",
-      "sha256": "615e1d9c67d36b0cfe47dd9e65593fb22b3921b543c3ed75e96e4451e06e3ad8"
+      "sha256": "a304d1e5e0ad2e62b16e4164a502376c6b78808b22b07d39562c279cc6972c69"
     },
     {
       "row": 448,
@@ -1951,7 +2000,7 @@
       "verifiedAt": "2026-12-13T08:19:51.424Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/duru-pilates-studio-kahramankazan-415a8aeb5c.png",
-      "sha256": "95f9a39dbe7f026d320381d412faa87ff7ddcbc5fc3ecb5ece67d2113fa18c12"
+      "sha256": "59dfa9980b95b2ab975788f7988230bb8ad9a8662e936da78877ba9806080e66"
     },
     {
       "row": 449,
@@ -1966,7 +2015,7 @@
       "verifiedAt": "2026-12-13T08:20:04.056Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/mizu-pilates-wellness-yenimahalle-b823ea8692.png",
-      "sha256": "4de68d8361349ec51c9a633f6bb8a6f979c5364838c136706026993a3589b0d8"
+      "sha256": "cf6bd8c89a1116f22bdbfd10f27b857f2a063695db1fa8b39cc48c3b7e50f1bb"
     },
     {
       "row": 451,
@@ -1981,7 +2030,7 @@
       "verifiedAt": "2026-12-13T08:20:14.051Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/expressfit-ems-pilates-studio-pursaklar-ad1e891b1c.png",
-      "sha256": "2ef3099615129589ef3890b8bb60375446e29945d9ef738c5fd73aeda6a7027e"
+      "sha256": "05eaacbd72044ae6f6ea605fe273d67b989aea666848429f4ca5765440d0142d"
     },
     {
       "row": 452,
@@ -1996,7 +2045,7 @@
       "verifiedAt": "2026-12-13T08:20:24.065Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/s-pilates-wellness-studio-kecioren-c99d510587.png",
-      "sha256": "5c7c99680bfd6f8b515b741c8c87552777a9cddfc4ba3842e980d64fb2bab947"
+      "sha256": "93148f619ad0638d9e6238cf9de5033505823079c72608cea6739d758213b81e"
     },
     {
       "row": 453,
@@ -2011,7 +2060,7 @@
       "verifiedAt": "2026-12-13T08:20:35.951Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/zhen-meditation-etimesgut-45b78f216b.png",
-      "sha256": "3e659c03cb6f583de2404974161e4b18d64c1cb621a7e1e01b264031b2f9e601"
+      "sha256": "8e68bc0454cf47017197d270585c99033a707ef1d34c27308c41ea6e06317e18"
     },
     {
       "row": 464,
@@ -2026,7 +2075,7 @@
       "verifiedAt": "2026-12-13T08:20:47.748Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/love-pilates-yenimahalle-ea91cf0f68.png",
-      "sha256": "eedc1843ac9765e06e817fcdaac11d9c0e88c44349f5f8bfd72f7aef34d88686"
+      "sha256": "926d4f5374d974ea9f38d8364e37528434b3dbee70ae4c5076114940a34dc87c"
     },
     {
       "row": 468,
@@ -2041,7 +2090,7 @@
       "verifiedAt": "2026-12-13T08:21:01.944Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/restore-ayurveda-cankaya-12ff21a028.png",
-      "sha256": "71ffb335e277b31992b1bc1262036ae6e87d69b0228dc38e50994dea0092332d"
+      "sha256": "0bc891086f806a16ebdc97ad5c0ffb4ac892d6934c475101df1cd1c4f6769175"
     },
     {
       "row": 471,
@@ -2056,7 +2105,7 @@
       "verifiedAt": "2026-12-13T08:21:11.862Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoblu-pilates-salonu-cankaya-aa7b8c2c61.png",
-      "sha256": "03200f8b62e037723a6e5650df7b0c44605816a0d8a5be9f0c5e8b178d53c11d"
+      "sha256": "a0fb9e52bd5189ec18a40ba2ece4c56cf6b152caf2372d67aa94df32733887a3"
     },
     {
       "row": 472,
@@ -2071,7 +2120,7 @@
       "verifiedAt": "2026-12-13T08:21:21.893Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoyasam-yasam-merkezi-yenimahalle-9d467ad9b5.png",
-      "sha256": "e4d43f9f1d8dc7d380dc85bea344a3cc2f35a4f929f31a3cc8dcd0fc037991cf"
+      "sha256": "08d15b91d25ce372f9c70ec56b2bcce528187b48a0942c7753e2ae996cfc1c76"
     },
     {
       "row": 473,
@@ -2086,7 +2135,7 @@
       "verifiedAt": "2026-12-13T08:21:31.678Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/visionfitbody-twin-reformer-pilates-studio-yenimahalle-0fc67fa9ae.png",
-      "sha256": "2ef4736fb9c5e1ad23a46a5cd7c62a3eba1b27b95ed12fe036062dd14ad013fd"
+      "sha256": "696d0e6a437ab4bd7d157394c2d639c0a0b9356529c07d6e7a3a1081bb970d09"
     },
     {
       "row": 474,
@@ -2101,7 +2150,7 @@
       "verifiedAt": "2026-12-13T08:21:44.032Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/main-core-pilates-studio-cankaya-f48291a9d9.png",
-      "sha256": "47d3db637219a2d0895b4bf876d6b19204b4150c25f05fdab6dbfac968b1a0a5"
+      "sha256": "2e40191ad1518b6c086d07301f1e872246391b60f2af744bac16a0853ffe5ef7"
     },
     {
       "row": 475,
@@ -2116,7 +2165,7 @@
       "verifiedAt": "2026-12-13T08:21:53.834Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/skosteo-saglikli-yasam-merkezi-etlik-pilates-studio-fizyoterapist-banu-y-decd056e1c.png",
-      "sha256": "9c796e94064b7e83216c2ff0064810e6d1a93107d5a8549ea7577ecefc41d6a4"
+      "sha256": "1fbf3f673d80c7f914eaca0932fec11be0207258bb11b9b39901fb034b84dccd"
     },
     {
       "row": 476,
@@ -2131,7 +2180,7 @@
       "verifiedAt": "2026-12-13T08:23:44.795Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/viva-da-pilates-studio-cankaya-b175a5d35b.png",
-      "sha256": "7a864508818750d7c6c0fd319248c6d042f760533647bac48462858ba76d8729"
+      "sha256": "30843803ac9556ace6e32de449efaf6d737effa65baa108c9da72765e26a92e3"
     },
     {
       "row": 477,
@@ -2146,7 +2195,7 @@
       "verifiedAt": "2026-12-13T08:23:54.635Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/cat-gym-eryaman-goksu-fitness-ve-pilates-salonu-etimesgut-e0d6ba3634.png",
-      "sha256": "e1b086bb82d58fd06e7c194b137ecebfdc9c9437fa820e608dbe3ddb9d762f93"
+      "sha256": "d7601dca0aaa085caa48addb987c7c9721d55dcfe5ba8c7cc048b1590d9df6ea"
     },
     {
       "row": 478,
@@ -2161,7 +2210,7 @@
       "verifiedAt": "2026-12-13T08:24:04.591Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/niyo-pilates-salonu-cankaya-61b1228c79.png",
-      "sha256": "20cdb0a693069159130cdc6de513aac2da59f6409a7f6eec0549f7f79a259653"
+      "sha256": "25bf9dc187d19e8bb987b57aabf2a292636e25213e592ebd23362f32cad5b498"
     },
     {
       "row": 479,
@@ -2176,7 +2225,7 @@
       "verifiedAt": "2026-12-13T08:24:14.545Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/axe-sports-club-cankaya-90db3b523e.png",
-      "sha256": "02cdeee04ca3160d547eaa0dbb6dd0b1d6e088ca3bc7aa34642937b46caa673a"
+      "sha256": "35627ceec69d7ed9773bb5442fe48c8c54abf2d22e5b93a7097875e0d3a6b9b4"
     },
     {
       "row": 480,
@@ -2191,7 +2240,7 @@
       "verifiedAt": "2026-12-13T08:24:26.783Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/studyo-wings-aletli-reformer-pilates-studyosu-yenimahalle-f5735e0d0d.png",
-      "sha256": "0a83b693e2f8bb2aa936228469097c927860e38269c6515ac2b8e7506107ef60"
+      "sha256": "bf091c7722ed0271e0e3a5fe9769cab75d1a322ad85e70e8d62b61df0a8bc458"
     },
     {
       "row": 481,
@@ -2206,7 +2255,7 @@
       "verifiedAt": "2026-12-13T08:24:36.813Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/bubble-pilates-turgut-ozal-yenimahalle-185a3fd555.png",
-      "sha256": "53c64457f5c139823fb82ada226c5205ca93e4c7eef391e12b170d250275bc82"
+      "sha256": "ed00f49c9ad737f7fb51f4e92d6baaecd3b05abb6c3ed11632d55da7eb5bf6ec"
     },
     {
       "row": 482,
@@ -2221,7 +2270,7 @@
       "verifiedAt": "2026-12-13T08:24:48.822Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyoway-saglikli-yasam-merkezi-cankaya-ad10f1836d.png",
-      "sha256": "acaa292836c7c7c037772df4fdf82c48d8e93d3d99cef513c283ea6bd5ec5bf3"
+      "sha256": "22b1cf9cfd6a50b076bc77f6f3ce8787555b61c0001175c5729d0b115c736c6e"
     },
     {
       "row": 483,
@@ -2236,7 +2285,7 @@
       "verifiedAt": "2026-12-13T08:24:58.344Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/onur-ozer-vip-estetik-merkezi-pilates-yoga-studyosu-kadin-erkek-cankaya-0f63591992.png",
-      "sha256": "234e5e5f516c1db97ccb4828a9f5d2b3c3ae51ca0f1c7e5013fab9dbcb4fb471"
+      "sha256": "b6c87e9dc2a36d3556eee38e8b950ec9c5ac2dea73a9a2e7ef035c47a237051e"
     },
     {
       "row": 484,
@@ -2251,7 +2300,7 @@
       "verifiedAt": "2026-12-13T08:25:08.480Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/teaser-pilates-studio-sincan-1b35dc3820.png",
-      "sha256": "5f6a0a31f085f43dd826bda4e7d7ccebe789252ea9aa4cba17634535b0773e14"
+      "sha256": "01c923b2fcb2ba4bb054f3e07edb03d8f9e1432e22a58dad35353650e10b2040"
     },
     {
       "row": 485,
@@ -2266,7 +2315,7 @@
       "verifiedAt": "2026-12-13T08:25:18.394Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/tria-pilates-studyo-cankaya-8ce621ba14.png",
-      "sha256": "66ff2be3d6050c3854853dad1efe1642e8b8bb5b411c3353f7a67a9282d00a75"
+      "sha256": "00411ffc983e697015272f893efada49f058d2c11346258462a1b7d8f9f3c482"
     },
     {
       "row": 486,
@@ -2281,7 +2330,7 @@
       "verifiedAt": "2026-12-13T08:25:28.449Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fizyobluovecler-cankaya-8b1d30dbc7.png",
-      "sha256": "c333496ec4df4c22d01f53d7d1377021345944e5547bce1275e6d044e18b1f31"
+      "sha256": "98449c912fc08c99b4ae20f184e5b6caec3cc92ac1cc7e957c6038cdea902150"
     },
     {
       "row": 487,
@@ -2296,7 +2345,7 @@
       "verifiedAt": "2026-12-13T08:25:40.378Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/lavie-pilates-yenimahalle-718d898f54.png",
-      "sha256": "439417fccc381e23c9c9614398864f8b910bfbd69f3d6f04052e1fd1f826df55"
+      "sha256": "682cc720605784d50650a309e1cd7eb33e4cdc130e094b823005e2817d8b32da"
     },
     {
       "row": 488,
@@ -2311,7 +2360,7 @@
       "verifiedAt": "2026-12-13T08:25:50.401Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/mrc-fight-pilates-studio-mamak-41e8c23b5a.png",
-      "sha256": "946d0be4ed8b32d6687059ae102b88f001b354466ed9a7104e1c28a2df8eebdd"
+      "sha256": "34219d275c3efcbd5cda6ab6997598015b85b55ce1668d986e7858ca527dc8d7"
     },
     {
       "row": 489,
@@ -2326,7 +2375,7 @@
       "verifiedAt": "2026-12-13T08:26:00.243Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/fame-pilates-studio-cankaya-d7c1934a0c.png",
-      "sha256": "e72da807a706176680f048d066dff11d6aedd06bb63b1ce5311e00017007341d"
+      "sha256": "26d180a1102647a281217a9b1c5126711abceadee7da98863aa93bb056c51d81"
     },
     {
       "row": 490,
@@ -2341,7 +2390,7 @@
       "verifiedAt": "2026-12-13T08:26:11.405Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/peak-pilates-house-cankaya-7a8a1feae7.png",
-      "sha256": "da87d5f0a618d5c0ee72539def3838159fe913f49d5dedf2763c8d054be9d883"
+      "sha256": "e59bcea1b4478e1bd4a76fe213ca60df9bf9ef0d3145fbc36d28dece145efb7a"
     },
     {
       "row": 491,
@@ -2356,7 +2405,7 @@
       "verifiedAt": "2026-12-13T08:26:21.678Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/zen-pilates-yenimahalle-7987db77bd.png",
-      "sha256": "4cdfd68cf808101514fdd6ec08e8fb85e4a6d54ac5e2c09009ae71d165aa2ee4"
+      "sha256": "ec8d2e8a6306905581a8d3f5b892868fee06070351af53cd49a5eaf34fcb2045"
     },
     {
       "row": 492,
@@ -2371,7 +2420,7 @@
       "verifiedAt": "2026-12-13T08:26:31.496Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/anka-pilates-studios-cankaya-d7b6e2f2a2.png",
-      "sha256": "dba329137caefff49d0fc56bfdabdd105611af9ccd20ae10ca73557dd72ecfd4"
+      "sha256": "8ac9d70b3a133797559142c715135b2bd0210470b2497521948baf85abbd827f"
     },
     {
       "row": 493,
@@ -2386,7 +2435,7 @@
       "verifiedAt": "2026-12-13T08:26:41.366Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/restart-saglikli-yasam-merkezi-yasamkent-cankaya-939b887517.png",
-      "sha256": "5ea09f18c7d49928c691e6a6ff93326629c2f644d328e02cacd618ba28db440c"
+      "sha256": "9baa2655da41e2b4f357ebc137a689440dd7c6f7a56e41d2f27b4911df53be4e"
     },
     {
       "row": 495,
@@ -2401,7 +2450,7 @@
       "verifiedAt": "2026-12-13T08:26:53.413Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/enform-pilates-studio-yenimahalle-30a730ca91.png",
-      "sha256": "ba4f3442daa2f47f32cd02f1143f63e67f12bf63351ba389ec8926e4889fd397"
+      "sha256": "40388401a78a4061a235c7c634ac601fab2427d5000d9e00a28a694373b830fe"
     },
     {
       "row": 498,
@@ -2416,7 +2465,7 @@
       "verifiedAt": "2026-12-13T08:27:04.145Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/complete-pilates-yenimahalle-93321cc106.png",
-      "sha256": "f22f1b5898057a9ad1af82bebbcd188d2aeb9246a72bb59865e82ccadfb61718"
+      "sha256": "44e4c78e8d0334dca9441d7165c69068d71c57a7dbda4283bec8cbeaae66ab8c"
     },
     {
       "row": 499,
@@ -2431,7 +2480,7 @@
       "verifiedAt": "2026-12-13T08:27:13.220Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/tara-pilates-cankaya-2ebefd4778.png",
-      "sha256": "6a698cb869f4ebcf6b9c7ecc8de1f913aac8ec32616ab8eb5bbb0fdcd82a9e58"
+      "sha256": "5011b3d37a2780216890c0721958c3d8cf93e2cbec50fe575278cc915da4c3d3"
     },
     {
       "row": 500,
@@ -2446,7 +2495,7 @@
       "verifiedAt": "2026-12-13T08:27:51.606Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/herbalife-beslenme-kocu-tugba-yavuz-yenimahalle-3dad224e79.png",
-      "sha256": "50ff60f9428512dee2ee6fefbaceb934fe5e86bab7a76db560b9b86d636d3aac"
+      "sha256": "47e842460b30a71a7ec4d9c983b99cf923a84a59c4cc09c13204bd77d6c88732"
     },
     {
       "row": 501,
@@ -2461,7 +2510,7 @@
       "verifiedAt": "2026-12-13T08:28:01.147Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/feryogapilates-studyosu-cankaya-d288a059e7.png",
-      "sha256": "571bd1436b7c8e7168b041bac4fdad46307b73e5bd3f522b356a4d44e85104cb"
+      "sha256": "ca0a3d6dfe49641509582936f8293ce18ade8d0fed1a71c8cf73f0a80efe6045"
     },
     {
       "row": 502,
@@ -2476,7 +2525,7 @@
       "verifiedAt": "2026-12-13T08:28:11.303Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/g-pilates-cankaya-21d986ba03.png",
-      "sha256": "ca70209837e976e099cbb2ed98dd4ab8c9b9f9b0103fc760a465f80dd151a535"
+      "sha256": "6bce686b0b00f1f8515c3347b944550267f42c2b3a51c3606cef3fdbc538c774"
     },
     {
       "row": 505,
@@ -2491,7 +2540,7 @@
       "verifiedAt": "2026-12-13T08:28:21.237Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/yogasa-yoga-studio-cankaya-d54ed39e60.png",
-      "sha256": "b797e0639f166f4c5b89f2544ae0af2f55fa52b7b5a685e74863a79ab3eccdb3"
+      "sha256": "4b59849ee73f7cf31c34d57a8ba8fcd9852c568605ea73759288914d90990988"
     },
     {
       "row": 508,
@@ -2506,7 +2555,7 @@
       "verifiedAt": "2026-12-13T08:28:31.208Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/anthera-pilates-cankaya-8b65b98790.png",
-      "sha256": "612026bebb8edb5336a6112f6c40caf2c9de23f1015bdc3003f506839b588bea"
+      "sha256": "05ffa91f7d933b31388d950178e5dbd66d1524785b1c510f2ceb5a463c751d3f"
     },
     {
       "row": 510,
@@ -2521,7 +2570,7 @@
       "verifiedAt": "2026-12-13T08:28:41.394Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/refresh-pilates-etimesgut-57bfe76acf.png",
-      "sha256": "c916c9ea02cc532cf042fee082f39691bac5355d21f9b90f7f8c61254b650bb4"
+      "sha256": "797bb1f65124885d1a155a640d2c8095dcc5d403d5097327677f6ea2aba09bc2"
     },
     {
       "row": 513,
@@ -2536,7 +2585,7 @@
       "verifiedAt": "2026-12-13T08:28:55.928Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/yum-yoga-studio-cankaya-adbeddf163.png",
-      "sha256": "43b468b2c6d644e035a4ce6e1de1b114533c4df997e5de402549bddd161c176b"
+      "sha256": "335349646d137597e4f8e4aec08ff43cbd5efd2a3d65eab428beba8b00fefc53"
     },
     {
       "row": 514,
@@ -2551,7 +2600,7 @@
       "verifiedAt": "2026-12-13T08:29:09.849Z",
       "https": "PASS",
       "image": "output/mobile/ankara-ek/sadhana-yoga-ankara-cankaya-0d4eff0bfe.png",
-      "sha256": "b19d28a48c1239a12e82b5fd98cecd9fbb5f71c3bb1358470aef785781471f68"
+      "sha256": "f19fb497869eb1124c9da63e7619d81a023dd352b5ddbcfbdc060c9ddd3f19c6"
     }
   ],
   "sheet": {
@@ -2583,7 +2632,12 @@
     "allOverflowFalse": true,
     "galleryCards": 167,
     "panelCount": 17,
-    "old111PngsUnchanged": true
+    "refreshedFromProduction": 167,
+    "changedSincePreviousVersion": 167,
+    "refreshedInReadyGallery": 159,
+    "otherReadyPngsPreserved": 160,
+    "visualReviewPassed": true,
+    "businessWhatsAppDisabled": 8
   },
   "cohortCheck": {
     "status": "PASS",
@@ -2597,8 +2651,8 @@
     "outOfScope": 14,
     "outbound": 0
   },
-  "releaseSource": "3532ab0",
-  "releaseHosting": "a0991e9",
+  "releaseSource": "68682b9",
+  "releaseHosting": "111f01d",
   "firstContactGallery": {
     "file": "output/mobile/ankara-hazir/index.html",
     "galleryCount": 319,
@@ -2610,7 +2664,7 @@
       "ankara-kalan": 101,
       "ankara-ek": 159
     },
-    "indexSha256": "9219c106854ae355f9501ac2c1cb47008aaf703b9a6ce881a5daddeba0e64b5f"
+    "indexSha256": "fc4d958eea0306baf37ac4cd9f8d06e1c8b38be62b82b759cfdb0bb55d136f2b"
   },
   "olderNineScreenshots": [
     {
@@ -2748,5 +2802,56 @@
       "overflow": false,
       "messagesSent": 0
     }
-  ]
+  ],
+  "templateVerification": {
+    "template": "pilates-original-v1",
+    "sectorCounts": {
+      "fitness": 19,
+      "yoga": 23,
+      "health": 59,
+      "pilates": 58,
+      "sport": 8
+    },
+    "sourceProtocol": "docs/protocols/locked-template.md",
+    "sourceRepository": "Agens Local",
+    "viewport": [
+      390,
+      844,
+      3
+    ],
+    "pngSize": [
+      1170,
+      2532
+    ],
+    "liveCaptureCompletedAt": "2026-12-13T17:16:17.720Z",
+    "captureSources": [
+      {
+        "deployment": "6b1ecf51c0b34fdea351923a",
+        "screenshots": 165,
+        "payloadUnchangedInFinalRelease": true
+      },
+      {
+        "deployment": "6b1ed1669bed7ddb2d519265",
+        "screenshots": 1,
+        "slug": "melodi-yoga-mat-pilates-cankaya-f5d6c177fd",
+        "payloadUnchangedInFinalRelease": true
+      },
+      {
+        "deployment": "6b1ed28a22a9aee57cbb4546",
+        "screenshots": 1,
+        "slug": "art-of-physiotherapy-umitkoy-manuel-skolyoz-terapi-ve-reformer-klinik-ge-acc0e47613"
+      }
+    ],
+    "addressNormalization": {
+      "slug": "melodi-yoga-mat-pilates-cankaya-f5d6c177fd",
+      "publicAddress": "06660 Çankaya/Ankara",
+      "rawRecordPreserved": true
+    },
+    "renderedCount": 167,
+    "liveThemeAndReloadChecks": 22,
+    "gallery": "output/mobile/ankara-ek/index.html",
+    "indexSha256": "9a48884d25c67ed46ff110f50cc8fa80c0a3319b6b8c47cf9b27693cb1fd2016",
+    "pngManifestSha256": "405cecdd58b949b2b7ea902c05901e88ba38cafe73b386a5c7bdc68771b62115",
+    "messagesSent": 0
+  }
 }
