@@ -113,6 +113,11 @@ const RouteMeta = () => {
     document.head.querySelectorAll('link[rel="alternate"][hreflang], #agens-schema').forEach(tag => tag.remove());
     if (!page) return;
 
+    // Prerender serializes this head before the browser loads the published page.
+    if (page.tr.path !== '/') {
+      document.head.querySelectorAll('link[rel="preload"][href^="/herobg"]').forEach(link => link.remove());
+    }
+
     const localized = page[lang];
     const canonical = SITE_URL + localized.path;
     const defaults = META_BY_LANG[lang];
@@ -132,6 +137,7 @@ const RouteMeta = () => {
     upsertMetaTag('property', 'og:locale', meta.ogLocale);
     upsertMetaTag('property', 'og:url', canonical);
     upsertMetaTag('property', 'og:image', meta.ogImage);
+    upsertMetaTag('property', 'og:image:type', meta.ogImage.endsWith('.jpg') ? 'image/jpeg' : 'image/webp');
     upsertMetaTag('name', 'twitter:title', meta.ogTitle);
     upsertMetaTag('name', 'twitter:description', meta.ogDescription);
     upsertMetaTag('name', 'twitter:image', meta.ogImage);

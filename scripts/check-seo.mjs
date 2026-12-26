@@ -23,6 +23,16 @@ for (const pair of marketingPages) {
     const { path, name } = pair[lang];
     const html = await read(path);
     const footer = html.match(/<footer[^>]*>.*?<\/footer>/s)?.[0];
+    const target = lang === 'tr' ? 'en' : 'tr';
+    const languageLink = footer?.match(/<a [^>]*hreflang="[^"]+"[^>]*>/)?.[0];
+    assert.ok(languageLink?.includes(`hreflang="${target}"`) &&
+      languageLink.includes(`href="${pair[target].path}"`), path + ' language link');
+    const preloads = html.match(/<link [^>]*rel="preload"[^>]*href="\/herobg[^"]*"[^>]*>/g) ?? [];
+    assert.equal(preloads.length, pair === marketingPages[0] ? 2 : 0, path + ' hero preloads');
+    const image = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
+    const type = html.match(/<meta property="og:image:type" content="([^"]+)"/)?.[1];
+    assert.ok(image?.startsWith(SITE_URL + '/'), path);
+    assert.equal(type, image.endsWith('.jpg') ? 'image/jpeg' : 'image/webp', path + ' OG type');
     for (const sector of sectors) {
       assert.ok(footer?.includes(`href="${sector[lang].path}"`), path + ' footer ' + sector.id);
     }
