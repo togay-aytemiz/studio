@@ -18,7 +18,7 @@ export const sectors = [
   ...trades.map(page => {
     const profession = new URL(page.url).searchParams.get('meslek');
     const id = page.id ?? profession;
-    return { ...page, id, app: true, image: id === 'baski' ? null : profession };
+    return { ...page, id, app: true, image: id === 'album' ? 'fotograf' : id };
   })
 ];
 

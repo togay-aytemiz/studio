@@ -62,13 +62,12 @@ for (const pair of marketingPages) {
       const search = pair.id ? '?sector=' + pair.id : '';
       assert.ok(html.includes(`href="${marketingPages[0][lang].path}${search}#contact"`), path);
       if (pair.id) {
-        if (!pair.app) {
-          assert.ok(pair.image, path);
-          assert.doesNotMatch(html, /<select\b/, path);
-          if (!pair.url) assert.ok(html.includes(`href="/sektorler/${pair.image}.webp"`), path);
-        }
+        assert.ok(pair.image, path);
+        assert.doesNotMatch(html, /<select\b/, path);
+        const src = `/sektorler/${pair.image}.webp`;
+        assert.ok(html.includes(`src="${src}"`), path);
+        if (!pair.url || pair.app) assert.ok(html.includes(`href="${src}"`), path);
         if (pair.url) assert.ok(html.includes(`href="${pair.url}"`), path);
-        assert.ok(html.includes(pair.image ? `src="/sektorler/${pair.image}.webp"` : `data-example="${pair.id}"`), path);
         assert.equal(html.match(/<details[ >]/g)?.length, 3, path);
       }
     }
