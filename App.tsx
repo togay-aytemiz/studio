@@ -13,6 +13,8 @@ import FounderMessage from './components/FounderMessage';
 import Team from './components/Team';
 import Contact from './components/Contact';
 import MobileSectionNav from './components/MobileSectionNav';
+import ServicePage from './pages/ServicePage';
+import { services } from './shared/services.mjs';
 import ValidatePage from './pages/ValidatePage';
 import DemoRoute from './demos/DemoRoute';
 import DemoRenderer from './demos/DemoRenderer';
@@ -98,6 +100,13 @@ function App() {
             <Route path="/en" element={<HomePage />} />
             <Route path="/validate" element={<ValidatePage />} />
             <Route path="/en/validate" element={<ValidatePage />} />
+            {services.flatMap(service =>
+              (['tr', 'en'] as const).map(language => (
+                <React.Fragment key={service[language].path}>
+                  <Route path={service[language].path} element={<ServicePage service={service} language={language} />} />
+                </React.Fragment>
+              ))
+            )}
             <Route path="/demos/:slug/*" element={<DemoRoute />} />
             <Route path="/en/demos/:slug/*" element={<DemoRoute />} />
           </>

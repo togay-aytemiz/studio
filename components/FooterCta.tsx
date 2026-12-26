@@ -35,7 +35,7 @@ const FooterCta: React.FC<FooterCtaProps> = ({
           <p className="mt-2 text-sm text-slate-200">{description}</p>
         </div>
         <a
-          className="rounded-full bg-white px-5 py-2 text-sm font-semibold text-slate-900"
+          className="shrink-0 rounded-full bg-white px-5 py-2 text-sm font-semibold text-slate-900"
           href={href}
         >
           {buttonLabel}

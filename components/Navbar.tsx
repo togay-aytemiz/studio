@@ -18,7 +18,7 @@ const Navbar: React.FC = () => {
   const isAIEnabled = isOpenAIConfigured();
   const isEnglishRoute = location.pathname.startsWith('/en');
   const basePath = isEnglishRoute ? '/en' : '';
-  const homePath = basePath || '/';
+  const homePath = `${basePath}/`;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -50,7 +50,7 @@ const Navbar: React.FC = () => {
     }
 
     if (location.pathname !== homePath) {
-      navigate(basePath ? `${basePath}${href}` : `/${href}`);
+      navigate(homePath + href);
       return;
     }
 
@@ -58,7 +58,7 @@ const Navbar: React.FC = () => {
     const element = document.getElementById(targetId);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      window.history.replaceState(null, '', `${basePath}${href}`);
+      window.history.replaceState(null, '', homePath + href);
     }
   };
 
@@ -108,7 +108,7 @@ const Navbar: React.FC = () => {
       <div className="container mx-auto px-4 md:px-6 h-14 md:h-20 flex items-center justify-between relative z-50">
         {/* Logo */}
         {/* Logo */}
-        <a href="/" onClick={handleLogoClick} className="flex items-center gap-2 md:gap-3 group">
+        <a href={homePath} onClick={handleLogoClick} className="flex items-center gap-2 md:gap-3 group">
           <div className="w-6 h-6 md:w-8 md:h-8 flex items-center justify-center transition-transform group-hover:scale-105">
             <img src="/A.svg" alt="Agens Logo" className="w-full h-full invert" />
           </div>
@@ -120,7 +120,7 @@ const Navbar: React.FC = () => {
           {NAV_LINKS.map((link) => (
             <a
               key={link.label}
-              href={link.href}
+              href={link.href.startsWith('#') ? homePath + link.href : basePath + link.href}
               onClick={(e) => handleNavClick(e, link.href)}
               className="text-sm font-medium text-slate-300 hover:text-white transition-colors"
             >
@@ -133,7 +133,7 @@ const Navbar: React.FC = () => {
         <div className="hidden md:flex items-center gap-4">
           {isAIEnabled && (
             <Link
-              to={basePath ? `${basePath}/validate` : '/validate'}
+              to={`${basePath}/validate/`}
               className="flex items-center gap-2 px-4 py-2 rounded-full bg-transparent border border-white/30 text-sm font-medium text-white hover:bg-white/10 hover:border-white/50 transition-all"
             >
               <Sparkles size={14} />
@@ -175,7 +175,7 @@ const Navbar: React.FC = () => {
               {NAV_LINKS.map((link) => (
                 <motion.a
                   key={link.label}
-                  href={link.href}
+                  href={link.href.startsWith('#') ? homePath + link.href : basePath + link.href}
                   variants={linkVariants}
                   className="text-4xl font-bold text-white hover:text-indigo-400 transition-colors flex items-center gap-4 group"
                   onClick={(e) => handleNavClick(e, link.href)}
@@ -188,7 +188,7 @@ const Navbar: React.FC = () => {
               <motion.div variants={linkVariants} className="pt-8 flex flex-col gap-4">
                 {isAIEnabled && (
                   <Link
-                    to={basePath ? `${basePath}/validate` : '/validate'}
+                    to={`${basePath}/validate/`}
                     onClick={() => setMobileMenuOpen(false)}
                     className="w-full flex items-center justify-start px-6 py-4 rounded-full bg-transparent border border-white/30 text-white text-lg font-semibold text-left hover:bg-white/10 hover:border-white/50 transition-all"
                   >

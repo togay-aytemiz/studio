@@ -1,4 +1,5 @@
 import { SITE_URL } from '../shared/site.mjs';
+import { marketingPages } from '../shared/routes.mjs';
 import http from 'http';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -8,12 +9,15 @@ import puppeteer from 'puppeteer';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '..', 'dist');
 
-const routes = [
-  { path: '/', canonical: SITE_URL },
-  { path: '/validate', canonical: `${SITE_URL}/validate` },
-  { path: '/en', canonical: `${SITE_URL}/en` },
-  { path: '/en/validate', canonical: `${SITE_URL}/en/validate` }
-];
+const routes = marketingPages.flatMap(({ tr, en }) =>
+  [tr, en].map(({ path }) => ({ path, canonical: SITE_URL + path }))
+);
+
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${routes.map(({ canonical }) => `  <url><loc>${canonical}</loc></url>`).join('\n')}
+</urlset>
+`;
 
 const mimeTypes = {
   '.html': 'text/html; charset=utf-8',
@@ -49,9 +53,16 @@ const toOutputPath = (routePath) => {
 };
 
 const startServer = async () => {
+  // Always render from the original Vite shell, not a previously rendered page.
+  const shell = await readFile(path.join(distDir, 'index.html'));
   const server = http.createServer(async (req, res) => {
     try {
       const url = new URL(req.url || '/', 'http://localhost');
+      if (routes.some(route => route.path === url.pathname)) {
+        res.writeHead(200, { 'Content-Type': mimeTypes['.html'] });
+        res.end(shell);
+        return;
+      }
       let pathname = decodeURIComponent(url.pathname || '/');
       if (!pathname.startsWith('/')) {
         pathname = `/${pathname}`;
@@ -103,7 +114,9 @@ const renderRoute = async (page, baseUrl, route) => {
   await page.waitForFunction(
     (expected) => {
       const canonical = document.querySelector('link[rel="canonical"]');
-      return canonical?.getAttribute('href') === expected;
+      return canonical?.getAttribute('href') === expected &&
+        document.querySelector('#agens-schema') &&
+        document.querySelector('h1')?.textContent?.trim();
     },
     { timeout: 15000 },
     route.canonical
@@ -138,9 +151,17 @@ const main = async () => {
     const page = await browser.newPage();
     await page.setViewport({ width: 1280, height: 720 });
 
+    await page.setRequestInterception(true);
+    page.on('request', request => {
+      const local = request.url().startsWith(baseUrl + '/') || request.url().startsWith('data:');
+      if (local) void request.continue();
+      else void request.abort();
+    });
+
     for (const route of routes) {
       await renderRoute(page, baseUrl, route);
     }
+    await writeFile(path.join(distDir, 'sitemap.xml'), sitemap);
   } finally {
     if (browser) {
       await browser.close();

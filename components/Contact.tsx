@@ -20,7 +20,7 @@ const Contact: React.FC = () => {
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [submittedContact, setSubmittedContact] = useState({ email: '', phone: '' });
   const successRef = useRef<HTMLDivElement | null>(null);
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const isAIEnabled = isOpenAIConfigured();
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -60,7 +60,7 @@ const Contact: React.FC = () => {
   };
 
   const handleValidateClick = () => {
-    navigate('/validate');
+    navigate(i18n.resolvedLanguage === 'en' ? '/en/validate/' : '/validate/');
   };
 
   useEffect(() => {

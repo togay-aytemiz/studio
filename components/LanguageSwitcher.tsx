@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import { findPage } from '../shared/routes.mjs';
 import { Globe } from 'lucide-react';
 import { useLocation, useNavigate } from 'react-router-dom';
 
@@ -11,9 +12,9 @@ const LanguageSwitcher = () => {
 
     const toggleLanguage = () => {
         const newLang = isEnglishRoute ? 'tr' : 'en';
-        const nextPath = isEnglishRoute
+        const nextPath = findPage(location.pathname)?.[newLang].path ?? (isEnglishRoute
             ? location.pathname.replace(/^\/en(\/|$)/, '/')
-            : `/en${location.pathname === '/' ? '' : location.pathname}`;
+            : `/en${location.pathname === '/' ? '' : location.pathname}`);
 
         i18n.changeLanguage(newLang);
         navigate(`${nextPath}${location.hash}`);

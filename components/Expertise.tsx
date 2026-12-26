@@ -1,4 +1,6 @@
 import React, { useMemo } from 'react';
+import { useLocation } from 'react-router-dom';
+import { services } from '../shared/services.mjs';
 import ScrollReveal from './ScrollReveal';
 import { motion } from 'framer-motion';
 import { CreditCard, LayoutGrid, Calendar, Bot, ChevronRight } from 'lucide-react';
@@ -6,6 +8,7 @@ import { useTranslation, Trans } from 'react-i18next';
 
 const Expertise: React.FC = () => {
     const { t } = useTranslation();
+    const language = useLocation().pathname.startsWith('/en') ? 'en' : 'tr';
 
     // Capability Groups
     const CAPABILITY_GROUPS = useMemo(() => [
@@ -85,6 +88,14 @@ const Expertise: React.FC = () => {
                         </p>
                     </div>
                 </ScrollReveal>
+                <div className="mt-7 flex flex-wrap gap-x-8 gap-y-4">
+                    {services.map(service => (
+                        <a key={service[language].path} href={service[language].path}
+                           className="inline-flex items-center gap-1 font-medium text-indigo-300 hover:text-white">
+                            {service[language].name} <ChevronRight size={16} aria-hidden />
+                        </a>
+                    ))}
+                </div>
             </div>
 
             {/* Content Grid */}

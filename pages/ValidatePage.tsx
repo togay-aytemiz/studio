@@ -143,7 +143,7 @@ const ValidatePage: React.FC = () => {
     const location = useLocation();
     const isEnglishRoute = location.pathname.startsWith('/en');
     const basePath = isEnglishRoute ? '/en' : '';
-    const contactHref = basePath ? `${basePath}#contact` : '/#contact';
+    const contactHref = `${basePath}/#contact`;
     const placeholderIdeas = useMemo(() => {
         const ideas = t('validatePage.placeholders', { returnObjects: true });
         return Array.isArray(ideas) ? ideas : [];

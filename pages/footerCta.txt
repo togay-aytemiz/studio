@@ -1,0 +1,4 @@
+{
+  "tr": "Teklif için nereden başlayalım?",
+  "en": "What should we include in your quote?"
+}

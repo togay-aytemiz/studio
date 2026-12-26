@@ -18,23 +18,21 @@
   targetPort = 3000
   port = 8888
 
-[context.production]
-  [[redirects]]
-    from = "/*"
-    to = "/index.html"
-    status = 200
+# Marketing routes are prerendered. Only the interactive demo needs SPA routing.
+[[redirects]]
+  from = "/demos/*"
+  to = "/index.html"
+  status = 200
 
-[context.deploy-preview]
-  [[redirects]]
-    from = "/*"
-    to = "/index.html"
-    status = 200
+[[redirects]]
+  from = "/en/demos/*"
+  to = "/en/index.html"
+  status = 200
 
-[context.branch-deploy]
-  [[redirects]]
-    from = "/*"
-    to = "/index.html"
-    status = 200
+[[redirects]]
+  from = "https://tryon.agensstudio.com/*"
+  to = "/index.html"
+  status = 200
 
 [[headers]]
   for = "/*"

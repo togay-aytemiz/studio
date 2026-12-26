@@ -16,7 +16,7 @@ i18n
   .init({
     debug: true,
     fallbackLng: 'tr',
-    lng: 'tr', // Default to TR
+    lng: /^\/en(\/|$)/.test(window.location.pathname) ? 'en' : 'tr',
     interpolation: {
       escapeValue: false, // not needed for react as it escapes by default
     },

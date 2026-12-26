@@ -72,7 +72,7 @@ const WhyAgens: React.FC = () => {
                                 </div>
                                 {isAIEnabled && (
                                     <Link
-                                        to={basePath ? `${basePath}/validate` : '/validate'}
+                                        to={`${basePath}/validate/`}
                                         className="px-5 py-2.5 md:px-6 md:py-3 bg-transparent text-slate-700 dark:text-white text-sm md:text-base font-medium rounded-full border border-slate-300 dark:border-white/30 hover:bg-slate-900/5 dark:hover:bg-white/10 hover:border-slate-400 dark:hover:border-white/50 transition-all"
                                     >
                                         {t('nav.aiIdeaAnalysis')}
@@ -130,7 +130,7 @@ const WhyAgens: React.FC = () => {
                             </div>
                             {isAIEnabled && (
                                 <Link
-                                    to={basePath ? `${basePath}/validate` : '/validate'}
+                                    to={`${basePath}/validate/`}
                                     className="px-5 py-2.5 md:px-6 md:py-3 bg-transparent text-slate-700 dark:text-white text-sm md:text-base font-medium rounded-full border border-slate-300 dark:border-white/30 hover:bg-slate-900/5 dark:hover:bg-white/10 hover:border-slate-400 dark:hover:border-white/50 transition-all"
                                 >
                                     {t('nav.aiIdeaAnalysis')}

@@ -1,4 +1,6 @@
-import { SITE_URL } from '../shared/site.mjs';
+import { findPage } from '../shared/routes.mjs';
+import { getDemoSlugFromHost } from '../demos/host';
+import { SITE_URL, CONTACT_EMAIL } from '../shared/site.mjs';
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -66,24 +68,38 @@ const upsertMetaTag = (attr: 'name' | 'property', key: string, content: string) 
   element.setAttribute('content', content);
 };
 
-const upsertLinkTag = (rel: string, href: string) => {
-  let element = document.head.querySelector(`link[rel="${rel}"]`) as HTMLLinkElement | null;
+const upsertLinkTag = (rel: string, href: string, lang?: string) => {
+  const selector = lang ? `link[rel="${rel}"][hreflang="${lang}"]` : `link[rel="${rel}"]`;
+  let element = document.head.querySelector(selector) as HTMLLinkElement | null;
   if (!element) {
     element = document.createElement('link');
     element.setAttribute('rel', rel);
+    if (lang) element.hreflang = lang;
     document.head.appendChild(element);
   }
   element.setAttribute('href', href);
 };
 
+const identity = { name: 'Agens', alternateName: 'Agens Studio', url: `${SITE_URL}/` };
+const organization = { '@id': `${SITE_URL}/#organization` };
+const siteData = [
+  {
+    '@type': 'Organization', ...organization, ...identity,
+    logo: `${SITE_URL}/android-chrome-512x512.png`,
+    email: CONTACT_EMAIL,
+    sameAs: ['https://www.linkedin.com/company/agens-studio']
+  },
+  {
+    '@type': 'WebSite', '@id': `${SITE_URL}/#website`, ...identity,
+    inLanguage: ['tr', 'en'], publisher: organization
+  }
+];
+
 const RouteMeta = () => {
-  const location = useLocation();
+  const { pathname } = useLocation();
   const { i18n } = useTranslation();
-  const isEnglishRoute = location.pathname.startsWith('/en');
-  const isValidateRoute = location.pathname.endsWith('/validate');
-  const lang = isEnglishRoute ? 'en' : 'tr';
-  const meta = isValidateRoute ? META_BY_LANG[lang].validate : META_BY_LANG[lang].home;
-  const canonical = `${SITE_URL}${location.pathname === '/' ? '' : location.pathname}`;
+  const lang = /^\/en(\/|$)/.test(pathname) ? 'en' : 'tr';
+  const page = getDemoSlugFromHost(window.location.hostname) ? undefined : findPage(pathname);
 
   useEffect(() => {
     const currentLang = (i18n.resolvedLanguage || i18n.language || 'tr').split('-')[0];
@@ -94,6 +110,18 @@ const RouteMeta = () => {
   }, [i18n, lang]);
 
   useEffect(() => {
+    document.head.querySelectorAll('link[rel="alternate"][hreflang], #agens-schema').forEach(tag => tag.remove());
+    if (!page) return;
+
+    const localized = page[lang];
+    const canonical = SITE_URL + localized.path;
+    const defaults = META_BY_LANG[lang];
+    const service = 'name' in localized ? localized : null;
+    const meta = service ? {
+      ...defaults.home, title: service.title, description: service.description,
+      ogTitle: service.title, ogDescription: service.description
+    } : page.tr.path === '/validate/' ? defaults.validate : defaults.home;
+
     document.title = meta.title;
     upsertMetaTag('name', 'description', meta.description);
     upsertMetaTag('property', 'og:title', meta.ogTitle);
@@ -105,7 +133,23 @@ const RouteMeta = () => {
     upsertMetaTag('name', 'twitter:description', meta.ogDescription);
     upsertMetaTag('name', 'twitter:image', meta.ogImage);
     upsertLinkTag('canonical', canonical);
-  }, [canonical, meta]);
+    upsertLinkTag('alternate', SITE_URL + page.tr.path, 'tr');
+    upsertLinkTag('alternate', SITE_URL + page.en.path, 'en');
+    upsertLinkTag('alternate', SITE_URL + page.tr.path, 'x-default');
+
+    const graph: object[] = [...siteData];
+    if (service) {
+      graph.push({
+        '@type': 'Service', '@id': canonical + '#service', url: canonical,
+        name: service.name, description: service.description, provider: organization
+      });
+    }
+    const schema = document.createElement('script');
+    schema.id = 'agens-schema';
+    schema.type = 'application/ld+json';
+    schema.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+    document.head.appendChild(schema);
+  }, [lang, page]);
 
   return null;
 };

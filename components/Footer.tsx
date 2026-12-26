@@ -2,6 +2,7 @@ import React from 'react';
 import { Linkedin, ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react';
 import { useTranslation, Trans } from 'react-i18next';
 import { useLocation, useNavigate } from 'react-router-dom';
+import { services } from '../shared/services.mjs';
 import LanguageSwitcher from './LanguageSwitcher';
 
 const Footer: React.FC = () => {
@@ -11,14 +12,14 @@ const Footer: React.FC = () => {
   const navigate = useNavigate();
   const isEnglishRoute = location.pathname.startsWith('/en');
   const basePath = isEnglishRoute ? '/en' : '';
-  const homePath = basePath || '/';
+  const homePath = `${basePath}/`;
 
   const buildFooterHref = (href: string) => {
     if (!href.startsWith('#')) {
       return href;
     }
 
-    return basePath ? `${basePath}${href}` : `/${href}`;
+    return homePath + href;
   };
 
   const handleFooterNav = (event: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -29,7 +30,7 @@ const Footer: React.FC = () => {
     event.preventDefault();
 
     if (location.pathname !== homePath) {
-      navigate(basePath ? `${basePath}${href}` : `/${href}`);
+      navigate(homePath + href);
       return;
     }
 
@@ -39,7 +40,7 @@ const Footer: React.FC = () => {
       return;
     }
     element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    window.history.replaceState(null, '', `${basePath}${href}`);
+    window.history.replaceState(null, '', homePath + href);
   };
 
   const footerLinks = {
@@ -52,8 +53,10 @@ const Footer: React.FC = () => {
     services: [
       { label: t('footer.services.strategy'), href: '#services' },
       { label: t('footer.services.uiUx'), href: '#services' },
-      { label: t('footer.services.webDev'), href: '#services' },
-      { label: t('footer.services.mobileApps'), href: '#services' },
+      ...services.map(service => {
+        const { name, path } = service[isEnglishRoute ? 'en' : 'tr'];
+        return { label: name, href: path };
+      }),
     ],
     social: [
       { icon: Linkedin, href: 'https://www.linkedin.com/company/agens-studio', label: 'LinkedIn' },
