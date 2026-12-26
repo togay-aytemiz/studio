@@ -36,11 +36,17 @@ for (const pair of marketingPages) {
     assert.deepEqual(graph.map(item => item['@type']), ['Organization', 'WebSite', ...(name ? ['Service'] : [])]);
     if (name) {
       assert.ok(html.includes(pair[lang].intro), path);
-      assert.ok(html.includes(`href="${marketingPages[0][lang].path}#contact"`), path);
+      const search = pair.id ? '?sector=' + pair.id : '';
+      assert.ok(html.includes(`href="${marketingPages[0][lang].path}${search}#contact"`), path);
+      if (pair.id) {
+        assert.ok(html.includes(`href="${pair.url}"`), path);
+        assert.ok(html.includes(`src="/sektorler/${pair.id}.webp"`), path);
+        assert.equal(html.match(/<details[ >]/g)?.length, 3, path);
+      }
     }
     if (pair === marketingPages[0]) {
       assert.ok(html.includes('id="contact"'));
-      for (const service of marketingPages.filter(page => page.projectId)) {
+      for (const service of marketingPages.filter(page => page.projectId || page.id)) {
         assert.ok(html.includes(`href="${service[lang].path}"`), path);
       }
     }

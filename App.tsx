@@ -13,6 +13,8 @@ import FounderMessage from './components/FounderMessage';
 import Team from './components/Team';
 import Contact from './components/Contact';
 import MobileSectionNav from './components/MobileSectionNav';
+import { sectors } from './shared/sectors.mjs';
+import SectorPage, { SectorLinks } from './pages/SectorPage';
 import ServicePage from './pages/ServicePage';
 import { services } from './shared/services.mjs';
 import ValidatePage from './pages/ValidatePage';
@@ -70,6 +72,7 @@ const HomePage = () => (
       <MobileSectionNav />
       <WhyAgens />
       <Expertise />
+      <SectorLinks />
       <Process />
       <Work />
       <FounderMessage />
@@ -100,6 +103,13 @@ function App() {
             <Route path="/en" element={<HomePage />} />
             <Route path="/validate" element={<ValidatePage />} />
             <Route path="/en/validate" element={<ValidatePage />} />
+            {sectors.flatMap(sector =>
+              (['tr', 'en'] as const).map(language => (
+                <React.Fragment key={sector[language].path}>
+                  <Route path={sector[language].path} element={<SectorPage sector={sector} language={language} />} />
+                </React.Fragment>
+              ))
+            )}
             {services.flatMap(service =>
               (['tr', 'en'] as const).map(language => (
                 <React.Fragment key={service[language].path}>

@@ -122,6 +122,9 @@ const RouteMeta = () => {
       ogTitle: service.title, ogDescription: service.description
     } : page.tr.path === '/validate/' ? defaults.validate : defaults.home;
 
+    if ('app' in page && page.app) {
+      meta.ogImage = SITE_URL + '/sektorler/' + page.id + '.jpg';
+    }
     document.title = meta.title;
     upsertMetaTag('name', 'description', meta.description);
     upsertMetaTag('property', 'og:title', meta.ogTitle);

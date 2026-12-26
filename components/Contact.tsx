@@ -1,3 +1,4 @@
+import { sectors } from '../shared/sectors.mjs';
 import { CONTACT_EMAIL } from '../shared/site.mjs';
 import React, { useState, useRef, useEffect } from 'react';
 import Button from './Button';
@@ -11,11 +12,14 @@ import { isOpenAIConfigured } from '../services/openaiService';
 
 const Contact: React.FC = () => {
   const navigate = useNavigate();
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    message: ''
+  const [formData, setFormData] = useState(() => {
+    const id = new URLSearchParams(window.location.search).get('sector');
+    const sector = sectors.find(item => item.id === id);
+    const en = window.location.pathname.startsWith('/en/');
+    const message = !sector ? '' : en
+      ? 'I would like to discuss ' + sector.en.name + '. '
+      : sector.tr.name + ' hakkında bilgi almak istiyorum. ';
+    return { name: '', email: '', phone: '', message };
   });
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
   const [submittedContact, setSubmittedContact] = useState({ email: '', phone: '' });
