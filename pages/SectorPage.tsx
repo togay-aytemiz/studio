@@ -4,33 +4,34 @@ import { useLocation } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FooterCta from '../components/FooterCta';
-import { sectors } from '../shared/sectors.mjs';
+import SectorExample from '../components/SectorExample';
+import { sectors, sectorGroups } from '../shared/sectors.mjs';
 import footerCopy from './footerCta.txt?raw';
 
 type Sector = typeof sectors[number];
 const titles = JSON.parse(footerCopy);
 
-export function SectorLinks({ current }: { current?: Sector }) {
+export function SectorLinks() {
   const en = useLocation().pathname.startsWith('/en/');
   const lang = en ? 'en' : 'tr';
   return (
     <section id="sektorler" className="bg-slate-950 text-white scroll-mt-20">
       <div className="container mx-auto px-6 pb-24">
         <h2 className="font-serif text-3xl md:text-5xl mb-10">
-          {current ? (en ? 'Explore other industries' : 'Diğer sektörler') : (en ? 'Find your industry' : 'Sektörünüze göre çözümler')}
+          {en ? 'Find your industry' : 'Sektörünüze göre çözümler'}
         </h2>
-        <div className="grid md:grid-cols-2 gap-12">
-          {[false, true].map(app => (
-            <div key={String(app)}>
-              <h3 className="text-sm text-indigo-300 font-semibold mb-4">
-                {app ? (en ? 'Job tracking with Seyrinde' : 'Seyrinde ile iş takibi') : (en ? 'Web design by Agens' : 'Agens ile web tasarımı')}
-              </h3>
-              {sectors.filter(s => s.app === app && s !== current).map(s => (
-                <a className="flex justify-between items-center gap-2 border-t border-white/15 py-4 hover:text-indigo-300" key={s.id} href={s[lang].path}>
+        <div className="grid md:grid-cols-2 gap-x-12 gap-y-5">
+          {sectorGroups.map(group => (
+            <details key={group.tr} className="group border-t border-white/15">
+              <summary className="cursor-pointer py-5 text-lg font-semibold text-indigo-200">
+                {group[lang]}
+              </summary>
+              {group.items.map(s => (
+                <a className="flex justify-between items-center gap-2 border-t border-white/10 py-3 hover:text-indigo-300" key={s.id} href={s[lang].path}>
                   {s[lang].name}<ArrowRight className="shrink-0" size={18} aria-hidden />
                 </a>
               ))}
-            </div>
+            </details>
           ))}
         </div>
       </div>
@@ -38,35 +39,10 @@ export function SectorLinks({ current }: { current?: Sector }) {
   );
 }
 
-function AppointmentExample({ en }: { en: boolean }) {
-  const [choice, setChoice] = useState(0);
-  const [time, setTime] = useState('11:00');
-  const labels = en ? ['Manicure', 'Gel polish', 'Nail art'] : ['Manikür', 'Kalıcı oje', 'Tırnak tasarımı'];
-  return (
-    <div className="mt-10 bg-slate-900 rounded-2xl p-6 md:p-9">
-      <h3 className="text-xl font-semibold">{en ? 'Try an appointment request' : 'Randevu talebini deneyin'}</h3>
-      <div className="grid sm:grid-cols-2 gap-5 my-5">
-        <label>{en ? 'Service' : 'Hizmet'}
-          <select className="block w-full mt-2 bg-slate-950 rounded-lg p-3" value={choice} onChange={e => setChoice(Number(e.target.value))}>
-            {labels.map((name,i) => <option key={i} value={i}>{name}</option>)}
-          </select>
-        </label>
-        <label>{en ? 'Preferred time' : 'Tercih edilen saat'}
-          <select className="block w-full mt-2 bg-slate-950 rounded-lg p-3" value={time} onChange={e => setTime(e.target.value)}>
-            {['11:00','14:30','17:00'].map(t => <option key={t}>{t}</option>)}
-          </select>
-        </label>
-      </div>
-      <p aria-live="polite" className="text-indigo-200">{en ? `Hello, could I book a slot at ${time} for ${labels[choice].toLowerCase()}?` : `Merhaba, ${labels[choice].toLocaleLowerCase('tr')} için saat ${time} uygun mu?`}</p>
-      <p className="mt-2 text-sm text-slate-400">{en ? 'Preview only. No message or booking is sent.' : 'Örnek önizleme. Mesaj gönderilmez, randevu oluşturulmaz.'}</p>
-    </div>
-  );
-}
-
 export default function SectorPage({ sector, language }: { sector: Sector; language: 'tr' | 'en' }) {
   const en = language === 'en';
   const text = sector[language];
-  const { app, url, id } = sector;
+  const { app, url, id, image } = sector;
   const home = en ? '/en/' : '/';
   const contact = home + '?sector=' + id + '#contact';
   const preview = app ? (en ? 'Open Seyrinde in Turkish' : 'Seyrinde’yi aç') : (en ? 'View live demo in Turkish' : 'Canlı demoyu incele');
@@ -86,17 +62,17 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
               <h1 className="mt-6 font-serif text-4xl md:text-6xl text-balance leading-tight">{text.name}</h1>
               <p className="mt-6 text-lg leading-relaxed text-slate-300">{text.intro}</p>
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
-                <a className={app ? primary : secondary + ' order-last'} href={url} target="_blank" rel="noopener nofollow">{preview}<ArrowUpRight size={17} aria-hidden /></a>
+                {url && <a className={app ? primary : secondary + ' order-last'} href={url} target="_blank" rel="noopener nofollow">{preview}<ArrowUpRight size={17} aria-hidden /></a>}
                 <a className={app ? secondary : primary} href={contact}>{text.action}<ArrowRight size={17} aria-hidden /></a>
               </div>
             </div>
-            <figure className="text-center">
+            {image && url ? <figure className="text-center">
               <a href={url} target="_blank" rel="noopener nofollow" aria-label={preview} className="block mx-auto w-fit rounded-3xl">
-                <img src={'/sektorler/' + id + '.webp'} alt={caption} width={app ? 780 : 720} height={app ? 1688 : 1056}
+                <img src={'/sektorler/' + image + '.webp'} alt={caption} width={app ? 780 : 720} height={app ? 1688 : 1056}
                   className="max-h-[29rem] w-auto max-w-full rounded-3xl ring-4 ring-slate-800 shadow-2xl" />
               </a>
               <figcaption className="mt-5 text-sm text-slate-400">{caption}</figcaption>
-            </figure>
+            </figure> : <SectorExample id={id} en={en} />}
           </header>
           <section className="border-t border-white/15 py-14">
             <h2 className="font-serif text-3xl md:text-4xl text-balance">{text.heading}</h2>
@@ -110,7 +86,22 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
                 </li>
               ))}
             </ol>
-            {id === 'guzellik' && <AppointmentExample en={en} />}
+            {id === 'guzellik' && <div className="mt-12 max-w-xl"><SectorExample id={id} en={en} /></div>}
+            {id === 'fotograf' && (
+              <div id="lumiso" className="mt-14 grid scroll-mt-28 items-center gap-8 border-t border-white/15 pt-12 md:grid-cols-2">
+                <img src="/Lumiso.webp" alt="Lumiso CRM" className="rounded-xl" loading="lazy" />
+                <div>
+                  <h2 className="font-serif text-3xl">Lumiso CRM</h2>
+                  <p className="my-5 leading-relaxed text-slate-300">
+                    {en ? 'Plan the shoot and collect gallery selections in Lumiso. For physical orders, open a separate ticket in Seyrinde. The two tools do not sync automatically.'
+                      : 'Çekimi Lumiso’da planlayın ve galeriden müşterinizin seçtiği kareleri alın. Baskı ya da albüm teslimi için Seyrinde’de ayrı bir fiş açın. İki uygulama arasında otomatik veri aktarımı yok.'}
+                  </p>
+                  <a href={home + '?sector=fotograf&product=lumiso#contact'} className={primary}>
+                    {en ? 'Ask about Lumiso' : 'Lumiso hakkında bilgi al'}<ArrowRight size={17} aria-hidden />
+                  </a>
+                </div>
+              </div>
+            )}
           </section>
           <section className="border-t border-white/15 pt-12">
             <h2 className="mb-8 font-serif text-3xl">{en ? 'Frequently asked questions' : 'Sık sorulan sorular'}</h2>
@@ -122,7 +113,6 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
             ))}
           </section>
         </div>
-        <SectorLinks current={sector} />
       </main>
       <FooterCta title={titles[language]} description={text.prompt} buttonLabel={text.action} href={contact} />
       <Footer />

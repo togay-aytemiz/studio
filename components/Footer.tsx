@@ -2,6 +2,7 @@ import React from 'react';
 import { Linkedin, ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react';
 import { useTranslation, Trans } from 'react-i18next';
 import { useLocation, useNavigate } from 'react-router-dom';
+import { sectorGroups, lumisoLink } from '../shared/sectors.mjs';
 import { services } from '../shared/services.mjs';
 import LanguageSwitcher from './LanguageSwitcher';
 
@@ -11,6 +12,7 @@ const Footer: React.FC = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const isEnglishRoute = location.pathname.startsWith('/en');
+  const lang = isEnglishRoute ? 'en' : 'tr';
   const basePath = isEnglishRoute ? '/en' : '';
   const homePath = `${basePath}/`;
 
@@ -49,6 +51,8 @@ const Footer: React.FC = () => {
       { label: t('footer.services.ourProcess'), href: '#process' },
       { label: t('nav.expertise'), href: '#services' },
       { label: t('footer.services.contact'), href: '#contact' },
+      { label: 'Seyrinde', href: 'https://app.seyrinde.com/' },
+      { label: 'Lumiso CRM', href: lumisoLink(lang) },
     ],
     services: [
       { label: t('footer.services.strategy'), href: '#services' },
@@ -155,6 +159,27 @@ const Footer: React.FC = () => {
           </div>
 
         </div>
+
+        <nav aria-labelledby="industry-footer" className="border-t border-white/10 py-10">
+          <h3 id="industry-footer" className="mb-6 text-lg font-semibold text-white">{isEnglishRoute ? 'Industries' : 'Sektörler'}</h3>
+          <div className="grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4">
+            {sectorGroups.map(group => (
+              <div key={group.tr}>
+                <h4 className="mb-3 text-sm font-medium text-indigo-300">{group[lang]}</h4>
+                <ul>
+                  {group.items.map(item => (
+                    <li key={item.id}>
+                      <a href={item[lang].path} aria-current={location.pathname === item[lang].path ? 'page' : undefined}
+                        className="block py-2 text-sm text-slate-400 hover:text-white aria-[current=page]:text-white">
+                        {item[lang].label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </nav>
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">

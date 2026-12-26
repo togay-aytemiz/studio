@@ -1,4 +1,5 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
+import { lumisoLink } from '../shared/sectors.mjs';
 import { PROJECTS } from '../constants';
 import ScrollReveal from './ScrollReveal';
 import { motion, useReducedMotion } from 'framer-motion';
@@ -6,7 +7,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, ExternalLink } from 'lucide-react'
 import { useTranslation, Trans } from 'react-i18next';
 
 const Work: React.FC = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const railRef = useRef<HTMLDivElement>(null);
   const railId = useId();
   const hintId = useId();
@@ -55,7 +56,7 @@ const Work: React.FC = () => {
   };
 
   return (
-    <section id="work" className="cv-auto py-8 md:py-40 bg-slate-950 scroll-mt-24">
+    <section id="work" className="cv-auto py-8 md:py-40 bg-slate-950 scroll-mt-32 md:scroll-mt-24">
       <div className="container mx-auto px-6">
         <ScrollReveal width="100%">
           <div className="mb-20 max-w-3xl">
@@ -132,7 +133,7 @@ const Work: React.FC = () => {
                   src={project.imageUrl}
                   alt={project.title}
                   decoding="async"
-                  className={`object-cover object-top w-full h-full group-hover:scale-105 transition-all duration-700 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${project.inProgress ? 'opacity-40' : 'opacity-90 group-hover:opacity-100'}`}
+                  className={`${project.id === 'seyrinde' ? 'object-contain bg-[#ffd60a]' : 'object-cover object-top'} w-full h-full group-hover:scale-105 transition-all duration-700 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${project.inProgress ? 'opacity-40' : 'opacity-90 group-hover:opacity-100'}`}
                   loading="lazy"
                 />
 
@@ -208,12 +209,12 @@ const Work: React.FC = () => {
                 {project.projectUrl && (
                   <div className="mt-6 flex justify-end">
                     <a
-                      href={project.projectUrl}
+                      href={project.id === 'lumiso-crm' && i18n.resolvedLanguage === 'en' ? lumisoLink('en') : project.projectUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-full transition-all shadow-lg shadow-indigo-500/20 hover:shadow-indigo-500/30"
                     >
-                      <span>{t('work.explore', { title: t(`work.projects.${project.id}.title`) })}</span>
+                      <span>{t(`work.projects.${project.id}.open`, { defaultValue: t('work.explore', { title: t(`work.projects.${project.id}.title`) }) })}</span>
                       <ExternalLink size={16} />
                     </a>
                   </div>

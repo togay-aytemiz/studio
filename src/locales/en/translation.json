@@ -373,6 +373,19 @@
         "impact": "Impact",
         "explore": "Explore {{title}}",
         "projects": {
+            "seyrinde": {
+                "category": "Mobile job tracking app",
+                "title": "Seyrinde",
+                "solution": "Tailors, dry cleaners and repair shops track due dates and payments on their phones. Customers open a digital ticket to check whether their order is ready for pickup.",
+                "bullets": [
+                    "Jobs due today and overdue orders",
+                    "Deposits, payments and balances for each job",
+                    "Customer tickets shared by link or QR code",
+                    "A web app shops can add to their home screen"
+                ],
+                "open": "Open Seyrinde in Turkish",
+                "example": "A tailor records a hem measurement and a pickup date on their phone, then sends the customer a ticket link. The customer can check that same link to see when the trousers are ready. The tailor can add Seyrinde to their home screen. Customers can open the ticket without installing an app."
+            },
             "biriko": {
                 "category": "Shared Household App",
                 "title": "Biriko",
@@ -398,6 +411,7 @@
                 ]
             },
             "lumiso-crm": {
+                "open": "Explore Lumiso CRM",
                 "category": "B2B SaaS Platform",
                 "title": "Lumiso CRM",
                 "solution": "A SaaS platform for photographers and studios that manages the entire customer journey from lead to gallery delivery in a single panel. Combines session scheduling, project tracking, payment/deposit management, and client communication end-to-end.",

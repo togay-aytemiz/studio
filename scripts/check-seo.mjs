@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { sectors, lumisoLink } from '../shared/sectors.mjs';
 import { marketingPages } from '../shared/routes.mjs';
 import { SITE_URL } from '../shared/site.mjs';
 
@@ -15,11 +16,23 @@ async function read(path) {
 const sitemap = await read('/sitemap.xml');
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
 assert.equal(urls.length, marketingPages.length * 2);
+assert.equal(new Set(sectors.map(s => s.id)).size, sectors.length);
 const titles = new Set();
 for (const pair of marketingPages) {
   for (const lang of ['tr', 'en']) {
     const { path, name } = pair[lang];
     const html = await read(path);
+    const footer = html.match(/<footer[^>]*>.*?<\/footer>/s)?.[0];
+    for (const sector of sectors) {
+      assert.ok(footer?.includes(`href="${sector[lang].path}"`), path + ' footer ' + sector.id);
+    }
+    assert.ok(footer?.includes(`href="${lumisoLink(lang)}"`), path);
+    assert.ok(!html.includes('href="https://lumiso.app'), path);
+    if (pair.id === 'fotograf') assert.ok(html.includes('id="lumiso"'), path);
+    if (pair === marketingPages[0] || pair.tr.path === '/mobil-uygulama-gelistirme/') {
+      const main = html.match(/<main[^>]*>.*?<\/main>/s)?.[0];
+      assert.ok(main?.includes('src="/Seyrinde.jpg"') && main.includes('href="https://app.seyrinde.com/"'), path);
+    }
     assert.ok(urls.includes(SITE_URL + path), path);
     assert.ok(html.includes(`<html lang="${lang}"`), path);
     assert.doesNotMatch(html, /<meta[^>]+noindex/i);
@@ -39,8 +52,8 @@ for (const pair of marketingPages) {
       const search = pair.id ? '?sector=' + pair.id : '';
       assert.ok(html.includes(`href="${marketingPages[0][lang].path}${search}#contact"`), path);
       if (pair.id) {
-        assert.ok(html.includes(`href="${pair.url}"`), path);
-        assert.ok(html.includes(`src="/sektorler/${pair.id}.webp"`), path);
+        if (pair.url) assert.ok(html.includes(`href="${pair.url}"`), path);
+        assert.ok(html.includes(pair.image ? `src="/sektorler/${pair.image}.webp"` : `data-example="${pair.id}"`), path);
         assert.equal(html.match(/<details[ >]/g)?.length, 3, path);
       }
     }

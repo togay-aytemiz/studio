@@ -373,6 +373,19 @@
         "impact": "Sonuç",
         "explore": "{{title}} sitesini incele",
         "projects": {
+            "seyrinde": {
+                "category": "Mobil iş takip uygulaması",
+                "title": "Seyrinde",
+                "solution": "Terziler, kuru temizlemeciler ve tamir atölyeleri teslim gününü ve ödemeleri telefondan takip ediyor. Müşteri, işi hazır mı diye bakmak için kendisine gönderilen dijital fişi açıyor.",
+                "bullets": [
+                    "Bugün teslim edilecek işler ve geciken siparişler",
+                    "İş başına kapora, ödeme ve kalan tutar",
+                    "Bağlantı veya QR kodla paylaşılan müşteri fişi",
+                    "Telefonun ana ekranına eklenebilen web uygulaması"
+                ],
+                "open": "Seyrinde’yi aç",
+                "example": "Bir terzi, paça ölçüsünü ve teslim gününü telefonda kaydedip müşterisine fiş bağlantısını gönderir. Pantolon hazır olduğunda müşteri aynı bağlantıdan durumu görür. Terzi, Seyrinde’yi ana ekranına ekleyebilir. Müşterinin uygulama yüklemesi gerekmez."
+            },
             "biriko": {
                 "category": "Birlikte Yaşam Uygulaması",
                 "title": "Biriko",
@@ -398,6 +411,7 @@
                 ]
             },
             "lumiso-crm": {
+                "open": "Lumiso CRM’i incele",
                 "category": "B2B SaaS Platformu",
                 "title": "Lumiso CRM",
                 "solution": "Fotoğrafçılar ve stüdyolar için lead'den galeri teslimine kadar tüm müşteri yolculuğunu tek panelde yöneten SaaS. Seans planlama, proje takibi, ödeme/kapora yönetimi ve müşteri iletişimini uçtan uca birleştirir.",

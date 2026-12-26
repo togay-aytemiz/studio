@@ -3,6 +3,8 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FooterCta from '../components/FooterCta';
+import { useTranslation } from 'react-i18next';
+import { lumisoLink } from '../shared/sectors.mjs';
 import { PROJECTS } from '../constants';
 import type { services } from '../shared/services.mjs';
 import footerCopy from './footerCta.txt?raw';
@@ -15,6 +17,10 @@ type ServicePageProps = {
 };
 
 export default function ServicePage({ service, language }: ServicePageProps) {
+  const { t } = useTranslation();
+  const seyrinde = service.tr.path === '/mobil-uygulama-gelistirme/'
+    ? PROJECTS.find(item => item.id === 'seyrinde')
+    : undefined;
   const text = service[language];
   const project = PROJECTS.find(item => item.id === service.projectId);
   const english = language === 'en';
@@ -40,7 +46,7 @@ export default function ServicePage({ service, language }: ServicePageProps) {
             <figure>
               <img className="aspect-video w-full rounded-2xl bg-slate-900 object-contain" src={project.imageUrl} alt={project.title} />
               <figcaption className="mt-5">
-                <a className="inline-flex items-center gap-2 font-semibold hover:text-indigo-300" href={project.projectUrl}>
+                <a className="inline-flex items-center gap-2 font-semibold hover:text-indigo-300" href={project.id === 'lumiso-crm' && english ? lumisoLink('en') : project.projectUrl}>
                   {project.title} <ArrowUpRight size={16} aria-hidden />
                 </a>
                 <p className="mt-2 text-sm leading-relaxed text-slate-400">{text.example}</p>
@@ -48,6 +54,20 @@ export default function ServicePage({ service, language }: ServicePageProps) {
             </figure>
           )}
         </header>
+        {seyrinde && (
+          <section className="grid items-center gap-8 border-t border-white/10 py-12 md:grid-cols-2 md:gap-16 md:py-20">
+            <img className="w-full rounded-2xl" src={seyrinde.imageUrl} alt={english ? 'Job list and customer ticket in Seyrinde' : 'Seyrinde iş listesi ve müşteri fişi'} width={1200} height={630} loading="lazy" />
+            <div>
+              <h2 className="font-serif text-3xl leading-tight text-balance md:text-4xl">
+                {english ? 'Seyrinde, a mobile web app for small shops (PWA)' : 'Seyrinde ile mobil iş takibi (PWA)'}
+              </h2>
+              <p className="mt-5 leading-relaxed text-slate-300">{t('work.projects.seyrinde.example')}</p>
+              <a className="mt-5 inline-flex items-center gap-2 font-semibold text-indigo-300 hover:text-white" href={seyrinde.projectUrl}>
+                {t('work.projects.seyrinde.open')} <ArrowUpRight size={16} aria-hidden />
+              </a>
+            </div>
+          </section>
+        )}
         <section className="grid gap-8 border-t border-white/10 py-12 md:grid-cols-2 md:gap-16 md:py-20">
           <h2 className="font-serif text-3xl leading-tight text-balance md:text-4xl">{text.heading}</h2>
           <p className="text-lg leading-relaxed text-slate-300">{text.scope}</p>

@@ -136,5 +136,193 @@ export const studios = [
       prompt: 'Tell us your practice locations, opening hours and preferred booking method. Please leave out patient information.',
       action: 'Plan my clinic website'
     }
+  },
+  {
+    id: 'yuzme',
+    tr: {
+      path: '/sektorler/yuzme-kursu-web-sitesi/',
+      label: 'Yüzme kursu',
+      name: 'Yüzme kursu web sitesi',
+      title: 'Yüzme Kursu Web Tasarımı ve Ön Kayıt Formu | Agens',
+      description: 'Çocuk ve yetişkin yüzme derslerini havuza, seviyeye ve saate göre tanıtın. Yüzme okulunuz için grup seçimi ve ön kayıt talebi içeren bir site hazırlayalım.',
+      intro: 'Bir veli cumartesi derslerini soruyor. Çocuğu suya alışmış ama henüz tek başına yüzemiyor. Ailelerin uygun grubu bulup ön kayıt talebinde bulunabileceği bir web sitesi tasarlıyoruz.',
+      heading: 'Aynı yaştaki iki yüzücü farklı gruplara gidebilir',
+      scope: 'Bir grup suya alışma çalışırken diğeri kulaç tekniğine odaklanabilir. Ders adının yanında gruba katılmak için gereken becerileri örneklerle anlatalım. Karar veremeyenler eğitmeninizden seviye görüşmesi isteyebilsin.',
+      steps: [
+        ['Seviye seçimi', 'Çocuk ve yetişkin derslerini ayıralım. Her grubun yaş aralığını, başlangıç koşullarını ve derste neler çalışıldığını yazalım.'],
+        ['Havuz ve saat', 'Her dersin yanında havuzun adını ve konumunu gösterelim. Veli hafta sonu dersinin hangi tesiste olduğunu kayıttan önce görsün.'],
+        ['Ön kayıt', 'Grup ve saat tercihiyle birlikte yetişkinin iletişim bilgisini alın. Ekibiniz seviyeyi ve boş yeri kontrol edip başlangıç tarihini bildirsin.']
+      ],
+      questions: [
+        ['Yeni dönem kayıtlarını ne zaman açabiliriz?', 'Dönem tarihlerini ve başvuru gününü önceden yayımlayabiliriz. Kontenjanı dolan gruplarda bekleme listesi talebi alabilirsiniz.'],
+        ['İlk derse ne getirileceğini nerede anlatalım?', 'Her tesis için gerekli malzemeleri, soyunma odasına girişi ve velilerin nerede bekleyebileceğini ders programının yanına ekleyebiliriz.'],
+        ['Çocuğun bilgilerini forma yazmak gerekiyor mu?', 'İlk talepte yaş grubu, seviye ve velinin iletişim bilgisiyle ilerleyebiliriz. Çocuğun adı veya fotoğrafı için alan açmamız gerekmez.']
+      ],
+      prompt: 'Ders verdiğiniz havuzları ve kayıt açacağınız grupları yazın. Bir haftalık örnek program üzerinden sitenizi planlayalım.',
+      action: 'Yüzme okulum için teklif alayım'
+    },
+    en: {
+      path: '/en/industries/swim-school-web-design/',
+      label: 'Swim school',
+      name: 'Swim school web design',
+      title: 'Swim School Web Design and Class Enquiries | Agens',
+      description: 'Help families find swimming lessons by pool, ability and time. Build a swim school website that takes class enquiries and requests for level assessments.',
+      intro: 'A parent wants Saturday lessons for a child who feels comfortable in the water but cannot swim independently yet. We build websites that help families choose a class and ask for a place.',
+      heading: 'Two swimmers of the same age may need different classes',
+      scope: 'One group might be getting used to the water while another works on stroke technique. Show what swimmers should be able to do before joining each class. Families who are unsure can ask an instructor for an assessment.',
+      steps: [
+        ['Choose a level', 'Separate adult and children’s lessons. Describe the age range, entry skills and activities for each group.'],
+        ['Find the pool', 'Show the pool name and location beside each session so parents can check which venue runs the weekend class.'],
+        ['Request a place', 'Collect the chosen group, time and adult contact details. Staff can check the level and available places before confirming a start date.']
+      ],
+      questions: [
+        ['How can we manage enrolment for a new term?', 'Publish term dates and the day registration opens in advance. For full classes, families can ask to join a waiting list.'],
+        ['Where can we explain what to bring?', 'Add a checklist beside each timetable with details on kit, changing rooms and where parents can wait at that pool.'],
+        ['Does the form need personal details about the child?', 'An age group, a swimming level and a parent’s contact details can cover the first enquiry. We can leave out the child’s name and photo.']
+      ],
+      prompt: 'Share your pool locations, upcoming groups and a sample weekly timetable. We’ll use them to plan the enrolment page.',
+      action: 'Get a swim school website quote'
+    }
+  },
+  {
+    id: 'antrenor',
+    tr: {
+      path: '/sektorler/personal-trainer-web-sitesi/',
+      label: 'Bireysel antrenör',
+      name: 'Personal trainer web sitesi',
+      title: 'Personal Trainer ve Bireysel Antrenör Web Tasarımı | Agens',
+      description: 'Birebir fitness derslerinizi, çalıştığınız salonları ve online koçluk paketlerinizi tanıtın. Kişisel antrenör sitenizden tanışma görüşmesi talepleri alın.',
+      intro: 'Sizi takip eden biri birlikte çalışmak istiyor. Kendi salonunda ders alabilir mi, yoksa sizin çalıştığınız salona mı gelmeli? Ders seçeneklerinizi ve çalışma biçiminizi anlatan kişisel bir site hazırlıyoruz.',
+      heading: 'Danışanınız ilk görüşmeye nasıl hazırlansın?',
+      scope: 'İş çıkışı salona gelen birinin düzenli bir ders saati bulması gerekir. Sık seyahat eden biri ise uzaktan nasıl geri bildirim alacağını bilmek ister. Her seçeneğin altında örnek bir antrenman haftası gösterelim.',
+      steps: [
+        ['Sizi tanısın', 'Antrenörlük geçmişinizi, uzmanlaştığınız çalışmaları ve ders anlatımınızı gösteren kısa bir video paylaşın.'],
+        ['Çalışma biçimini seçsin', 'Birebir ders için semtleri ve salon giriş koşullarını yazalım. Online koçluk için programın nasıl paylaşıldığını ve ne sıklıkta görüştüğünüzü anlatalım.'],
+        ['Tanışma saati istesin', 'Danışan tercih ettiği ders türünü ve uygun olduğu saatleri iletsin. Siz iki ders arasında takviminize bakıp görüşmeyi netleştirin.']
+      ],
+      questions: [
+        ['Tek başıma çalışıyorum. Tek sayfa yeter mi?', 'Evet. Kısa bir tanıtım, ders seçenekleri, çalıştığınız yerler ve görüşme talebi aynı sayfaya sığabilir.'],
+        ['Salon giriş ücretini sitede nasıl belirtirim?', 'Bu bilgiyi çalıştığınız her salonun yanında ayrı gösterebiliriz. Böylece danışan giriş için ek ödeme gerekip gerekmediğini öğrenir.'],
+        ['Yeni danışan alamadığımda ne olur?', 'Görüşme düğmesini bekleme listesi talebine çevirebilir, yeni dönemde hangi günlerde yer açılacağını duyurabilirsiniz.']
+      ],
+      prompt: 'Hangi semtlerde ders verdiğinizi, online çalışıp çalışmadığınızı ve bir ders haftasının nasıl geçtiğini anlatın.',
+      action: 'Antrenör sitemi planlayalım'
+    },
+    en: {
+      path: '/en/industries/personal-trainer-web-design/',
+      label: 'Personal trainer',
+      name: 'Personal trainer web design',
+      title: 'Personal Trainer Websites for Private and Online Coaching | Agens',
+      description: 'Show prospective clients where you train, how online coaching works and what a week of sessions looks like. Take consultation requests from your own website.',
+      intro: 'A follower wants to train with you. Can you meet at their gym, or will they need a membership at yours? We build personal training websites that explain how and where clients can work with you.',
+      heading: 'Give clients a week of training to picture',
+      scope: 'Someone who trains after work needs a regular evening slot. A frequent traveller may want to know when you review their sessions remotely. A sample week for each option helps them decide what to discuss on the first call.',
+      steps: [
+        ['Introduce your coaching', 'Share your background, the types of training you focus on and a short video that shows how you teach.'],
+        ['Explain each option', 'List locations and gym access rules for private sessions. For remote coaching, show how clients receive a plan and when you check in.'],
+        ['Arrange a call', 'Clients choose a training format and suggest a time. Check your calendar between sessions and confirm the consultation.']
+      ],
+      questions: [
+        ['Can a solo trainer start with a single page?', 'Yes. A short profile, training options, locations and a consultation request can all fit on one page.'],
+        ['How do I explain gym access fees?', 'We can show whether each gym charges an entry fee on top of your coaching rates, right beside the location.'],
+        ['What if my coaching diary is full?', 'Switch the consultation link to a waiting list and tell visitors which days are likely to open up next.']
+      ],
+      prompt: 'Tell us where you train, whether you coach online and what a week with a client looks like.',
+      action: 'Plan my coaching website'
+    }
+  },
+  {
+    id: 'fitness',
+    tr: {
+      path: '/sektorler/fitness-merkezi-web-sitesi/',
+      label: 'Fitness merkezi',
+      name: 'Fitness merkezi web sitesi',
+      title: 'Spor Salonu ve Fitness Merkezi Web Tasarımı | Agens',
+      description: 'Spor salonunuzun üyelik paketlerini, ekipmanlarını ve grup derslerini gösterin. Ziyaretçiler şube seçip salon turu veya deneme antrenmanı talep etsin.',
+      intro: 'Sabah işe gitmeden önce spor yapmak isteyen biri, salonun kaçta açıldığını ve hangi üyelikle o saatte girebileceğini merak ediyor. Spor salonunuzun sitesinde bu iki bilgiyi birlikte gösteriyoruz.',
+      heading: 'Hangi üyelik ziyaretçinin haftasına uyuyor?',
+      scope: 'Hafta içi gündüz üyeliği ile tüm gün üyeliği yan yana gösterelim. Ziyaretçi cumartesi günü giriş yapıp yapamayacağını, grup derslerine katılımı ve hangi şubeleri kullanabileceğini karşılaştırsın.',
+      steps: [
+        ['Şube turu', 'Serbest ağırlık alanı, kardiyo bölümü ve soyunma odalarını kendi fotoğraflarınızla tanıtın. Her şubenin ulaşım ve otopark bilgisini ekleyelim.'],
+        ['Paket karşılaştırması', 'Giriş saatlerini, ders haklarını ve dondurma koşullarını aynı sırayla gösterelim. Ek ücretli hizmetleri ayrıca belirtelim.'],
+        ['Salon ziyareti', 'Üye adayı ilgilendiği şubeyi ve ziyaret saatini seçsin. Resepsiyon ekibiniz salon turu ya da deneme antrenmanı için dönüş yapsın.']
+      ],
+      questions: [
+        ['Şubelerin ekipmanları farklıysa ne yaparız?', 'Her şubeye kendi ekipman listesini, fotoğraflarını ve programını ekleyebiliriz. Ziyaretçi aradığı ekipmanın hangi salonda olduğunu görür.'],
+        ['Grup dersleri için kullandığımız sistemi koruyabilir miyiz?', 'Evet. Ders programından mevcut rezervasyon ekranına yönlendirebiliriz. Doluluk bilgisini sitede göstermek isterseniz yazılımınızın desteklediği bağlantıları inceleriz.'],
+        ['Üyeliği salonda başlatıyoruz. Site nasıl yardımcı olur?', 'Ziyaretçi üyelik türünü seçip tur talebi bırakabilir. Ekibiniz görüşmeye hazırlanırken hangi paketi anlatacağını bilir.']
+      ],
+      prompt: 'Şubelerinizi, üyelik türlerinizi ve aday üyelerin resepsiyona en sık sorduğu soruları paylaşın.',
+      action: 'Spor salonum için teklif alayım'
+    },
+    en: {
+      path: '/en/industries/gym-web-design/',
+      label: 'Gym',
+      name: 'Gym and fitness centre web design',
+      title: 'Gym Website Design for Memberships and Trial Visits | Agens',
+      description: 'Show gym equipment, class timetables and membership options by location. Help prospective members compare access hours and request a gym tour or trial workout.',
+      intro: 'Someone who trains before work needs to know when you open and which membership gives them access that early. We bring both answers together on your gym website.',
+      heading: 'Which membership fits their week?',
+      scope: 'Put off-peak and full-access memberships side by side. Visitors can compare Saturday access, group classes and the locations they can use before heading to the gym.',
+      steps: [
+        ['Explore the gym', 'Use your own photos of the free weights, cardio area and changing rooms. Include directions and parking details for each location.'],
+        ['Compare plans', 'List access hours, classes and membership freeze policies in the same order for each plan. Flag services that cost extra.'],
+        ['Arrange a visit', 'Prospective members choose a location and a time. Your reception team can follow up to confirm a gym tour or trial workout.']
+      ],
+      questions: [
+        ['What if equipment varies by location?', 'Give each gym its own equipment list, photos and timetable so visitors can find the facility they want to use.'],
+        ['Can we keep our class booking system?', 'Yes. We can link each class to its current booking page. To display remaining spaces on your site, we check what your booking software supports.'],
+        ['We only sign people up in person. How does the site help?', 'Prospects can choose a plan when requesting a tour. Your team knows which membership to discuss when they arrive.']
+      ],
+      prompt: 'Share your locations, membership options and the questions your reception team hears most often.',
+      action: 'Get a gym website quote'
+    }
+  },
+  {
+    id: 'kuafor',
+    tr: {
+      path: '/sektorler/kuafor-web-sitesi/',
+      label: 'Kuaför',
+      name: 'Kuaför web sitesi',
+      title: 'Kuaför Web Tasarımı, Saç Portföyü ve Randevu Talepleri | Agens',
+      description: 'Saç kesimi ve renk örneklerini işlemi yapan kuaföre göre gruplayın. Müşteriler beğendikleri çalışmayı seçip salonunuza randevu talebi iletsin.',
+      intro: 'Bir müşteri geçen ay paylaştığınız bakır saç rengini beğeniyor. O çalışmayı kimin yaptığını ve hangi işlem için randevu alacağını görmek istiyor. Portföyünüzü kuaför ve hizmet seçimine bağlayan bir site tasarlıyoruz.',
+      heading: 'Kesimle renk değişimi için aynı süreyi ayırır mısınız?',
+      scope: 'Dip boya için doğrudan saat soran bir müşteriniz olabilir. Koyu renkten açığa geçmek isteyen biriyle ise önce görüşmek isteyebilirsiniz. Her işlemin altında salonunuzun tercih ettiği ilk adımı gösterelim.',
+      steps: [
+        ['Çalışmalarınızı gösterin', 'Paylaşım izni olan fotoğrafları kesim, boya ve renklendirme tekniklerine göre ayıralım. Her çalışmaya kısa bir açıklama ekleyelim.'],
+        ['Kuaförü tanıtın', 'Fotoğrafın yanında işlemi yapan kuaförün adı, diğer çalışmaları ve salonda bulunduğu günler yer alsın.'],
+        ['Talebi alın', 'Müşteri işlem ve saat tercihini iletsin. Ekibiniz gerekiyorsa ön görüşme yapsın, ardından koltuğu uygun süre için ayırsın.']
+      ],
+      questions: [
+        ['Müşteri belirli bir kuaförden randevu isteyebilir mi?', 'Evet. Kuaförün portföyünden başlayan talebe ekip üyesinin adını ekleyebiliriz. Tercihi olmayan müşteri ilk uygun saati sorabilir.'],
+        ['Saç boyuna göre değişen fiyatları nasıl gösteririz?', 'Kesin ücret verebildiğiniz hizmetleri ayrı listeleyebiliriz. Saçın uzunluğunun ve geçmiş işlemlerin ücreti nasıl etkilediğini anlatıp müşteriyi ön görüşmeye yönlendirebiliriz.'],
+        ['Gelin saçı için ayrı bir form gerekli mi?', 'Gelin saçı seçildiğinde düğün tarihini, hazır olunacak saati ve prova tercihini sorabiliriz. Günlük randevularda bu alanlar görünmez.']
+      ],
+      prompt: 'Öne çıkarmak istediğiniz saç çalışmalarını, ekibinizi ve randevuları nasıl aldığınızı anlatın.',
+      action: 'Kuaför salonum için teklif alayım'
+    },
+    en: {
+      path: '/en/industries/hair-salon-web-design/',
+      label: 'Hair salon',
+      name: 'Hair salon web design',
+      title: 'Hair Salon Websites with Stylist Portfolios and Booking | Agens',
+      description: 'Organise cuts and colour work by stylist. Give clients a way to pick a look from your hair salon portfolio and request an appointment or colour consultation.',
+      intro: 'A client loves the copper shade you posted last month. Who created it and which service should they book? We build salon websites that connect each look to the stylist and service behind it.',
+      heading: 'A trim and a colour change need different appointments',
+      scope: 'A regular client may be ready to book a root touch-up. Someone going from dark to light may need a consultation first. Show the right next step for each service in your gallery.',
+      steps: [
+        ['Show your work', 'Group photos you have permission to publish by cut, colour and technique. Add a short note about each look.'],
+        ['Introduce the stylist', 'Show who created the look, which days they work and where clients can see more of their portfolio.'],
+        ['Plan the appointment', 'Clients suggest a service and a time. Your team can arrange a consultation if needed and reserve enough time in the chair.']
+      ],
+      questions: [
+        ['Can clients request a particular stylist?', 'Yes. An enquiry from a stylist’s gallery can include their name. Clients without a preference can ask for the first available appointment.'],
+        ['How should we show prices that vary by hair length?', 'List fixed prices where possible. For colour work, explain what affects the quote and invite clients to a consultation.'],
+        ['Do we need a separate form for bridal hair?', 'When a client selects bridal styling, ask for the wedding date, the time they need to be ready and whether they want a trial. Hide those questions for everyday bookings.']
+      ],
+      prompt: 'Tell us about your stylists, the work you want to feature and how you take appointments today.',
+      action: 'Get a hair salon website quote'
+    }
   }
 ];

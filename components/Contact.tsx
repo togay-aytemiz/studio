@@ -13,10 +13,13 @@ import { isOpenAIConfigured } from '../services/openaiService';
 const Contact: React.FC = () => {
   const navigate = useNavigate();
   const [formData, setFormData] = useState(() => {
-    const id = new URLSearchParams(window.location.search).get('sector');
+    const query = new URLSearchParams(window.location.search);
+    const id = query.get('sector');
     const sector = sectors.find(item => item.id === id);
     const en = window.location.pathname.startsWith('/en/');
-    const message = !sector ? '' : en
+    const lumiso = id === 'fotograf' && query.get('product') === 'lumiso';
+    const message = lumiso ? (en ? 'I would like to learn about Lumiso CRM. ' : 'Lumiso CRM hakkında bilgi almak istiyorum. ')
+      : !sector ? '' : en
       ? 'I would like to discuss ' + sector.en.name + '. '
       : sector.tr.name + ' hakkında bilgi almak istiyorum. ';
     return { name: '', email: '', phone: '', message };

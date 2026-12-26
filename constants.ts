@@ -1,3 +1,4 @@
+import { lumisoLink } from './shared/sectors.mjs';
 import { Layers, Smartphone, Rocket, Lightbulb, Code2, Cpu, Globe, Zap } from 'lucide-react';
 import { ServiceItem, ProcessStep, ProjectItem, NavLink } from './types';
 
@@ -60,6 +61,18 @@ export const PROCESS_STEPS: ProcessStep[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: 'seyrinde',
+    title: 'Seyrinde',
+    category: 'Mobil İş Takip Uygulaması',
+    outcome: '',
+    imageUrl: '/Seyrinde.jpg',
+    projectUrl: 'https://app.seyrinde.com/',
+    stack: ['PWA', 'Next.js', 'React', 'TypeScript'],
+    challenge: '',
+    solution: '',
+    keyMetrics: []
+  },
+  {
     id: 'biriko',
     title: 'Biriko',
     category: 'Birlikte Yaşam Uygulaması',
@@ -89,7 +102,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'B2B SaaS Platformu',
     outcome: '',
     imageUrl: '/Lumiso.webp',
-    projectUrl: 'https://lumiso.app',
+    projectUrl: lumisoLink('tr'),
     stack: ['React', 'TypeScript', 'Vite', 'Tailwind', 'Radix UI', 'Supabase', 'Deno'],
     challenge: '',
     solution: '',

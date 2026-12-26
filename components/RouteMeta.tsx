@@ -123,7 +123,7 @@ const RouteMeta = () => {
     } : page.tr.path === '/validate/' ? defaults.validate : defaults.home;
 
     if ('app' in page && page.app) {
-      meta.ogImage = SITE_URL + '/sektorler/' + page.id + '.jpg';
+      meta.ogImage = SITE_URL + (page.image ? '/sektorler/' + page.image + '.jpg' : '/Seyrinde.jpg');
     }
     document.title = meta.title;
     upsertMetaTag('name', 'description', meta.description);
