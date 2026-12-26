@@ -46,6 +46,8 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
   const home = en ? '/en/' : '/';
   const contact = home + '?sector=' + id + '#contact';
   const preview = app ? (en ? 'Open Seyrinde in Turkish' : 'Seyrinde’yi aç') : (en ? 'View live demo in Turkish' : 'Canlı demoyu incele');
+  const imageSrc = image && '/sektorler/' + image + '.webp';
+  const enlarge = en ? 'Enlarge preview' : 'Görseli büyüt';
   const caption = app ? (en ? 'Sample customer ticket in Seyrinde' : 'Seyrinde’de örnek müşteri fişi')
     : id === 'guzellik' ? (en ? 'Sample design for a beauty, Pilates and yoga centre' : 'Güzellik, Pilates ve yoga merkezi için örnek tasarım')
     : (en ? 'Sample website design' : 'Örnek web sitesi tasarımı');
@@ -66,12 +68,12 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
                 <a className={app ? secondary : primary} href={contact}>{text.action}<ArrowRight size={17} aria-hidden /></a>
               </div>
             </div>
-            {image && url ? <figure className="text-center">
-              <a href={url} target="_blank" rel="noopener nofollow" aria-label={preview} className="block mx-auto w-fit rounded-3xl">
-                <img src={'/sektorler/' + image + '.webp'} alt={caption} width={app ? 780 : 720} height={app ? 1688 : 1056}
+            {imageSrc ? <figure className="text-center">
+              <a href={url || imageSrc} target="_blank" rel="noopener nofollow" aria-label={url ? preview : enlarge} className="block mx-auto w-fit rounded-3xl">
+                <img src={imageSrc} alt={app ? caption : text.name} width={app ? 780 : 720} height={app ? 1688 : 1056}
                   className="max-h-[29rem] w-auto max-w-full rounded-3xl ring-4 ring-slate-800 shadow-2xl" />
               </a>
-              <figcaption className="mt-5 text-sm text-slate-400">{caption}</figcaption>
+              <figcaption className="mt-5 text-sm text-slate-400">{caption}{!url && <> · <a className="text-indigo-200 underline underline-offset-4" href={imageSrc} target="_blank" rel="noopener">{enlarge}</a></>}</figcaption>
             </figure> : <SectorExample id={id} en={en} />}
           </header>
           <section className="border-t border-white/15 py-14">
@@ -86,7 +88,6 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
                 </li>
               ))}
             </ol>
-            {id === 'guzellik' && <div className="mt-12 max-w-xl"><SectorExample id={id} en={en} /></div>}
             {id === 'fotograf' && (
               <div id="lumiso" className="mt-14 grid scroll-mt-28 items-center gap-8 border-t border-white/15 pt-12 md:grid-cols-2">
                 <img src="/Lumiso.webp" alt="Lumiso CRM" className="rounded-xl" loading="lazy" />

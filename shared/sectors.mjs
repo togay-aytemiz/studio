@@ -11,7 +11,7 @@ const previews = {
 export const sectors = [
   ...studios.map(page => {
     const preview = previews[page.tr.path];
-    if (!preview) return { ...page, id: page.id, app: false, url: null, image: null };
+    if (!preview) return { ...page, app: false, url: null, image: page.id };
     const [id, route] = preview;
     return { ...page, id, app: false, url: 'https://demo.agensstudio.com/' + route + '/', image: id };
   }),
