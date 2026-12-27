@@ -1,9 +1,9 @@
-import React, { useEffect, useId, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useId, useRef, useState } from 'react';
 import { lumisoLink } from '../shared/sectors.mjs';
 import { PROJECTS } from '../constants';
 import ScrollReveal from './ScrollReveal';
-import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, ArrowUpRight, ExternalLink } from 'lucide-react';
+import { motion, useInView, useReducedMotion } from 'framer-motion';
+import { ArrowLeft, ArrowRight, ArrowUpRight, ExternalLink, Pause, Play } from 'lucide-react';
 import { useTranslation, Trans } from 'react-i18next';
 
 function SeyrindePreview({ english }: { english: boolean }) {
@@ -19,12 +19,17 @@ function SeyrindePreview({ english }: { english: boolean }) {
   );
 }
 
+const controlClass = 'inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:border-indigo-400 hover:bg-indigo-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-white/15 disabled:hover:bg-transparent motion-reduce:transition-none';
+
 const Work: React.FC = () => {
   const { t, i18n } = useTranslation();
   const railRef = useRef<HTMLDivElement>(null);
   const railId = useId();
   const hintId = useId();
   const reduceMotion = useReducedMotion();
+  const inView = useInView(railRef, { amount: 0.3 });
+  const [playing, setPlaying] = useState(true);
+  const [hovered, setHovered] = useState(false);
   const [canScroll, setCanScroll] = useState({ previous: false, next: false });
 
   useEffect(() => {
@@ -46,7 +51,7 @@ const Work: React.FC = () => {
     };
   }, []);
 
-  const scrollProjects = (direction: 'previous' | 'next') => {
+  const scrollProjects = useCallback((direction: 'previous' | 'next') => {
     const rail = railRef.current;
     if (!rail) return;
     const positions = Array.from(rail.children, card => (card as HTMLElement).offsetLeft);
@@ -54,7 +59,18 @@ const Work: React.FC = () => {
       ? positions.find(position => position > rail.scrollLeft + 2) ?? rail.scrollWidth
       : positions.reverse().find(position => position < rail.scrollLeft - 2) ?? 0;
     rail.scrollTo({ left: target, behavior: reduceMotion ? 'auto' : 'smooth' });
-  };
+  }, [reduceMotion]);
+
+  useEffect(() => {
+    if (reduceMotion || !inView || !playing || hovered || !canScroll.next) return;
+    const timer = window.setInterval(() => {
+      if (!document.hidden) scrollProjects('next');
+    }, 5000);
+    return () => window.clearInterval(timer);
+  }, [reduceMotion, inView, playing, hovered, canScroll.next, scrollProjects]);
+
+  const pause = () => setPlaying(false);
+  const toggleLabel = t(playing ? 'work.pauseScroll' : 'work.resumeScroll');
 
   const handleRailKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
     if (event.target !== event.currentTarget) return;
@@ -66,6 +82,13 @@ const Work: React.FC = () => {
       const rail = railRef.current;
       rail?.scrollTo({ left: event.key === 'Home' ? 0 : rail.scrollWidth, behavior: reduceMotion ? 'auto' : 'smooth' });
     }
+  };
+
+  const projectLink = (project: typeof PROJECTS[number]) => {
+    const english = i18n.resolvedLanguage === 'en';
+    if (project.id === 'lumiso-crm' && english) return lumisoLink('en');
+    if (project.id === 'neverwane') return `${project.projectUrl}?lang=${english ? 'en' : 'tr'}`;
+    return project.projectUrl;
   };
 
   return (
@@ -98,13 +121,27 @@ const Work: React.FC = () => {
             {t('work.scrollHint')}
           </p>
           <div className="flex shrink-0 gap-2">
+            {!reduceMotion && (
+              <button
+                type="button"
+                aria-label={toggleLabel}
+                title={toggleLabel}
+                aria-controls={railId}
+                disabled={!canScroll.next}
+                onClick={() => setPlaying(active => !active)}
+                className={controlClass}
+              >
+                {playing ? <Pause size={18} aria-hidden /> : <Play size={18} aria-hidden />}
+              </button>
+            )}
             <button
               type="button"
               aria-label={t('work.previousProject')}
               aria-controls={railId}
               disabled={!canScroll.previous}
-              onClick={() => scrollProjects('previous')}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:border-indigo-400 hover:bg-indigo-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-white/15 disabled:hover:bg-transparent motion-reduce:transition-none"
+              onClick={() => { pause(); scrollProjects('previous'); }}
+              onFocus={pause}
+              className={controlClass}
             >
               <ArrowLeft size={20} aria-hidden="true" />
             </button>
@@ -113,8 +150,9 @@ const Work: React.FC = () => {
               aria-label={t('work.nextProject')}
               aria-controls={railId}
               disabled={!canScroll.next}
-              onClick={() => scrollProjects('next')}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:border-indigo-400 hover:bg-indigo-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-white/15 disabled:hover:bg-transparent motion-reduce:transition-none"
+              onClick={() => { pause(); scrollProjects('next'); }}
+              onFocus={pause}
+              className={controlClass}
             >
               <ArrowRight size={20} aria-hidden="true" />
             </button>
@@ -128,13 +166,18 @@ const Work: React.FC = () => {
           aria-describedby={hintId}
           tabIndex={0}
           onKeyDown={handleRailKeyDown}
-          className="relative flex items-stretch gap-6 overflow-x-auto overscroll-x-contain snap-x snap-mandatory py-3 pb-6 md:gap-8 rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 [scrollbar-width:thin]"
+          onFocus={pause}
+          onPointerDown={pause}
+          onMouseEnter={() => setHovered(true)}
+          onMouseLeave={() => setHovered(false)}
+          onWheel={event => { if (event.deltaX || event.shiftKey) pause(); }}
+          className="relative flex items-stretch gap-6 overflow-x-auto overscroll-x-contain snap-x snap-mandatory py-3 md:gap-8 rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 scrollbar-none"
         >
           {PROJECTS.map((project, index) => (
             <motion.article
               key={project.id}
               aria-labelledby={`project-${project.id}-title`}
-              initial={reduceMotion ? false : { opacity: 0, y: 30 }}
+              initial={reduceMotion || index >= 3 ? false : { opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: reduceMotion ? 0 : 0.5, delay: reduceMotion ? 0 : index * 0.1 }}
@@ -214,6 +257,7 @@ const Work: React.FC = () => {
                   {project.stack.map((tech) => (
                     <span
                       key={tech}
+                      lang="en"
                       className="px-2.5 py-1 bg-slate-900 text-slate-500 text-[10px] font-bold uppercase tracking-wider rounded border border-white/5"
                     >
                       {tech}
@@ -225,7 +269,7 @@ const Work: React.FC = () => {
                 {project.projectUrl && (
                   <div className="mt-6 flex justify-end">
                     <a
-                      href={project.id === 'lumiso-crm' && i18n.resolvedLanguage === 'en' ? lumisoLink('en') : project.projectUrl}
+                      href={projectLink(project)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-full transition-all shadow-lg shadow-indigo-500/20 hover:shadow-indigo-500/30"

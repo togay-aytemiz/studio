@@ -411,6 +411,18 @@
                     "Resmî Meta yetkilendirme akışıyla kanal bağlantısı"
                 ]
             },
+            "neverwane": {
+                "category": "Çok Oyunculu Rol Yapma Oyunu",
+                "title": "Neverwane Online",
+                "solution": "Kıyı Köyü’nde başlayan, tarayıcıda oynanan bir macera. Oyuncular kendi silahlarını dövüyor, Sis Adası’na yelken açıyor ve arkadaşlarıyla zindanları keşfediyor.",
+                "bullets": [
+                    "Kılıç, yay, asa ve hançerle dört farklı dövüş tarzı",
+                    "Alev Topu için üç farklı geliştirme yolu",
+                    "Toplanan cevherlerden silah üretimi",
+                    "Arkadaşlarla birlikte keşfedilecek altı zindan"
+                ],
+                "open": "Neverwane sitesini incele"
+            },
             "lumiso-crm": {
                 "open": "Lumiso CRM’i incele",
                 "category": "B2B SaaS Platformu",
@@ -450,7 +462,9 @@
         },
         "inProgressLabel": "Aktif geliştirme aşamasında",
         "inProgressButton": "Devam Ediyor",
-        "scrollHint": "Diğer projeleri görmek için kaydırın veya okları kullanın.",
+        "pauseScroll": "Otomatik kaydırmayı duraklat",
+        "resumeScroll": "Otomatik kaydırmayı başlat",
+        "scrollHint": "Kaydırın veya okları kullanın.",
         "previousProject": "Önceki projeler",
         "nextProject": "Sonraki projeler",
         "projectsLabel": "Proje vitrini"

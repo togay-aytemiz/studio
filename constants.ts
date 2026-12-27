@@ -97,6 +97,18 @@ export const PROJECTS: ProjectItem[] = [
     keyMetrics: []
   },
   {
+    id: 'neverwane',
+    title: 'Neverwane Online',
+    category: 'Çok Oyunculu Rol Yapma Oyunu',
+    outcome: '',
+    imageUrl: '/Neverwane.webp',
+    projectUrl: 'https://neverwane.online/',
+    stack: ['TypeScript', 'PixiJS', 'Node.js', 'WebSocket', 'Supabase'],
+    challenge: '',
+    solution: '',
+    keyMetrics: []
+  },
+  {
     id: 'lumiso-crm',
     title: 'Lumiso CRM',
     category: 'B2B SaaS Platformu',

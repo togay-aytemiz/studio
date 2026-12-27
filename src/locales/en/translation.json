@@ -410,6 +410,18 @@
                     "Channel connections through the official Meta authorization flow"
                 ]
             },
+            "neverwane": {
+                "category": "Multiplayer RPG",
+                "title": "Neverwane Online",
+                "solution": "A browser adventure that starts in a small village by the sea. Players forge their own weapons, sail to Mist Island and explore dungeons with friends.",
+                "bullets": [
+                    "Four fighting styles with swords, bows, staves and daggers",
+                    "Three upgrade paths for the Fireball skill",
+                    "Weapon crafting from mined ore",
+                    "Six dungeons to explore with friends"
+                ],
+                "open": "Explore Neverwane"
+            },
             "lumiso-crm": {
                 "open": "Explore Lumiso CRM",
                 "category": "B2B SaaS Platform",
@@ -449,7 +461,9 @@
         },
         "inProgressLabel": "Active development",
         "inProgressButton": "In Progress",
-        "scrollHint": "Scroll or use the arrows to see more projects.",
+        "pauseScroll": "Pause automatic scrolling",
+        "resumeScroll": "Start automatic scrolling",
+        "scrollHint": "Swipe or use the arrows.",
         "previousProject": "Previous projects",
         "nextProject": "Next projects",
         "projectsLabel": "Project showcase"

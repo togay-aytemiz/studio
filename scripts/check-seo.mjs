@@ -51,6 +51,11 @@ for (const pair of marketingPages) {
       const main = html.match(/<main[^>]*>.*?<\/main>/s)?.[0];
       assert.ok(main?.includes('href="https://app.seyrinde.com/"'), path);
       if (pair === marketingPages[0]) {
+        const projects = [...main.matchAll(/<article[^>]*aria-labelledby="project-(.*?)-title"/g)];
+        assert.deepEqual(projects.slice(0, 4).map(match => match[1]), ['seyrinde', 'biriko', 'askqualy', 'neverwane'], path);
+        const neverwane = main.slice(projects[3].index).split('</article>')[0];
+        assert.ok(neverwane.includes('src="/Neverwane.webp"') && neverwane.includes('Neverwane Online'), path);
+        assert.ok(neverwane.includes(`href="https://neverwane.online/?lang=${lang}"`), path);
         assert.match(main, /src="\/sektorler\/terzi-isler\.webp".*?src="\/sektorler\/terzi\.webp"/s, path);
       } else {
         assert.ok(main.includes('src="/Seyrinde.jpg"'), path);
