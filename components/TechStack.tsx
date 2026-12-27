@@ -4,21 +4,21 @@ import { useTranslation } from 'react-i18next';
 
 // Logo data
 const TECHNOLOGIES = [
-    { name: 'React', color: '#61DAFB', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
-    { name: 'Next.js', color: '#000000', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg', invertDark: true },
-    { name: 'React Native', color: '#61DAFB', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
-    { name: 'Vue.js', color: '#4FC08D', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg' },
-    { name: 'TypeScript', color: '#3178C6', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' },
-    { name: 'Tailwind', color: '#06B6D4', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg' },
-    { name: 'Node.js', color: '#339933', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg' },
-    { name: 'Docker', color: '#2496ED', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg' },
-    { name: 'Kubernetes', color: '#326CE5', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg' },
-    { name: 'AWS', color: '#FF9900', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg', darkIcon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg' },
-    { name: 'Python', color: '#3776AB', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' },
-    { name: 'Supabase', color: '#3ECF8E', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg' },
-    { name: 'Flutter', color: '#02569B', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg' },
-    { name: 'PostgreSQL', color: '#4169E1', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg' },
-    { name: 'Figma', color: '#F24E1E', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg' },
+    { name: 'React', color: '#61DAFB', icon: '/devicon-2.18.0/react-original.svg' },
+    { name: 'Next.js', color: '#000000', icon: '/devicon-2.18.0/nextjs-original.svg', invertDark: true },
+    { name: 'React Native', color: '#61DAFB', icon: '/devicon-2.18.0/react-original.svg' },
+    { name: 'Vue.js', color: '#4FC08D', icon: '/devicon-2.18.0/vuejs-original.svg' },
+    { name: 'TypeScript', color: '#3178C6', icon: '/devicon-2.18.0/typescript-original.svg' },
+    { name: 'Tailwind', color: '#06B6D4', icon: '/devicon-2.18.0/tailwindcss-original.svg' },
+    { name: 'Node.js', color: '#339933', icon: '/devicon-2.18.0/nodejs-original.svg' },
+    { name: 'Docker', color: '#2496ED', icon: '/devicon-2.18.0/docker-original.svg' },
+    { name: 'Kubernetes', color: '#326CE5', icon: '/devicon-2.18.0/kubernetes-plain.svg' },
+    { name: 'AWS', color: '#FF9900', icon: '/devicon-2.18.0/amazonwebservices-original.svg', darkIcon: '/devicon-2.18.0/amazonwebservices-plain.svg' },
+    { name: 'Python', color: '#3776AB', icon: '/devicon-2.18.0/python-original.svg' },
+    { name: 'Supabase', color: '#3ECF8E', icon: '/devicon-2.18.0/supabase-original.svg' },
+    { name: 'Flutter', color: '#02569B', icon: '/devicon-2.18.0/flutter-original.svg' },
+    { name: 'PostgreSQL', color: '#4169E1', icon: '/devicon-2.18.0/postgresql-original.svg' },
+    { name: 'Figma', color: '#F24E1E', icon: '/devicon-2.18.0/figma-original.svg' },
 ];
 
 const TechStack: React.FC = () => {
