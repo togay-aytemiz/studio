@@ -1,3 +1,4 @@
+import { recordLead } from '../lib/toolMetrics';
 import { sendStudioEmail } from '../lib/email';
 import { CONTACT_EMAIL } from '../../shared/site.mjs';
 
@@ -28,6 +29,7 @@ export const handler = async (event: any) => {
 
     try {
         const {
+            toolSlug,
             customerEmail,
             customerSubject,
             customerHtml,
@@ -62,6 +64,7 @@ export const handler = async (event: any) => {
             html: adminHtml,
             text: adminText
         });
+        await recordLead(event, toolSlug);
 
         return {
             statusCode: 200,

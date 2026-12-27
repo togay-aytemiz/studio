@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { recordToolEvent } from '../../services/toolMetrics';
 import { useLocation } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
@@ -12,7 +13,19 @@ type Props = {
 
 export function ToolPanel({children, label, result, detail, summary}: Props) {
   const slug = useLocation().pathname.split('/')[2];
+  useEffect(() => {
+    const visit = () => {
+      if (document.visibilityState !== 'visible') return;
+      document.removeEventListener('visibilitychange', visit);
+      recordToolEvent(slug, 'visit');
+    };
+    document.addEventListener('visibilitychange', visit);
+    visit();
+    return () => document.removeEventListener('visibilitychange', visit);
+  }, [slug]);
+
   function prepareQuote() {
+    recordToolEvent(slug, 'click');
     // Keep project details out of URLs, server logs and analytics.
     try {
       sessionStorage.setItem('agens-tool-' + slug, summary || '');

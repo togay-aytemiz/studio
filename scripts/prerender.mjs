@@ -156,7 +156,7 @@ const main = async () => {
     await page.setRequestInterception(true);
     page.on('request', request => {
       const local = request.url().startsWith(baseUrl + '/') || request.url().startsWith('data:');
-      if (local) void request.continue();
+      if (local && request.method() === 'GET') void request.continue();
       else void request.abort();
     });
 

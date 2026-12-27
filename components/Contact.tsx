@@ -14,8 +14,10 @@ import { isOpenAIConfigured } from '../services/openaiService';
 
 const Contact: React.FC = () => {
   const navigate = useNavigate();
+  const query = new URLSearchParams(window.location.search);
+  const source = query.get('tool') || query.get('fromTool');
+  const toolSlug = source && Object.values(toolSlugs).includes(source) ? source : undefined;
   const [formData, setFormData] = useState(() => {
-    const query = new URLSearchParams(window.location.search);
     const id = query.get('sector');
     const sector = sectors.find(item => item.id === id);
     const en = window.location.pathname.startsWith('/en/');
@@ -59,6 +61,7 @@ const Contact: React.FC = () => {
       const emailSent = await import('../services/emailService').then(mod =>
         mod.sendEmail({
           type: 'contact',
+          toolSlug,
           name: formData.name,
           email: formData.email || t('contact.form.phoneFallback'),
           phone: formData.phone,

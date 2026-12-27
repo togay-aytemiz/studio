@@ -5,7 +5,7 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FooterCta from '../components/FooterCta';
 import { setResourceHead } from '../components/RouteMeta';
-import { toolRoot, toolTitles, toolSlugs, toolByGuide } from '../shared/toolIndex.mjs';
+import { contactFromPath, toolRoot, toolTitles, toolSlugs, toolByGuide } from '../shared/toolIndex.mjs';
 import { guidePath } from '../shared/guideIndex.mjs';
 import footerCopy from './footerCta.txt?raw';
 import Budget from './tools/Budget';
@@ -92,7 +92,7 @@ export default function Tools() {
           </li>)}
       </ul>
     </main>
-    <FooterCta title={JSON.parse(footerCopy).tr} description="Hangi işi kolaylaştırmak istediğinizi anlatın. İlk sürümün kapsamını birlikte belirleyelim." buttonLabel="Projemi anlatayım" />
+    <FooterCta href={contactFromPath(path)} title={JSON.parse(footerCopy).tr} description="Hangi işi kolaylaştırmak istediğinizi anlatın. İlk sürümün kapsamını birlikte belirleyelim." buttonLabel="Projemi anlatayım" />
     <Footer />
   </div>;
 }

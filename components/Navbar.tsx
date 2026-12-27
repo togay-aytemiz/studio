@@ -1,3 +1,4 @@
+import { contactFromPath } from '../shared/toolIndex.mjs';
 import React, { useState, useEffect } from 'react';
 import { NAV_LINKS } from '../constants';
 import Button from './Button';
@@ -46,7 +47,7 @@ const Navbar: React.FC = () => {
     setMobileMenuOpen(false);
 
     if (location.pathname !== homePath) {
-      navigate(homePath + href);
+      navigate(!isEnglishRoute && href === '#contact' ? contactFromPath(location.pathname) : homePath + href);
       return;
     }
 

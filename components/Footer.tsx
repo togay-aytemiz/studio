@@ -1,3 +1,4 @@
+import { contactFromPath } from '../shared/toolIndex.mjs';
 import React from 'react';
 import { Linkedin, ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react';
 import { useTranslation, Trans } from 'react-i18next';
@@ -21,7 +22,7 @@ const Footer: React.FC = () => {
       return href;
     }
 
-    return homePath + href;
+    return !isEnglishRoute && href === '#contact' ? contactFromPath(location.pathname) : homePath + href;
   };
 
   const handleFooterNav = (event: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -32,7 +33,7 @@ const Footer: React.FC = () => {
     event.preventDefault();
 
     if (location.pathname !== homePath) {
-      navigate(homePath + href);
+      navigate(!isEnglishRoute && href === '#contact' ? contactFromPath(location.pathname) : homePath + href);
       return;
     }
 

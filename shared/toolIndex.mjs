@@ -24,3 +24,10 @@ export const toolTitles = {
   [toolSlugs.excel]: 'Ücretsiz Excel iş takip tablosu',
   [toolSlugs.needs]: 'Web sitesi ihtiyaç analizi'
 };
+
+// Generic contact links preserve the tool source without loading a prior quote summary.
+export function contactFromPath(pathname) {
+  const slug = pathname.split('/')[2];
+  return pathname.startsWith(toolRoot) && Object.values(toolSlugs).includes(slug)
+    ? '/?fromTool=' + slug + '#contact' : '/#contact';
+}

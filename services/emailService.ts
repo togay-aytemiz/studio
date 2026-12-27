@@ -1,6 +1,7 @@
 import { CONTACT_EMAIL, SITE_URL } from '../shared/site.mjs';
 
 interface EmailDispatchPayload {
+    toolSlug?: string;
     customerEmail?: string;
     customerSubject?: string;
     customerHtml?: string;
@@ -14,6 +15,7 @@ interface EmailDispatchPayload {
 }
 
 interface ContactFormData {
+    toolSlug?: string;
     type: 'contact' | 'analysis_contact';
     name: string;
     email: string;
@@ -275,6 +277,7 @@ export const sendEmail = async (payload: ContactFormData | EmailDispatchPayload)
                 ].join('\n'),
                 customerReplyTo: CONTACT_EMAIL,
                 adminTo: CONTACT_EMAIL,
+                toolSlug: payload.toolSlug,
                 adminSubject: `[ILETISIM TALEBI] ${payload.name}`,
                 adminHtml: `
                     <h2>Yeni Iletisim Mesaji</h2>
