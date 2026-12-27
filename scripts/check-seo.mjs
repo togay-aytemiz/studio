@@ -4,6 +4,7 @@ import { sectors, lumisoLink } from '../shared/sectors.mjs';
 import { marketingPages } from '../shared/routes.mjs';
 import { SITE_URL } from '../shared/site.mjs';
 
+import { toolPaths, toolRoot, toolByGuide } from '../shared/toolIndex.mjs';
 import { guidePaths, guideRoot } from '../shared/guideIndex.mjs';
 import { services } from '../shared/services.mjs';
 
@@ -18,7 +19,7 @@ async function read(path) {
 
 const sitemap = await read('/sitemap.xml');
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-assert.equal(urls.length, marketingPages.length * 2 + guidePaths.length);
+assert.equal(urls.length, marketingPages.length * 2 + guidePaths.length + toolPaths.length);
 assert.equal(new Set(urls).size, urls.length);
 assert.equal(new Set(sectors.map(s => s.id)).size, sectors.length);
 const titles = new Set();
@@ -29,6 +30,7 @@ for (const pair of marketingPages) {
     const html = await read(path);
     const footer = html.match(/<footer[^>]*>.*?<\/footer>/s)?.[0];
     if (lang === 'tr') assert.ok(footer?.includes(`href="${guideRoot}"`), path);
+    if (lang === 'tr') assert.ok(footer?.includes(`href="${toolRoot}"`), path);
     const target = lang === 'tr' ? 'en' : 'tr';
     const languageLink = footer?.match(/<a [^>]*hreflang="[^"]+"[^>]*>/)?.[0];
     assert.ok(languageLink?.includes(`hreflang="${target}"`) &&
@@ -115,7 +117,7 @@ for (const pair of marketingPages) {
     }
   }
 }
-for (const path of guidePaths) {
+for (const path of [...guidePaths, ...toolPaths]) {
   const html = await read(path);
   const title = html.match(/<title>(.+?)<\/title>/)?.[1];
   assert.ok(title && !titles.has(title), path);
@@ -131,11 +133,22 @@ for (const path of guidePaths) {
   socialImages.set(image, html.match(/<meta property="og:image:type" content="([^"]+)"/)?.[1]);
   const graph = JSON.parse(html.match(/<script[^>]*id="agens-schema"[^>]*>(.*?)<\/script>/s)[1])['@graph'];
   assert.equal(graph.at(-1).url, SITE_URL + path);
-  if (path === guideRoot) {
+  if (path === toolRoot) {
+    assert.equal(graph.at(-1)['@type'], 'CollectionPage');
+    for (const url of toolPaths.slice(1)) assert.ok(html.includes(`href="${url}"`), url);
+  } else if (path.startsWith(toolRoot)) {
+    const slug = path.split('/')[2];
+    const guide = Object.keys(toolByGuide).find(key => toolByGuide[key] === slug);
+    assert.equal(graph.at(-1)['@type'], 'WebPage');
+    assert.ok(html.includes(`href="${guideRoot}${guide}/"`), path);
+    assert.ok(html.includes(`href="/?tool=${slug}#contact"`), path);
+    assert.ok(html.includes('<output'), path);
+  } else if (path === guideRoot) {
     assert.equal(graph.at(-1)['@type'], 'CollectionPage');
     for (const url of guidePaths.slice(1)) assert.ok(html.includes(`href="${url}"`), url);
   } else {
     const slug = path.split('/')[2];
+    if (toolByGuide[slug]) assert.ok(html.includes(`href="${toolRoot}${toolByGuide[slug]}/"`), path);
     const guide = JSON.parse(await readFile('shared/guides/' + slug + '.json', 'utf8'));
     const target = sectors.find(item => item.id === guide.target) ?? services.find(item => item.projectId === guide.target);
     assert.equal(graph.at(-1)['@type'], 'Article');
@@ -145,6 +158,14 @@ for (const path of guidePaths) {
     assert.equal(guidePaths.slice(1).filter(url => article.includes(`href="${url}"`)).length, 2, path);
     assert.ok(html.includes(`href="/?guide=${slug}#contact"`), path);
   }
+}
+for (const id of ['atolye', 'servis', 'baski']) {
+  const path = toolRoot + id + '-is-takibi.xlsx';
+  const bytes = live ? await fetch(SITE_URL + path).then(async response => {
+    assert.equal(response.status, 200, path);
+    return Buffer.from(await response.arrayBuffer());
+  }) : await readFile('dist' + path);
+  assert.equal(bytes.readUInt32BE(0), 0x504b0304, path);
 }
 // A correct extension alone does not mean a social crawler can fetch the card.
 for (const [url, type] of socialImages) {

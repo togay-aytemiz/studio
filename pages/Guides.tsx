@@ -4,7 +4,8 @@ import { ArrowRight, ArrowUpRight, CalendarDays, ClipboardList, Smartphone } fro
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FooterCta from '../components/FooterCta';
-import { setGuideHead } from '../components/RouteMeta';
+import { toolRoot, toolTitles, toolByGuide } from '../shared/toolIndex.mjs';
+import { setResourceHead } from '../components/RouteMeta';
 import { categories, guidePath, guideRoot } from '../shared/guideIndex.mjs';
 import { sectors } from '../shared/sectors.mjs';
 import { services } from '../shared/services.mjs';
@@ -125,6 +126,9 @@ function Article({ guide, category, slug }: { guide: Guide; category: typeof cat
     </header>
     <div className="mt-10 grid items-start gap-12 border-t border-white/15 pt-10 lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-20">
       <div className="min-w-0 max-w-[68ch] text-lg leading-[1.8] text-slate-300">
+        {toolByGuide[slug] && <a href={toolRoot + toolByGuide[slug] + '/'} className="mb-9 inline-flex items-center gap-2 text-base font-semibold text-indigo-200 hover:underline">
+          {toolTitles[toolByGuide[slug]]} <ArrowRight size={18} aria-hidden />
+        </a>}
         {guide.sections.map(section => <section key={section.heading} className="mb-12">
           <h2 className={heading}>{section.heading}</h2>
           {section.paragraphs.map(text => <React.Fragment key={text}><Paragraph text={text} /></React.Fragment>)}
@@ -171,7 +175,7 @@ export default function Guides() {
   const guide = category && readGuide(slug);
   const meta = guide || hub;
   useEffect(() => {
-    setGuideHead(guide ? guidePath(slug) : guideRoot, meta.title, meta.description, category?.name);
+    setResourceHead(guide ? guidePath(slug) : guideRoot, meta.title, meta.description, guide ? 'Article' : 'CollectionPage', category?.name);
   }, [guide, slug, meta, category]);
 
   return <div className="bg-slate-950 text-slate-50">

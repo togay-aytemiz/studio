@@ -51,7 +51,7 @@ const Footer: React.FC = () => {
       { label: t('footer.services.ourProcess'), href: '#process' },
       { label: t('nav.expertise'), href: '#services' },
       { label: t('footer.services.contact'), href: '#contact' },
-      ...(!isEnglishRoute ? [{ label: 'Rehberler', href: '/rehberler/' }] : []),
+      ...(!isEnglishRoute ? [{ label: 'Rehberler', href: '/rehberler/' }, { label: 'Araçlar', href: '/araclar/' }] : []),
       { label: 'Seyrinde', href: 'https://app.seyrinde.com/' },
       { label: 'Lumiso CRM', href: lumisoLink(lang) },
     ],

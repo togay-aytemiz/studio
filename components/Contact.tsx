@@ -1,3 +1,4 @@
+import { toolSlugs, toolTitles } from '../shared/toolIndex.mjs';
 import { categories } from '../shared/guideIndex.mjs';
 import { sectors } from '../shared/sectors.mjs';
 import { CONTACT_EMAIL } from '../shared/site.mjs';
@@ -21,7 +22,14 @@ const Contact: React.FC = () => {
     const lumiso = id === 'fotograf' && query.get('product') === 'lumiso';
     const guide = query.get('guide');
     const fromGuide = categories.find(group => guide && group.slugs.includes(guide));
-    const message = fromGuide ? fromGuide.name + ' rehberlerinden geldim. Projemi görüşmek istiyorum. '
+    const tool = query.get('tool');
+    let quote = '';
+    if (tool && Object.values(toolSlugs).includes(tool)) {
+      try {
+        quote = sessionStorage.getItem('agens-tool-' + tool)?.slice(0, 1500) || toolTitles[tool];
+      } catch { quote = toolTitles[tool]; }
+    }
+    const message = quote ? quote + '\n\nBu proje için teklif almak istiyorum.' : fromGuide ? fromGuide.name + ' rehberlerinden geldim. Projemi görüşmek istiyorum. '
       : lumiso ? (en ? 'I would like to learn about Lumiso CRM. ' : 'Lumiso CRM hakkında bilgi almak istiyorum. ')
       : !sector ? '' : en
       ? 'I would like to discuss ' + sector.en.name + '. '

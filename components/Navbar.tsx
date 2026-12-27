@@ -17,7 +17,7 @@ const Navbar: React.FC = () => {
   const navigate = useNavigate();
   const isAIEnabled = isOpenAIConfigured();
   const isEnglishRoute = location.pathname.startsWith('/en');
-  const links = isEnglishRoute ? NAV_LINKS : [...NAV_LINKS, { label: 'Guides', href: '/rehberler/' }];
+  const links = isEnglishRoute ? NAV_LINKS : [...NAV_LINKS, { label: 'Guides', href: '/rehberler/' }, { label: 'Tools', href: '/araclar/' }];
   const basePath = isEnglishRoute ? '/en' : '';
   const homePath = `${basePath}/`;
 
@@ -44,11 +44,6 @@ const Navbar: React.FC = () => {
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement | HTMLButtonElement>, href: string) => {
     e.preventDefault();
     setMobileMenuOpen(false);
-
-    if (!href.startsWith('#')) {
-      navigate(`${basePath}${href}`);
-      return;
-    }
 
     if (location.pathname !== homePath) {
       navigate(homePath + href);
@@ -117,12 +112,12 @@ const Navbar: React.FC = () => {
         </a>
 
         {/* Desktop Links */}
-        <div className="hidden lg:flex items-center gap-8">
+        <div className="hidden lg:flex items-center gap-4 xl:gap-8">
           {links.map((link) => (
             <a
               key={link.label}
               href={link.href.startsWith('#') ? homePath + link.href : basePath + link.href}
-              onClick={link.label === "Guides" ? undefined : (e) => handleNavClick(e, link.href)}
+              onClick={!link.href.startsWith('#') ? undefined : (e) => handleNavClick(e, link.href)}
               className="text-sm font-medium text-slate-300 hover:text-white transition-colors"
             >
               {t(`nav.${link.label.toLowerCase()}`)}
@@ -179,7 +174,7 @@ const Navbar: React.FC = () => {
                   href={link.href.startsWith('#') ? homePath + link.href : basePath + link.href}
                   variants={linkVariants}
                   className="text-3xl sm:text-4xl font-bold text-white hover:text-indigo-400 transition-colors flex items-center gap-4 group"
-                  onClick={link.label === "Guides" ? undefined : (e) => handleNavClick(e, link.href)}
+                  onClick={!link.href.startsWith('#') ? undefined : (e) => handleNavClick(e, link.href)}
                 >
                   {t(`nav.${link.label.toLowerCase()}`)}
                   <ArrowRight className="opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 text-indigo-500" size={32} />

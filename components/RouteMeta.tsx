@@ -119,20 +119,23 @@ function setSchema(graph: object[]) {
     document.head.appendChild(schema);
 }
 
-export function setGuideHead(path: string, title: string, description: string, category?: string) {
+export function setResourceHead(path: string, title: string, description: string, type: 'Article' | 'CollectionPage' | 'WebPage', category?: string) {
   document.head.querySelectorAll('link[rel="alternate"][hreflang], #agens-schema, link[rel="preload"][href^="/herobg"]').forEach(tag => tag.remove());
   const canonical = SITE_URL + path;
   const meta = { ...META_BY_LANG.tr.home, title: title + ' | Agens', description, ogTitle: title, ogDescription: description };
-  setHead(meta, canonical, category ? 'article' : 'website');
+  setHead(meta, canonical, type === 'Article' ? 'article' : 'website');
   const graph: object[] = [...siteData];
-  if (category) {
+  if (type === 'Article') {
     graph.push({
       '@type': 'Article', headline: title, description, url: canonical, mainEntityOfPage: canonical,
       author: organization, publisher: organization, image: meta.ogImage, articleSection: category,
       inLanguage: 'tr', datePublished: '2026-12-27'
     });
   } else {
-    graph.push({ '@type': 'CollectionPage', name: title, description, url: canonical, inLanguage: 'tr', publisher: organization });
+    graph.push({
+      '@type': type, name: title, description, url: canonical, inLanguage: 'tr',
+      publisher: organization, isAccessibleForFree: true
+    });
   }
   setSchema(graph);
 }
@@ -152,7 +155,7 @@ const RouteMeta = () => {
   }, [i18n, lang]);
 
   useEffect(() => {
-    if (pathname === '/rehberler' || pathname.startsWith('/rehberler/')) return;
+    if (/^\/(rehberler|araclar)(\/|$)/.test(pathname)) return;
     document.head.querySelectorAll('link[rel="alternate"][hreflang], #agens-schema').forEach(tag => tag.remove());
     if (!page) return;
 
