@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { ArrowUpRight, ArrowRight } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import Navbar from '../components/Navbar';
@@ -38,6 +38,31 @@ export function SectorLinks() {
   );
 }
 
+function SeyrindeScreens({ id, ticket, en }: { id: string; ticket: string; en: boolean }) {
+  const screens = [
+    { src: `/sektorler/${id}-isler.webp`, label: en ? 'Business job list' : 'İşletmenin iş listesi' },
+    { src: ticket, label: en ? 'Customer ticket' : 'Müşterinin fişi' }
+  ];
+  return (
+    <figure className="mx-auto w-full max-w-lg text-center">
+      <div className="grid justify-items-center gap-8 min-[480px]:grid-cols-2 min-[480px]:gap-6">
+        {screens.map(({ src, label }) => (
+          <a key={src} href={src} target="_blank" rel="noopener"
+            className="group block w-full max-w-xs cursor-zoom-in rounded-2xl text-sm font-semibold text-indigo-200 hover:text-white focus-visible:outline-offset-8">
+            <span aria-hidden="true">{label}</span>
+            <img src={src} alt={label} width={780} height={1688}
+              className="mt-4 h-auto w-full rounded-2xl ring-4 ring-slate-800 group-hover:ring-indigo-400" />
+            <span className="sr-only">{en ? ' — Enlarge preview' : ' — Görseli büyüt'}</span>
+          </a>
+        ))}
+      </div>
+      <figcaption className="mt-5 text-sm text-slate-400">
+        {en ? 'The same job on your list and on the customer’s ticket once it’s ready. Tap to enlarge the Turkish examples.' : 'Aynı örnek iş, önce listenizde, hazır olduğunda müşterinin fişinde. Büyütmek için görsele dokunun.'}
+      </figcaption>
+    </figure>
+  );
+}
+
 export default function SectorPage({ sector, language }: { sector: Sector; language: 'tr' | 'en' }) {
   const en = language === 'en';
   const text = sector[language];
@@ -46,10 +71,8 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
   const contact = home + '?sector=' + id + '#contact';
   const preview = app ? (en ? 'Open Seyrinde in Turkish' : 'Seyrinde’yi aç') : (en ? 'View live demo in Turkish' : 'Canlı demoyu incele');
   const imageSrc = '/sektorler/' + image + '.webp';
-  const demoUrl = app ? null : url;
   const enlarge = en ? 'Enlarge preview' : 'Görseli büyüt';
-  const caption = app ? (en ? 'Sample customer ticket in Seyrinde' : 'Seyrinde’de örnek müşteri fişi')
-    : id === 'guzellik' ? (en ? 'Sample design for a beauty, Pilates and yoga centre' : 'Güzellik, Pilates ve yoga merkezi için örnek tasarım')
+  const caption = id === 'guzellik' ? (en ? 'Sample design for a beauty, Pilates and yoga centre' : 'Güzellik, Pilates ve yoga merkezi için örnek tasarım')
     : (en ? 'Sample website design' : 'Örnek web sitesi tasarımı');
   const primary = 'inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold bg-white text-slate-950 hover:bg-indigo-100';
   const secondary = 'inline-flex items-center gap-2 text-sm font-semibold text-indigo-200 hover:text-white py-3';
@@ -68,16 +91,16 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
                 <a className={app ? secondary : primary} href={contact}>{text.action}<ArrowRight size={17} aria-hidden /></a>
               </div>
             </div>
-            <figure className="text-center">
-              <a href={demoUrl || imageSrc} target="_blank" rel="noopener nofollow" aria-label={demoUrl ? preview : enlarge} className="block mx-auto w-fit rounded-3xl">
-                <img src={imageSrc} alt={app ? caption : text.name} width={app ? 780 : 720} height={app ? 1688 : 1056}
+            {app ? <SeyrindeScreens id={id} ticket={imageSrc} en={en} /> : <figure className="text-center">
+              <a href={url || imageSrc} target="_blank" rel="noopener nofollow" aria-label={url ? preview : enlarge} className="block mx-auto w-fit rounded-3xl">
+                <img src={imageSrc} alt={text.name} width={720} height={1056}
                   className="max-h-[29rem] w-auto max-w-full rounded-3xl ring-4 ring-slate-800 shadow-2xl" />
               </a>
               <figcaption className="mt-5 text-sm text-slate-400">
                 {caption}
-                {!demoUrl && <> · <a className="text-indigo-200 underline underline-offset-4" href={imageSrc} target="_blank" rel="noopener">{enlarge}</a></>}
+                {!url && <> · <a className="text-indigo-200 underline underline-offset-4" href={imageSrc} target="_blank" rel="noopener">{enlarge}</a></>}
               </figcaption>
-            </figure>
+            </figure>}
           </header>
           <section className="border-t border-white/15 py-14">
             <h2 className="font-serif text-3xl md:text-4xl text-balance">{text.heading}</h2>

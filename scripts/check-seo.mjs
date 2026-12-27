@@ -66,6 +66,12 @@ for (const pair of marketingPages) {
         assert.doesNotMatch(html, /<select\b/, path);
         const src = `/sektorler/${pair.image}.webp`;
         assert.ok(html.includes(`src="${src}"`), path);
+        if (pair.app) {
+          const jobs = `/sektorler/${pair.id}-isler.webp`;
+          assert.ok(html.includes(`href="${jobs}"`), path);
+          const position = html.indexOf(`src="${jobs}"`);
+          assert.ok(position >= 0 && position < html.indexOf(`src="${src}"`), path);
+        }
         if (!pair.url || pair.app) assert.ok(html.includes(`href="${src}"`), path);
         if (pair.url) assert.ok(html.includes(`href="${pair.url}"`), path);
         assert.equal(html.match(/<details[ >]/g)?.length, 3, path);
