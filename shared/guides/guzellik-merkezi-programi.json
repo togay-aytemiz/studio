@@ -1,0 +1,48 @@
+{
+  "title": "Güzellik merkezi programında paket ve seans takibi nasıl yapılır?",
+  "description": "Altı seanslık örnek paketle randevu değişikliğini, iptali ve kalan hakkı adım adım kontrol edin. Takvimi gün sonunda paket kayıtlarıyla karşılaştırın.",
+  "intro": "Bir müşteri “Kaç seansım kaldı?” diye sorduğunda hem kullanmadığı toplam hakkı hem de bunların kaçına gün aldığını söyleyebilmelisiniz. Güzellik merkezi programını seçerken bir deneme paketi açın. Randevuyu erteleyip iptal edin ve kalan hakkın her adımda nasıl değiştiğini izleyin.",
+  "sections": [
+    {
+      "heading": "Altı seanslık bir paket kartı hazırlayın",
+      "paragraphs": [
+        "Kurgusal örneğimizde Derya altı seanslık bir bakım paketi alıyor. Merkez, müşteri işleme geldiğinde ve çalışan seansı tamamlandı olarak kaydettiğinde bir hak düşüyor. Zamanında iptal edilen seanslarda hak korunuyor. Kendi iptal koşullarınızı denemeden önce yazın.",
+        "Paket kartına müşteri adı, paket kodu, hizmet adı, başlangıç ve bitiş günü ile alınan seans sayısını ekleyin. Her randevuyu ilgili pakete bağlayın. Aynı müşterinin iki ayrı paketi varsa yalnızca adına bakarak seçim yapmak yanlış paketten hak düşürmenize yol açabilir."
+      ]
+    },
+    {
+      "heading": "Kaç seans için yeni tarih seçilebilir?",
+      "paragraphs": [
+        "Derya ilk iki seansını tamamladı. Gelecek ay için de iki randevu aldı. Karttaki bilgileri müşteriye şöyle aktarabilirsiniz. “Dört seans hakkınız kaldı. İkisi için tarih belirledik. İsterseniz diğer ikisinin tarihini de şimdi seçebiliriz.”"
+      ],
+      "items": [
+        "Toplam altı haktan tamamlanan iki seansı çıkarınca dört hak kalır.",
+        "Kalan dört hakkın ikisi takvimde yer tutar. Yeni randevuya açık iki hak vardır.",
+        "Planlı seanslardan biri zamanında iptal edilirse kalan hak yine dörttür. Artık üç seans için yeni tarih seçilebilir."
+      ]
+    },
+    {
+      "heading": "Erteleme işlemini takvimde deneyin",
+      "paragraphs": [
+        "Derya kalan randevusunu çarşambadan cumaya almak istiyor. Cuma günü aynı saatte çalışan uygun olsa bile bakım odası dolu olabilir. İkisini de kontrol edip yeni saati kesinleştirin. Ardından eski günü açın. Çarşamba saati boşalmış ve paket kartında tek randevu kalmış olmalı.",
+        "Derya cuma günü geldiğinde seansı tamamlayın. Kartta üç kullanılmış, üç kalan hak ve sıfır planlı seans görünmeli. Yanlışlıkla ikinci kez onay vermeyi deneyin. Aynı işlem için yeniden hak düşüyorsa kaydı nasıl düzelteceğinizi sorun."
+      ]
+    },
+    {
+      "heading": "Gün sonunda açık kayıtları inceleyin",
+      "paragraphs": [
+        "Kapanışta takvimde saati geçtiği hâlde hâlâ planlı görünen randevuları bulun. İşlemi yapan çalışanla görüşüp her kaydı tamamlandı, ertelendi veya iptal edildi olarak güncelleyin. Düzeltme gerekirse önceki değeri, değişiklik nedenini ve işlemi yapan kişiyi kaydedin.",
+        "Güzellik merkezi web sitesinde müşteri hizmeti seçip randevu talebini iletebilir. Paket bakiyesini müşteriye göstermek ve takvimi güncel tutmak için ayrıca bir yönetim programı kurmanız veya mevcut programınızı siteye bağlamanız gerekir.",
+        "Günlük kontrol için bir satır yeterli olabilir. “Paket kodu ___, randevu günü ___, işlem sonucu ___, önceki hak ___, yeni hak ___, kaydı kapatan ___.” Ertesi sabah müşteri aradığında bu satırdan son değişikliği bulmayı deneyin."
+      ]
+    }
+  ],
+  "checklist": [
+    "Her seansın hangi pakete ait olduğunu görebiliyor muyum?",
+    "Ertelemeden sonra eski saat başka birine açılıyor mu?",
+    "İptalde hak değişirse nedenini müşteriye açıklayabiliyor muyum?",
+    "Süresi dolan pakete yeni randevu eklerken ne oluyor?"
+  ],
+  "target": "guzellik",
+  "cta": "Güzellik merkezi web sitesini inceleyin"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Mobil uygulama fiyatları nasıl hesaplanır?",
+  "description": "Bir rezervasyon uygulaması için iki örnek teklifi karşılaştırın. Tasarım, geliştirme, test ve aylık bakımın ilk yıl bütçesine etkisini hesaplayın.",
+  "intro": "Mobil uygulama için aldığınız teklifleri karşılaştırırken önce ilk yılın toplam giderini bulun. Kurulum bedeline aylık işletme masraflarını ve kullanım arttıkça değişen giderleri ekleyin. Sonra iki ekibin aynı işi teslim edeceğinden emin olun. Birinin fiyatına yönetim paneli dahildir, diğeri stüdyonun mevcut takvimini kullanacağınızı varsaymış olabilir.",
+  "sections": [
+    {
+      "heading": "Teklif istemeden önce bir rezervasyonu tarif edin",
+      "paragraphs": [
+        "Örnek bir yüzme okulunda velinin ders saatini değiştirmek istediğini düşünün. Veli çocuğunun grubunu açar, uygun saati seçer ve değişikliği onaylar. Eğitmen eski listede bir kişi eksik, yeni listede bir kişi fazla görür. Yeni grup doluysa eski kayıt yerinde kalır.",
+        "Bu kısa tarif geliştiricinin yanıtlaması gereken üç soruyu açığa çıkarır. Gruplar hangi sistemden gelecek? Bir veli iki çocuğun programını yönetebilecek mi? Ders değişikliği için son saati okul müdürü mü belirleyecek? Her yanıt, ekibin kuracağı ve deneyeceği kuralları değiştirir."
+      ]
+    },
+    {
+      "heading": "İlk yıl için örnek maliyet hesabı",
+      "paragraphs": [
+        "Aşağıdaki rakamlar yalnızca hesabı göstermek için seçildi. Piyasa ortalaması veya Agens teklifi olarak kullanmayın. Örnekte her iş günü için 6.000 TL ve yayın sonrasında 12 aylık kullanım varsayalım."
+      ],
+      "items": [
+        "Tasarım ve çalışan ekran örneği için 4 gün × 6.000 TL = 24.000 TL.",
+        "Üye uygulaması ve takvim bağlantısı için 16 gün × 6.000 TL = 96.000 TL.",
+        "Yönetim paneli, cihaz testleri ve yayın için 10 gün × 6.000 TL = 60.000 TL.",
+        "Barındırma ve destek için 12 ay × 5.000 TL = 60.000 TL.",
+        "Bu kalemlerin toplamı 240.000 TL. Vergi, mağaza üyeliği ve kullanıma bağlı mesaj ücretleri bu örneğin dışında."
+      ]
+    },
+    {
+      "heading": "Daha düşük başlangıç fiyatı ne zaman pahalıya gelir?",
+      "paragraphs": [
+        "İkinci ekibin aynı kapsam için başlangıçta 144.000 TL, her ay da 9.000 TL istediğini varsayalım. İlk dokuz ayın sonunda her iki seçenekte de 225.000 TL harcarsınız. On ikinci ayda ikinci teklif 252.000 TL’ye çıkar. Aradaki farkı açıklayabilecek bir hizmet var mı diye bakın. Örneğin hafta sonu destek, cumartesi sabahı yüzlerce velinin ders seçtiği bir okul için önemli olabilir.",
+        "Teklifteki bakım satırını da açtırın. Hatalı düşülen ders hakkının düzeltilmesiyle velinin kardeşler arasında ders hakkı aktarabilmesi farklı işlerdir. Ekibin hangi talebi mevcut bedelle karşılayacağını önceden öğrenin."
+      ]
+    },
+    {
+      "heading": "Bu metni teklif talebinize ekleyin",
+      "paragraphs": [
+        "“İlk sürümde veliler mevcut rezervasyonlarını değiştirecek. Okul müdürü değişiklik süresini belirleyecek. Takvim bağlantısı, iOS ve Android testleri, yayın ve ilk yıl desteği için ayrı bedel paylaşır mısınız? Takvim bağlantısı kurulamazsa önerdiğiniz çözümü ve ek bedeli de belirtin.”",
+        "Uygulamayı kendi hesabınızla yayımlayacaksanız mağaza üyeliğini kimin açacağını ve yenileme giderini kimin izleyeceğini de yazın."
+      ]
+    }
+  ],
+  "checklist": [
+    "İki teklifte de aynı kullanıcılar ve cihazlar var mı?",
+    "Son kontenjan dolduğunda ne olacağı test planında yazıyor mu?",
+    "Destek saatleri, ek iş bedeli ve üçüncü taraf ücretleri ayrıldı mı?",
+    "Kaynak kodu ve mağaza hesaplarını teslim alacak kişi belli mi?"
+  ],
+  "target": "biriko",
+  "cta": "Mobil uygulama projemi planlayayım",
+  "sources": [{"label": "Apple Developer Program üyeliği ve dağıtım seçenekleri", "url": "https://developer.apple.com/programs/whats-included/"}]
+}

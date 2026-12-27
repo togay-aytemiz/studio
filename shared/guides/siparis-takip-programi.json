@@ -1,0 +1,48 @@
+{
+  "title": "Özel imalat için sipariş takip programı nasıl seçilir?",
+  "description": "Siparişin ilk ölçüsünden son teslimine kadar bir çerçeve atölyesini izleyin. Ölçü değişikliği, malzeme, kapora ve tekrar siparişi aynı örnekle sınayın.",
+  "intro": "Özel imalat yapan bir atölyede sipariş takip programını seçerken satıcıdan geçen ay bitirdiğiniz bir işi yeniden kaydetmesini isteyin. Sonra müşterinin ölçüyü değiştirdiğini söyleyin. Ustanın hangi ölçüye göre kesim yapacağı ve ilk ödemenin hangi siparişe ait olduğu ekrandan anlaşılmalı.",
+  "sections": [
+    {
+      "heading": "Kesime gidecek bilgiyi birlikte okuyun",
+      "paragraphs": [
+        "Kurgusal bir çerçeve atölyesine iki baskı geliyor. Müşteri birini masanın üstüne koyacak, diğerini duvara asacak. İki baskının boyu aynı, çerçevelerin arka parçaları farklı. Tezgâhtaki kişi ‘iki adet ceviz çerçeve’ yazarsa usta ikisini de aynı şekilde hazırlayabilir.",
+        "Bir siparişi örnek olarak aşağıdaki gibi tarif edin. Ölçü birimini, ölçünün alındığı yeri ve parçanın nasıl kullanılacağını açıkça yazın. Teslim günleri farklı olan işleri baştan ayırın.",
+        "Bu kaydı gören ustadan ne üreteceğini kendi kelimeleriyle anlatmasını isteyin. Masaya konacak parçanın ayağını sorması gerekiyorsa kabul sırasında bir bilgi atlanmış demektir."
+      ],
+      "items": [
+        "Ç17 — Dikey çerçeve, iç ölçü 30 × 40 cm, ceviz, masa ayağı.",
+        "Ç18 — Dikey çerçeve, iç ölçü 30 × 40 cm, ceviz, duvar askısı.",
+        "Baskıları müşteri getirecek. Camı ve arka parçaları atölye sağlayacak."
+      ]
+    },
+    {
+      "heading": "Müşteri ölçüyü değiştirdiğinde",
+      "paragraphs": [
+        "Ertesi sabah müşteri duvara asılacak baskıyı daha büyük bastırdığını söylüyor. Ç18’i açın. Yeni baskı elinize ulaşmadıysa kesimi bekletin. Baskı geldiğinde eni ve boyu tekrar ölçün, yeni iç ölçüyü ilgili alana yazın. Ustanın göreceği yerde geçerli tek ölçü kalmalı.",
+        "Eski ölçüyü saklamak istiyorsanız değişikliğin gününü ve nedenini geçmiş notuna ekleyin. Ç17’nin ölçüsüne dokunmayın. Atölyede basılı iş emri kullanılıyorsa eski çıktıyı da değiştirin. Ekranı güncellemek, testerenin yanındaki kâğıdı değiştirmez."
+      ]
+    },
+    {
+      "heading": "Kapora ve kısmi teslimi aynı örnekte deneyin",
+      "paragraphs": [
+        "Müşteri iki iş için birlikte 900 TL bırakmış olsun. Müşteriyle anlaşarak Ç17’ye 400 TL, Ç18’e 500 TL kaydedin. Örnek toplamları 1.200 TL ve 1.600 TL kabul edersek ilk teslimde 800 TL, ikinci teslimde 1.100 TL kalır.",
+        "Müşteri ilk çerçeveyi alıp 800 TL ödediğinde yalnız Ç17’yi kapatın. Ç18’in kalan tutarını tekrar kontrol edin. Sonraki siparişte aynı müşteri adını seçmenin eski ödemeyi yeni işe taşımadığından emin olun."
+      ]
+    },
+    {
+      "heading": "Hangi noktada üretim planlaması gerekir?",
+      "paragraphs": [
+        "Seyrinde’de iç ve dış ölçü ayrımını yapabilir, malzemeyi kimin sağlayacağını belirtebilir ve kaporayı kaydedebilirsiniz. Önceki işi tekrarlarken ölçüleri yeniden girersiniz. Bu adım, benzer görünen iki siparişte eski ölçüyle çalışmayı önlemeye yardımcı olur.",
+        "Gün içinde en sık sorduğunuz soru ‘Hangi siparişi bugün teslim edeceğim?’ ise bu kayıtla başlayın. ‘Elimdeki çıtadan kaç çerçeve çıkar, hangi makine ne zaman boşalır?’ sorularına da yanıt arıyorsanız stok ve kapasite hesabını ayrıca değerlendirin."
+      ]
+    }
+  ],
+  "checklist": [
+    "Usta doğru siparişte son ölçüyü bulabiliyor mu?",
+    "Müşteriden beklenen malzeme kesim öncesinde görülebiliyor mu?",
+    "İlk teslimden sonra ikinci işin kaporası ve kalan tutarı doğru mu?"
+  ],
+  "target": "uretim",
+  "cta": "Özel imalat için sipariş ekranlarını inceleyin"
+}

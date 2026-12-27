@@ -1,3 +1,4 @@
+import { categories } from '../shared/guideIndex.mjs';
 import { sectors } from '../shared/sectors.mjs';
 import { CONTACT_EMAIL } from '../shared/site.mjs';
 import React, { useState, useRef, useEffect } from 'react';
@@ -18,7 +19,10 @@ const Contact: React.FC = () => {
     const sector = sectors.find(item => item.id === id);
     const en = window.location.pathname.startsWith('/en/');
     const lumiso = id === 'fotograf' && query.get('product') === 'lumiso';
-    const message = lumiso ? (en ? 'I would like to learn about Lumiso CRM. ' : 'Lumiso CRM hakkında bilgi almak istiyorum. ')
+    const guide = query.get('guide');
+    const fromGuide = categories.find(group => guide && group.slugs.includes(guide));
+    const message = fromGuide ? fromGuide.name + ' rehberlerinden geldim. Projemi görüşmek istiyorum. '
+      : lumiso ? (en ? 'I would like to learn about Lumiso CRM. ' : 'Lumiso CRM hakkında bilgi almak istiyorum. ')
       : !sector ? '' : en
       ? 'I would like to discuss ' + sector.en.name + '. '
       : sector.tr.name + ' hakkında bilgi almak istiyorum. ';

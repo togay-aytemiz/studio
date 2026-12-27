@@ -19,6 +19,9 @@ import ServicePage from './pages/ServicePage';
 import { services } from './shared/services.mjs';
 import { getDemoSlugFromHost } from './demos/host';
 
+import { guidePaths } from './shared/guideIndex.mjs';
+
+const Guides = React.lazy(() => import('./pages/Guides'));
 const ValidatePage = React.lazy(() => import('./pages/ValidatePage'));
 const DemoRoute = React.lazy(() => import('./demos/DemoRoute'));
 const DemoRenderer = React.lazy(() => import('./demos/DemoRenderer'));
@@ -103,6 +106,7 @@ function App() {
             <>
               <Route path="/" element={<HomePage />} />
               <Route path="/en" element={<HomePage />} />
+              {guidePaths.map(path => <React.Fragment key={path}><Route path={path} element={<Guides />} /></React.Fragment>)}
               <Route path="/validate" element={<ValidatePage />} />
               <Route path="/en/validate" element={<ValidatePage />} />
               {sectors.flatMap(sector =>

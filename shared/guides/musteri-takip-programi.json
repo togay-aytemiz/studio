@@ -1,0 +1,46 @@
+{
+  "title": "Telefon tamirinde müşteri takip programı nasıl seçilir?",
+  "description": "Telefon tamircileri için müşteri takip programını iki cihazla deneyin. Cihaz kabulü, fiyat onayı, takip bağlantısı ve aksesuar teslimini kontrol edin.",
+  "intro": "Telefon tamirinde müşteri takip programını değerlendirirken aynı kişinin ikinci kez dükkâna geldiği anı deneyin. Eski tamiri bulabilmeli, yeni cihazı ayrı bir fişe kaydedebilmeli ve müşteriye yalnız o işin durumunu gösterebilmelisiniz. Bu üç adımı tezgâhta kendi telefonunuzdan sınayın.",
+  "sections": [
+    {
+      "heading": "Müşteriyle cihazı ayrı düşünün",
+      "paragraphs": [
+        "Kurgusal örneğimizde Ece Hanım geçen ay siyah telefonunun bataryasını değiştirmiş. Bugün aynı modelin mavi olanını ekran değişimi için getiriyor. Yanında bir kablo da var. Ece Hanım’ın adını aradığınızda eski işin kapanış bilgisi görünmeli. Yeni ekran ücretini eski kayda yazmak, iki cihazın ödeme geçmişini birbirine karıştırır.",
+        "Önce müşteriyi bulun, sonra yeni bir tamir kaydı açın. İki farklı kişiye ait aynı model cihazları ayırabilmek için fiş numarasını hem poşete hem cihazın yanında kalan aksesuar etiketine yazın."
+      ],
+      "items": [
+        "0041 — Siyah telefon, batarya değişimi, teslim edildi.",
+        "0042 — Mavi telefon, ekran değişimi, bir kablo, raf A3."
+      ]
+    },
+    {
+      "heading": "Telefon tezgâhta kalırken bağlantıyı nasıl vereceksiniz?",
+      "paragraphs": [
+        "Müşteri tek telefonunu bırakıyorsa tamir durumunu o telefona göndermek işine yaramayabilir. Kabul sırasında fiş numarasını kâğıda yazıp verin. Yanında kullanabildiği başka bir cihaz varsa QR kodunu oradan okutmasını önerin. Bağlantı kullanamayacaksa haberleşmek için bir yöntem belirleyin.",
+        "Seyrinde’nin müşteri fişini kendi deneme cihazınızdan açın. Ece Hanım’a ait örnek bağlantıda yalnızca 0042 numaralı işi gördüğünüzü kontrol edin. Müşteri cihazı alırken bağlantısını bulamasa bile siz fiş numarasıyla doğru kayda ulaşabilmelisiniz."
+      ]
+    },
+    {
+      "heading": "Tespit, onay ve ödemeyi sırayla deneyin",
+      "paragraphs": [
+        "Seyrinde’de Diğer seçeneğiyle arıza tespiti açabilir, cihaz modelini ve teslim aldığınız sırada görünen çizikleri kaydedebilirsiniz. Tespit tamamlanana kadar toplam fiyatı boş bırakın. Ekran bedelini müşteriyle netleştirdiğinizde tutarı ve değişim onayını kaydedin.",
+        "Örneğin tamir için 3.000 TL üzerinde anlaşmış ve 1.000 TL almış olun. Açık işte kalan tutar 2.000 TL olmalı. Eski batarya kaydının tutarını da tekrar kontrol edin. Teslimde ekranı müşterinizle birlikte deneyin, kabloyu geri verin ve son ödemeyi doğru fişe işleyin."
+      ]
+    },
+    {
+      "heading": "Hangi ihtiyaç ayrı bir sistem gerektirir?",
+      "paragraphs": [
+        "Bir haftada müşterilerden gelen soruları not edin. Çoğu ‘Cihazım hazır mı?’ veya ‘Ne kadar ödeyeceğim?’ ise dijital servis fişini deneyin. Ekip daha çok ‘Hangi tedarikçiden aldığımız ekranlar geri geldi?’ diye soruyorsa teknik servis programı seçerken parça ve tedarikçi geçmişini de arayın.",
+        "Birden fazla şubeniz varsa cihazı bir noktada teslim alıp diğerinde onarmayı deneyin. Kimin teslim aldığı, cihazın hangi şubede bulunduğu ve ödemeyi hangi kasanın aldığı ayrı gereksinimlerdir. Tek şubeli denemeden bu sonuçları çıkaramazsınız."
+      ]
+    }
+  ],
+  "checklist": [
+    "Aynı müşterinin eski ve yeni cihazını ayrı kayıtlarda bulun.",
+    "Tamirdeki telefon olmadan fiş numarasıyla bilgi alın.",
+    "Ödemeyi kapatırken doğru cihazı ve kabloyu teslim edin."
+  ],
+  "target": "telefon",
+  "cta": "Telefon tamiri için müşteri fişini ve iş listesini inceleyin"
+}

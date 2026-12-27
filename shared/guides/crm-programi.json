@@ -1,0 +1,50 @@
+{
+  "title": "CRM programı seçerken müşteri takibini nasıl denersiniz?",
+  "description": "İlk telefon görüşmesinden teslimata kadar bir müşteriyi takip edin. Fotoğraf stüdyosu örneğiyle CRM denemesi yapın ve Excel aktarımını kontrol edin.",
+  "intro": "CRM programı, ekibin bir müşteriyle yaptığı görüşmeleri ve açık satış fırsatlarını birlikte izlemesini sağlar. Seçim yaparken ilk denemeniz basit olsun. Dün teklif verdiğiniz kişiyi bugün başka bir çalışan arayacak. Bu çalışan size sormadan teklifin son hâlini, müşterinin beklediği yanıtı ve geri dönüş saatini bulabiliyor mu?",
+  "sections": [
+    {
+      "heading": "Bir müşteri, iki çekim, iki ayrı karar",
+      "paragraphs": [
+        "Bir fotoğraf stüdyosuna aynı kişi önce nişan, ardından düğün çekimi için yazmış olsun. Nişan çekimi kesinleşmiş ve kapora alınmış. Düğün içinse mekân belli olmadığı için fiyat henüz onaylanmamış. Kişinin kartına tek bir “satış tamamlandı” etiketi koymak ikinci talebin unutulmasına yol açabilir.",
+        "Denediğiniz CRM’de bir müşteri oluşturun. Aynı kişiye bağlı iki ayrı iş açın. Nişan çekimini takvime ekleyip düğün teklifine geri dönüş tarihi verin. Yarın aranacak kişileri listelediğinizde düğün teklifi görünmeli, kesinleşen nişan çekimi satış ekibinin önüne tekrar düşmemeli. Ardından düğün talebini kapatıp kaybetme nedeni olarak tarih uyuşmazlığını seçin. Nişan çekiminin takvimden kaybolmadığını kontrol edin."
+      ]
+    },
+    {
+      "heading": "İlk görüşmede hangi bilgileri yazmalı?",
+      "paragraphs": [
+        "Müşteriyi tekrar arayacak kişinin ihtiyaç duyduğu bilgilerle başlayın. Her satıra uzun bir görüşme özeti yazmak yerine sonraki adımı özellikle belirtin. Örnek bir düğün çekimi kaydı şöyle tutulabilir."
+      ],
+      "items": [
+        "Talep sahibi ve kaynak — Deniz, web sitesindeki teklif formu.",
+        "İstenen hizmet — Haziran ayında dış çekim ve albüm.",
+        "Teklif durumu — İki paket gönderildi, mekân yanıtı bekleniyor.",
+        "Sorumlu ve tarih — Ece, perşembe saat 14.00’te arayacak.",
+        "Sonraki adım — Mekân şehir dışındaysa yol bedelini hesaplayıp güncel teklifi iletecek."
+      ]
+    },
+    {
+      "heading": "Satış sonrası iş kimde kalıyor?",
+      "paragraphs": [
+        "Fotoğrafçı çekimden döndüğünde satış görüşmeleri bitmiş olabilir. Müşterinin baskıya girecek kareleri seçmesi ve albümün teslim edilmesi hâlâ takip ister. Bu aşamada stüdyo çalışanı, seçilen fotoğrafları bulmak için müşteriden aynı mesajı tekrar göndermesini istememeli.",
+        "Agens’in fotoğraf stüdyoları için geliştirdiği Lumiso CRM’de ekip çekim tarihini ve kaporayı aynı müşteri kaydından izler. Müşteri galeride seçim yapar, stüdyo teslim edilecek kareleri görür. Siz yalnızca satış görüşmelerini takip edecekseniz bu ayrıntıda bir galeri işlevine ihtiyaç duymayabilirsiniz."
+      ]
+    },
+    {
+      "heading": "Excel’den geçerken önce küçük bir örnek taşıyın",
+      "paragraphs": [
+        "Aynı kişinin iki farklı işi, benzer adlarla kaydedilmiş iki ayrı kişi ve kapanmış bir teklif içeren küçük bir deneme dosyası hazırlayın. Telefon numarası ortak olan aile üyelerinin yanlışlıkla tek kişi altında birleştirilmediğini kontrol edin.",
+        "Aktarım öncesi ve sonrasında müşteri sayısını, açık teklif sayısını ve kapora toplamını ayrı ayrı karşılaştırın. Rakamlar eşleşse bile örnek bir müşterinin kartını açıp her ödemenin doğru çekime bağlandığını kontrol edin."
+      ]
+    }
+  ],
+  "checklist": [
+    "Aynı müşterinin birden fazla işini ayrı takip edebiliyor musunuz?",
+    "İzinli çalışanın açık görüşmelerini başka birine devredebiliyor musunuz?",
+    "Geri dönüş tarihi geçmiş teklifleri tek listede görebiliyor musunuz?",
+    "Örnek dosyayı dışarı alıp aynı kayıtları okuyabiliyor musunuz?"
+  ],
+  "target": "lumiso-crm",
+  "cta": "Lumiso örneğini ve müşteri portalını inceleyeyim",
+  "sources": [{"label": "Salesforce, müşteri ilişkileri yönetiminin kapsamı", "url": "https://www.salesforce.com/crm/what-is-crm/"}]
+}

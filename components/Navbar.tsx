@@ -17,6 +17,7 @@ const Navbar: React.FC = () => {
   const navigate = useNavigate();
   const isAIEnabled = isOpenAIConfigured();
   const isEnglishRoute = location.pathname.startsWith('/en');
+  const links = isEnglishRoute ? NAV_LINKS : [...NAV_LINKS, { label: 'Guides', href: '/rehberler/' }];
   const basePath = isEnglishRoute ? '/en' : '';
   const homePath = `${basePath}/`;
 
@@ -116,12 +117,12 @@ const Navbar: React.FC = () => {
         </a>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center gap-8">
-          {NAV_LINKS.map((link) => (
+        <div className="hidden lg:flex items-center gap-8">
+          {links.map((link) => (
             <a
               key={link.label}
               href={link.href.startsWith('#') ? homePath + link.href : basePath + link.href}
-              onClick={(e) => handleNavClick(e, link.href)}
+              onClick={link.label === "Guides" ? undefined : (e) => handleNavClick(e, link.href)}
               className="text-sm font-medium text-slate-300 hover:text-white transition-colors"
             >
               {t(`nav.${link.label.toLowerCase()}`)}
@@ -130,7 +131,7 @@ const Navbar: React.FC = () => {
         </div>
 
         {/* Desktop CTA */}
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden lg:flex items-center gap-4">
           {isAIEnabled && (
             <Link
               to={`${basePath}/validate/`}
@@ -147,7 +148,7 @@ const Navbar: React.FC = () => {
 
         {/* Mobile Menu Toggle Button */}
         <button
-          className="md:hidden text-white p-1.5 z-50 relative focus:outline-none"
+          className="lg:hidden text-white p-1.5 z-50 relative focus:outline-none"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={mobileMenuOpen}
@@ -166,19 +167,19 @@ const Navbar: React.FC = () => {
             exit="closed"
             variants={menuVariants}
             id="mobile-menu"
-            className="fixed inset-0 h-[100dvh] bg-slate-950 z-40 flex flex-col justify-center px-8 md:hidden overflow-hidden"
+            className="fixed inset-0 h-[100dvh] bg-slate-950 z-40 flex flex-col justify-start pt-20 pb-8 px-8 lg:hidden overflow-y-auto"
           >
             {/* Background decoration */}
             <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-indigo-600/20 rounded-full blur-[100px] pointer-events-none"></div>
 
-            <div className="flex flex-col gap-8 relative z-10">
-              {NAV_LINKS.map((link) => (
+            <div className="flex flex-col gap-6 relative z-10 my-auto">
+              {links.map((link) => (
                 <motion.a
                   key={link.label}
                   href={link.href.startsWith('#') ? homePath + link.href : basePath + link.href}
                   variants={linkVariants}
-                  className="text-4xl font-bold text-white hover:text-indigo-400 transition-colors flex items-center gap-4 group"
-                  onClick={(e) => handleNavClick(e, link.href)}
+                  className="text-3xl sm:text-4xl font-bold text-white hover:text-indigo-400 transition-colors flex items-center gap-4 group"
+                  onClick={link.label === "Guides" ? undefined : (e) => handleNavClick(e, link.href)}
                 >
                   {t(`nav.${link.label.toLowerCase()}`)}
                   <ArrowRight className="opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 text-indigo-500" size={32} />

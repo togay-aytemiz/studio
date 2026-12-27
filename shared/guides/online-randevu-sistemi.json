@@ -1,0 +1,46 @@
+{
+  "title": "Online randevu sistemi mi, WhatsApp mı?",
+  "description": "Pilates stüdyosu örneğinde deneme dersi taleplerini ve kesin rezervasyonları ayırın. Son boş yer için iki kişi başvurduğunda ne olacağını sınayın.",
+  "intro": "Ders seçmeden önce katılımcıyla konuşmanız gerekiyorsa WhatsApp üzerinden talep almak işinizi görebilir. Üyeleriniz doğru grubu biliyor ve mesai dışında da yer ayırmak istiyorsa boş kontenjanı anında güncelleyen bir online randevu sistemi düşünün. Aynı stüdyoda iki yöntemi farklı dersler için kullanabilirsiniz.",
+  "sections": [
+    {
+      "heading": "Deneme dersinde önce doğru grubu bulun",
+      "paragraphs": [
+        "Kurgusal bir pilates stüdyosunda salı akşamı iki reformer grubu var. Saat 18.00 dersi yeni başlayanlara açık. Saat 19.00 grubuna mevcut üyeler katılıyor. İlk kez gelecek biri işten çıktığında ancak ikinci derse yetişebiliyor. Sadece boş saate bakarak seçim yaparsa kendisine uygun olmayan gruba yazılabilir.",
+        "Web sitenizde her dersin yanına seviyesini ve yeni katılımcı kabul edip etmediğini yazın. Deneme dersi isteyenlere mesajlarını hazırlarken şu örneği sunabilirsiniz.",
+        "“Merhaba, ilk kez reformer dersine katılacağım. Salı ve perşembe günleri 19.00’dan sonra gelebilirim. Bu saatlerde başlangıç grubunuz var mı?”"
+      ]
+    },
+    {
+      "heading": "Düzenli üyelere son boş yeri nasıl verirsiniz?",
+      "paragraphs": [
+        "Dört aletin bulunduğu bir ders için üç üye kayıtlı olsun. İki kişi aynı anda dördüncü yeri istiyor. WhatsApp kullanıyorsanız bir kişi listeyi kontrol edip onayı versin. Takvime son üyeyi ekledikten sonra diğer kişiye bekleme sırasını teklif etsin.",
+        "Bir rezervasyon programı deniyorsanız aynı dersi iki telefonda açın. Son yeri bir telefondan alın. Diğer telefondan eski ekranı yenilemeden işlemi tamamlamayı deneyin. İkinci kişiye de onay gelirse sorunu çözmeden dersi otomatik kayda açmayın.",
+        "Telefonla kayıt alan çalışanınız da aynı listeyi kullanmalı. Bir üye arayıp arkadaşına da yer istediğinde takvimde kaç kişilik boşluk kaldığını kontrol edin. Tek boş yer varsa iki kişiye birden onay vermeden önce hangi derse birlikte gelebileceklerini sorun."
+      ]
+    },
+    {
+      "heading": "İptal gelince bekleyen üyeye ne yazılır?",
+      "paragraphs": [
+        "Önce iptali katılımcı listesine işleyin. Bekleme sırasındaki ilk üyeye cevap vermesi için ne kadar süre tanıyacağınızı belirleyin. Bu sırada aynı yeri başka birine sunmayın.",
+        "“Bu akşam 19.00 dersinde bir yer açıldı. Saat 16.00’ya kadar katılacağınızı yazarsanız kaydınızı tamamlayabiliriz. Bu saatten sonra sıradaki üyeye soracağız.”",
+        "Üye kabul ederse adını ders listesine aktarın ve onay mesajına günü, saati ve eğitmenin adını ekleyin. Ardından aynı kişinin bekleme listesinde kalmadığını kontrol edin."
+      ]
+    },
+    {
+      "heading": "Sitenizde hangi adımı göstereceksiniz?",
+      "paragraphs": [
+        "Pilates sitesi örneğindeki deneme dersi formu mesajın önizlemesini gösterir. Canlı sitede talebin ekibinize nasıl ulaşacağını ayrıca belirlersiniz. Üyenin doğrudan yer ayırabilmesi için mevcut rezervasyon sayfanıza bağlantı verebilir veya kontenjanı yöneten bir sistemi ayrıca kurabilirsiniz.",
+        "Kararsızsanız bir hafta boyunca her mesajın yanına “ders seçimi”, “yer ayırma” veya “iptal” yazın. En çok zaman alan işi seçip program denemesine oradan başlayın."
+      ]
+    }
+  ],
+  "checklist": [
+    "Yeni katılımcı hangi grubun uygun olduğunu anlayabiliyor mu?",
+    "Talep alındığında ve yer kesinleştiğinde farklı mesajlar gidiyor mu?",
+    "Telefonla alınan kayıt aynı kontenjandan düşüyor mu?",
+    "Bekleyen kişi cevap vermezse sırayı kim ilerletiyor?"
+  ],
+  "target": "pilates",
+  "cta": "Pilates stüdyosu web sitesini inceleyin"
+}

@@ -1,5 +1,6 @@
 import { SITE_URL } from '../shared/site.mjs';
 import { marketingPages } from '../shared/routes.mjs';
+import { guidePaths } from '../shared/guideIndex.mjs';
 import http from 'http';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -11,7 +12,7 @@ const distDir = path.resolve(__dirname, '..', 'dist');
 
 const routes = marketingPages.flatMap(({ tr, en }) =>
   [tr, en].map(({ path }) => ({ path, canonical: SITE_URL + path }))
-);
+).concat(guidePaths.map(path => ({ path, canonical: SITE_URL + path })));
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

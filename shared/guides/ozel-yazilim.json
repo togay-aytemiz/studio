@@ -1,0 +1,48 @@
+{
+  "title": "Özel yazılım mı, hazır program mı? Üç siparişle karar verin",
+  "description": "Bir bayi siparişini, kısmi teslimatı ve fiyat istisnasını hazır programda deneyin. Özel yazılım teklifini iki yıllık toplam maliyetle karşılaştırın.",
+  "intro": "Hazır programda en sık yaptığınız işlemi ve sizi en çok uğraştıran iki istisnayı deneyin. Ekip bu üç işi ikinci bir tablo açmadan tamamlıyorsa hazır çözümle başlayabilirsiniz. Her sipariş için aynı elle düzeltmeyi yapıyorsanız o adımı ayrıca fiyatlandırın. Bazen mevcut programa küçük bir bayi portalı eklemek yeterlidir.",
+  "sections": [
+    {
+      "heading": "Satış demosuna kendi siparişinizi götürün",
+      "paragraphs": [
+        "Bir aydınlatma üreticisinin farklı şehirlerde bayileri olduğunu düşünün. Bayi ürün kodunu seçiyor, satış ekibi fiyatı doğruluyor ve depo sevk tarihini giriyor. Programın tanıtımında bu işlemi izlemek kolaydır. Asıl soru, müşterinin ertesi sabah siparişin yarısını değiştirmesiyle ortaya çıkar.",
+        "Denemede gerçek müşteri adı ve fiyatlar yerine örnek kayıtlar kullanın. Satış temsilcisi ile depodaki ekip arkadaşınız ayrı hesaplarla oturum açsın. Yazılımı anlatan kişi fareyi bıraksın ve aşağıdaki işleri ekibiniz yapsın."
+      ],
+      "items": [
+        "Standart sipariş girin. Bayi yalnızca kendisine tanımlı fiyatı görsün. Depo kaç kutu hazırlayacağını bulsun.",
+        "Kısmi sevkiyat yapın. On kutunun altısı bugün çıkınca kalan dört kutunun tarihi hem bayi hem depo ekranında görünsün.",
+        "İndirim isteyin. Yetki sınırını aşan indirim müdüre gitsin. Müdür reddederse satış ekibi hangi fiyatın geçerli kaldığını görebilsin."
+      ]
+    },
+    {
+      "heading": "Elle yapılan işin iki yıllık karşılığını bulun",
+      "paragraphs": [
+        "Diyelim ki her gün sekiz siparişin kalan adetlerini ayrı bir dosyaya geçirmek gerekiyor. Her aktarım üç dakika sürüyorsa günde 24 dakika harcarsınız. Ayda 20 iş günü varsayımıyla bu ayda sekiz, iki yılda 192 saat eder.",
+        "Kendi ekibinizin saat başına maliyetini 192 ile çarpın. Elde ettiğiniz rakam, bu örnekte elle aktarım için ayrılan zamanın karşılığıdır. Süre kısalınca maaş gideri kendiliğinden azalmaz. Kazanılan zamanla hangi işlerin yapılabileceğini de düşünün."
+      ]
+    },
+    {
+      "heading": "Üç ayrı teklif isteyin",
+      "paragraphs": [
+        "İlk teklifte hazır programın kurulumu, kullanıcı ücretleri, eğitim ve verilerin taşınması yer alsın. İkincisinde aynı programa yalnızca eksik kalan sevkiyat ekranını ekletin. Üçüncüsünde sipariş sürecinin tamamı için özel yazılım isteyin. Her ekibe aynı sipariş örneklerini verin. Teklifte yer almayan işlemleri sonradan fark etmemek için ekiplerden örneklerin hangilerini çalışır hâlde teslim edeceklerini yazmalarını isteyin.",
+        "Her seçeneğin başlangıç bedeline 24 aylık kullanım ve destek giderlerini ekleyin. Kullanıcı sayısı artarsa hesabı tekrar yapın. Hazır programa bağlanmak için daha pahalı bir üyelik gerekiyorsa bunu da ikinci seçeneğe yazın."
+      ]
+    },
+    {
+      "heading": "Geçiş için bir sınır koyun",
+      "paragraphs": [
+        "Önce tek bayide bir sevkiyat dönemini tamamlayın. Eski ve yeni kayıtlardaki açık miktarlar uyuşmadan diğer bayileri aktarmayın. Fark varsa bir siparişin geçmişini iki sistemde karşılaştırıp ayrışmanın başladığı adımı bulun. Böylece tüm ekibin günlük işini durdurmadan düzeltme yapabilirsiniz."
+      ]
+    }
+  ],
+  "checklist": [
+    "Her istisnayı satış ve depo tarafında ayrı ayrı denediniz mi?",
+    "Mevcut programın dışarıdan veri alışverişine izin verdiğini doğruladınız mı?",
+    "İki yıl boyunca destek ve güncelleme kimin sorumluluğunda?",
+    "Programdan ayrılırsanız açık siparişlerin geçmişini hangi biçimde alabilirsiniz?"
+  ],
+  "target": "lumiso-crm",
+  "cta": "Özel web yazılımı seçeneklerini inceleyeyim",
+  "sources": [{"label": "Birleşik Krallık Government Digital Service, yazılım geliştirme ve satın alma seçenekleri", "url": "https://technology.blog.gov.uk/2021/02/03/to-build-or-to-buy-thats-the-technology-question/"}]
+}

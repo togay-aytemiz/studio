@@ -1,0 +1,53 @@
+{
+  "title": "Oto servis programı seçerken bir araçla beş deneme",
+  "description": "Araç kabulünden teslimata kadar örnek bir bakım kaydı açın. Ek iş onayını, geciken parçayı ve son ödemeyi servis programında nasıl sınayacağınızı görün.",
+  "intro": "Oto servis programı demosuna giderken son hafta teslim ettiğiniz, bakım sırasında ek iş çıkan bir aracı düşünün. Bu işi müşteri bilgilerini kullanmadan baştan sona canlandırın. Danışman değiştiğinde yeni kişinin müşteriye doğru fiyatı ve teslim gününü söyleyebilmesi iyi bir seçim ölçütüdür.",
+  "sections": [
+    {
+      "heading": "1. Araç kabulünde müşterinin talebini koruyun",
+      "paragraphs": [
+        "Bu kurgusal örnekte araç sahibi periyodik bakım istiyor. Sileceklerin iz bıraktığını da söylüyor. Danışman ilk kayda ‘Periyodik bakım yapılacak, silecekler kontrol edilecek’ yazıyor. Böylece teknisyen silecekleri incelemesi gerektiğini biliyor. Değişim kararı henüz verilmedi.",
+        "Kabul sırasında araç sahibiyle birlikte gördüğünüz mevcut izleri ayrı bir alana kaydedin. Fişi kapatıp başka bir çalışanın önüne koyun. Ona “Müşteri hangi işlemi yaptırmayı kabul etti?” diye sorun."
+      ]
+    },
+    {
+      "heading": "2. Ek işi ve fiyat farkını gösterin",
+      "paragraphs": [
+        "Bakım için konuşulan örnek tutar 3.800 TL olsun. Silecek değişimi için 700 TL daha gerekiyor. Araç sahibine toplamın 4.500 TL olacağını ve teslim saatinin değişip değişmeyeceğini bildirin. Yanıt gelene kadar ek işi onay bekleyen bir talep olarak tutun.",
+        "Müşteri kabul ettiğinde yanıtı hangi gün, hangi kanaldan aldığınızı yazın. Aşağıdaki kısa kayıt, öğleden sonra danışma masasını devralan kişiye yeterli bilgi verir."
+      ],
+      "items": [
+        "İlk talep — Periyodik bakım, 3.800 TL.",
+        "Ek işlem — Ön silecek takımı değişimi, 700 TL.",
+        "Müşteri yanıtı — Salı sabahı telefonla kabul etti. Toplam 4.500 TL."
+      ]
+    },
+    {
+      "heading": "3. Parça ertesi güne kaldığında",
+      "paragraphs": [
+        "Tedarikçi parçayı yarın getirebileceğini bildiriyor. Müşteri aracı bugün almak istiyorsa bakım ve silecek değişimi için ayrı teslimler planlayın. Müşteri beklemeyi tercih ederse yeni günü kaydedip işi açık bırakın. Özel nota beklenen parçayı yazın.",
+        "Şimdi yarının listesini açın. Aracın neden serviste kaldığını ve kimi aramanız gerektiğini ilk danışmana sormadan bulabiliyor musunuz?"
+      ]
+    },
+    {
+      "heading": "4. Teslim öncesi kalan tutarı hesaplayın",
+      "paragraphs": [
+        "Araç sahibi 1.500 TL ön ödeme yaptıysa iki işlem tamamlandığında 3.000 TL kalır. Müşterinin bağlantıdan açacağı fişe bakın. Kabuldeki notlarla müşteriye ilettiğiniz bilgileri karşılaştırın. Ardından son ödemeyi kaydedin ve araç teslimini tamamlayın."
+      ]
+    },
+    {
+      "heading": "5. Servis fişinin sınırını bulun",
+      "paragraphs": [
+        "Seyrinde’de Diğer seçeneğiyle bakım işi açabilir, ek işlemi ve ödemeyi takip edebilirsiniz. Araç sahibi hesap açmadan paylaştığınız bağlantıya bakabilir. Müşteriye teslim bilgisini iletme adımını da denemeye dahil edin.",
+        "Silecek takımını teslim ettiğinizde depodaki sayının otomatik azalması gerekiyorsa bunu ayrıca sınayın. Seyrinde servis fişi stoktan parça düşmez. Parça siparişi, lift takvimi ve teknisyenlere iş dağıtımı da işinizin merkezindeyse bu ihtiyaçları teklif almadan önce ayrı ayrı yazın."
+      ]
+    }
+  ],
+  "checklist": [
+    "Müşteri ek işlemi reddederse ilk bakım tutarını koruyun.",
+    "Parça gecikince aracı yeni teslim gününde bulun.",
+    "Danışman değiştiğinde kalan ödemeyi kayıttan doğrulayın."
+  ],
+  "target": "oto",
+  "cta": "Oto servisinin iş listesini ve araç sahibinin fişini görün"
+}

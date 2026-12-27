@@ -1,0 +1,47 @@
+{
+  "title": "Mobil uygulama geliştirme için web, PWA veya native uygulama mı?",
+  "description": "Mobil site, kurulabilir web uygulaması ve iOS veya Android uygulaması arasında seçim yapın. İlk sürümü saha ekibinin bir iş günü üzerinden sınayın.",
+  "intro": "Müşteriniz bir bağlantıdan tek seferlik işlem yapacaksa mobil siteyle başlayın. Aynı kişiler gün içinde tekrar tekrar kayıt açıyorsa telefona kurulabilen bir web uygulamasını deneyin. İşin tamamlanması belirli bir cihaz özelliğine bağlıysa o özelliği gerçek telefonda sınadıktan sonra platforma özel uygulama için karar verin.",
+  "sections": [
+    {
+      "heading": "Aynı hizmet, iki farklı kullanım biçimi",
+      "paragraphs": [
+        "Bir bakım firmasının evlere ekip gönderdiğini düşünün. Müşteri, teknisyenin geleceği saati seçmek için mesajdaki bağlantıya dokunuyor. Belki altı ay boyunca bir daha randevu almayacak. Bu kişiden uygulama yüklemesini istemek, basit bir saat seçimine fazladan adım ekler.",
+        "Teknisyen ise her sabah aynı listeyi açıyor. Apartman bodrumunda bağlantı kesilse de yapılan işlemi yazabilmek istiyor. Bu iki kullanıcı için ortak bir kayıt sistemi kurup müşteriye web sayfası, teknisyene farklı bir ekran sunabilirsiniz. İkisini de aynı uygulamayı yüklemeye zorlamanız gerekmez. Bir teknisyen gün içinde sekiz adres geziyorsa her adreste müşteri numarasını yeniden yazmak zorunda kalması can sıkıcıdır. Günlük iş listesinden tek dokunuşla sıradaki adrese geçebilmesi ise ilk denemeye alınacak kadar önemli olabilir."
+      ]
+    },
+    {
+      "heading": "Üç seçeneği sahada karşılaştırın",
+      "paragraphs": [
+        "PWA, uygun tarayıcılarda cihaza kurulabilen bir web uygulamasıdır. Çevrimdışı hangi bilgilerin okunacağını ve yeni kayıtların nasıl saklanacağını geliştirici ayrıca tasarlar. Ana ekrana bir simge eklenmiş olması bu davranışları garanti etmez."
+      ],
+      "items": [
+        "Mobil sitede müşteriye bağlantıyı açtırın. Yardım almadan randevuyu değiştirebiliyor ve yeni saati görebiliyor mu?",
+        "PWA denemesinde teknisyen iş emrini açtıktan sonra telefonu uçak moduna alsın. Notunu yazıp ekranı kapatsın. Tekrar açtığında notu bulabilmeli.",
+        "Platforma özel bir uygulama düşünüyorsanız kararınızı belirleyen cihazı yanınıza alın. Örneğin teknisyenin kullandığı Bluetooth ölçüm cihazından sonucu almayı hedef telefonlarda deneyin."
+      ]
+    },
+    {
+      "heading": "İlk sürümün bittiğini nasıl anlarsınız?",
+      "paragraphs": [
+        "Örnek iş emrinde teknisyen adrese gider, ölçümü girer ve işi tamamlar. Ofis, sonucu kendi ekranında görür. Bağlantı kesilirse teknisyen kaydın yalnızca cihazda beklediğini anlayabilir. Bağlantı döndüğünde ofise tek bir kayıt ulaşır.",
+        "Bir de telefonu çevrimdışıyken ofisin aynı işi başka bir çalışana verdiğini varsayın. İlk teknisyenin notu kime gösterilecek? Ekip lideri iki kaydı karşılaştıracak mı? İlk denemede bu çakışmayı canlandırın. Sonradan eklenecek performans grafiği için bekleyebilirsiniz. Sahadaki bir notun kaybolması ise günlük işi doğrudan etkiler."
+      ]
+    },
+    {
+      "heading": "İlk denemeye kimler katılsın?",
+      "paragraphs": [
+        "Farklı marka telefonlar kullanan iki teknisyenle başlayın. Bir de gelen kaydı kontrol eden ofis çalışanını çağırın. Kimlerin hangi adımda telefonla yardım istediğini, hangi kaydın iki kere girildiğini ve hangi bilginin hâlâ kâğıda yazıldığını not alın. Bir sonraki sürümün önceliklerini bu gözlemlerle belirleyin."
+      ]
+    }
+  ],
+  "checklist": [
+    "Müşteri ve çalışan için ayrı ayrı en sık yapılan işlemi yazın.",
+    "İnternet olmadan çalışması gereken adımları işaretleyin.",
+    "İlk denemede kullanacağınız telefon ve aksesuarları belirleyin.",
+    "Başarılı bir işlemin ofis ekranında nasıl görüneceğini tarif edin."
+  ],
+  "target": "biriko",
+  "cta": "İlk mobil sürümün kapsamını belirleyeyim",
+  "sources": [{"label": "MDN, kurulabilir web uygulamaları ve çevrimdışı çalışma", "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps"}]
+}

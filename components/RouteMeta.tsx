@@ -95,6 +95,48 @@ const siteData = [
   }
 ];
 
+function setHead(meta: MetaConfig, canonical: string, type: 'article' | 'website') {
+    upsertMetaTag('property', 'og:type', type);
+    document.title = meta.title;
+    upsertMetaTag('name', 'description', meta.description);
+    upsertMetaTag('property', 'og:title', meta.ogTitle);
+    upsertMetaTag('property', 'og:description', meta.ogDescription);
+    upsertMetaTag('property', 'og:locale', meta.ogLocale);
+    upsertMetaTag('property', 'og:url', canonical);
+    upsertMetaTag('property', 'og:image', meta.ogImage);
+    upsertMetaTag('property', 'og:image:type', meta.ogImage.endsWith('.jpg') ? 'image/jpeg' : 'image/webp');
+    upsertMetaTag('name', 'twitter:title', meta.ogTitle);
+    upsertMetaTag('name', 'twitter:description', meta.ogDescription);
+    upsertMetaTag('name', 'twitter:image', meta.ogImage);
+    upsertLinkTag('canonical', canonical);
+}
+
+function setSchema(graph: object[]) {
+    const schema = document.createElement('script');
+    schema.id = 'agens-schema';
+    schema.type = 'application/ld+json';
+    schema.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+    document.head.appendChild(schema);
+}
+
+export function setGuideHead(path: string, title: string, description: string, category?: string) {
+  document.head.querySelectorAll('link[rel="alternate"][hreflang], #agens-schema, link[rel="preload"][href^="/herobg"]').forEach(tag => tag.remove());
+  const canonical = SITE_URL + path;
+  const meta = { ...META_BY_LANG.tr.home, title: title + ' | Agens', description, ogTitle: title, ogDescription: description };
+  setHead(meta, canonical, category ? 'article' : 'website');
+  const graph: object[] = [...siteData];
+  if (category) {
+    graph.push({
+      '@type': 'Article', headline: title, description, url: canonical, mainEntityOfPage: canonical,
+      author: organization, publisher: organization, image: meta.ogImage, articleSection: category,
+      inLanguage: 'tr', datePublished: '2026-12-27'
+    });
+  } else {
+    graph.push({ '@type': 'CollectionPage', name: title, description, url: canonical, inLanguage: 'tr', publisher: organization });
+  }
+  setSchema(graph);
+}
+
 const RouteMeta = () => {
   const { pathname } = useLocation();
   const { i18n } = useTranslation();
@@ -110,6 +152,7 @@ const RouteMeta = () => {
   }, [i18n, lang]);
 
   useEffect(() => {
+    if (pathname === '/rehberler' || pathname.startsWith('/rehberler/')) return;
     document.head.querySelectorAll('link[rel="alternate"][hreflang], #agens-schema').forEach(tag => tag.remove());
     if (!page) return;
 
@@ -130,18 +173,7 @@ const RouteMeta = () => {
     if ('app' in page && page.app) {
       meta.ogImage = SITE_URL + (page.image ? '/sektorler/' + page.image + '.jpg' : '/Seyrinde.jpg');
     }
-    document.title = meta.title;
-    upsertMetaTag('name', 'description', meta.description);
-    upsertMetaTag('property', 'og:title', meta.ogTitle);
-    upsertMetaTag('property', 'og:description', meta.ogDescription);
-    upsertMetaTag('property', 'og:locale', meta.ogLocale);
-    upsertMetaTag('property', 'og:url', canonical);
-    upsertMetaTag('property', 'og:image', meta.ogImage);
-    upsertMetaTag('property', 'og:image:type', meta.ogImage.endsWith('.jpg') ? 'image/jpeg' : 'image/webp');
-    upsertMetaTag('name', 'twitter:title', meta.ogTitle);
-    upsertMetaTag('name', 'twitter:description', meta.ogDescription);
-    upsertMetaTag('name', 'twitter:image', meta.ogImage);
-    upsertLinkTag('canonical', canonical);
+    setHead(meta, canonical, 'website');
     upsertLinkTag('alternate', SITE_URL + page.tr.path, 'tr');
     upsertLinkTag('alternate', SITE_URL + page.en.path, 'en');
     upsertLinkTag('alternate', SITE_URL + page.tr.path, 'x-default');
@@ -153,12 +185,8 @@ const RouteMeta = () => {
         name: service.name, description: service.description, provider: organization
       });
     }
-    const schema = document.createElement('script');
-    schema.id = 'agens-schema';
-    schema.type = 'application/ld+json';
-    schema.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
-    document.head.appendChild(schema);
-  }, [lang, page]);
+    setSchema(graph);
+  }, [lang, page, pathname]);
 
   return null;
 };

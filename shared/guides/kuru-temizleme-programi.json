@@ -1,0 +1,47 @@
+{
+  "title": "Kuru temizleme programı seçimi için dört parça testi",
+  "description": "Üç gömlek ve bir ceketle kuru temizleme programını sınayın. Ayrı teslim günlerini, askı kodunu, müşteri mesajını ve bekleyen parçaları kontrol edin.",
+  "intro": "Kuru temizleme programını denemek için bir müşterinin üç gömlek ve bir ceket getirdiğini düşünün. Gömlekleri yarın alacak, ceket cumartesiye kalacak. Yarın akşam dükkânı kapatırken programda yalnız ceket açık görünüyorsa ve hangi askıda olduğunu bulabiliyorsanız temel teslim akışı çalışıyor demektir.",
+  "sections": [
+    {
+      "heading": "Dört parça için kaç fiş gerekir?",
+      "paragraphs": [
+        "Bu kurgusal örnekte iki fiş açın. Birinci fişe üç gömleğin ütüsünü, ikinciye ceketin temizliğini yazın. Gömlekler aynı gün birlikte alınacak. Ceketin teslim günü farklı. Müşteri hepsini tek seferde alacak olsaydı aynı fişte iki hizmet ve her birinin adedini belirtmeniz yeterli olurdu.",
+        "Gömleğin birini müşteri bugün yanında götürmeye karar verirse tezgâhtan ayrılmadan önce sayıyı düzeltin. Müşteriyle birlikte elinizde kalan parçaları sayıp kayıttaki adetle karşılaştırın. Bu küçük kontrol, yarın teslimde üçüncü gömleği aramanızı önler."
+      ]
+    },
+    {
+      "heading": "Askı kodunu fiş numarasından ayrı tutun",
+      "paragraphs": [
+        "Dört parçanın da dükkânda kaldığını varsayalım. Görevlilerden biri şu iki kaydı açsın, diğeri yalnızca ekrandaki bilgiyle doğru askıları bulmaya çalışsın.",
+        "Aynı fişteki gömlekleri ayrı askılara asıyorsanız üç askıyı bir arada tutacak bir düzen belirleyin. Bir grubu başka yere taşıdığınızda fiş numarası sabit kalır. Kayıttaki askı yerini yeni konuma göre değiştirin. Sonra fişi kapatıp yeniden açın ve yeni askı kodunun kayda geçtiğini doğrulayın."
+      ],
+      "items": [
+        "K21 — Üç gömlek, ütüleme, çarşamba teslim, B12.",
+        "K22 — Bir lacivert ceket, temizleme, cumartesi teslim, C04."
+      ]
+    },
+    {
+      "heading": "Müşteriye neyin hazır olduğunu söyleyin",
+      "paragraphs": [
+        "Seyrinde’de gömleklerin fişini hazır olarak işaretleyin. Ardından WhatsApp üzerinden göndereceğiniz mesajı okuyun. ‘Siparişiniz hazır’ ifadesi müşterinin ceketi de beklemesine yol açabilir. Hangi parçanın alınabileceğini açıkça yazın.",
+        "Örnek mesajı şöyle kurabilirsiniz. “Merhaba Deniz Hanım, üç gömleğiniz hazır. Bugün 19.00’a kadar alabilirsiniz. Lacivert ceketiniz için cumartesi tekrar haber vereceğiz.” Kapanış saatini kendi dükkânınıza göre değiştirin.",
+        "Gönderimi siz yaparsınız. Mesajı gönderdikten sonra uygulamaya dönüp haber verdiğinizi işaretleyin. Akşam vardiyasına geçen kişi hazır listesinde hangi müşterilerin hâlâ mesaj beklediğini kontrol edebilir."
+      ]
+    },
+    {
+      "heading": "Cumartesi akşamı askıları karşılaştırın",
+      "paragraphs": [
+        "Gömlekleri teslim ettiğinizde K21’i kapatın. K22 hazır olduğunda müşteri henüz gelmediyse ceket hazır listesinde kalmalı. Seyrinde’de işlerin kaç gün sonra uzun süredir bekleyenler arasında görüneceğini belirleyebilirsiniz.",
+        "Haftanın sonunda bir kişi askılardaki fiş numaralarını okusun, diğeri listedeki kayıtları bulsun. Fazladan bir askı kaldıysa önce teslim kaydına ve taşınan gruplara bakın. Şubeden atölyeye sevkiyat yapıyorsanız aynı testi sevk öncesi ve sonrasında tekrarlayın. Barkod okuyucu, etiket yazıcısı ve şubeler arası devir gerekiyorsa yazılımı seçmeden önce bunları kendi ekipmanınızla ayrıca deneyin."
+      ]
+    }
+  ],
+  "checklist": [
+    "İlk teslimde yalnızca gömleklerin kaydını kapatın.",
+    "Fişini kaybeden müşterinin ceketini ad ve askı koduyla bulun.",
+    "Hazır olup haber bekleyenlerle haber verilmiş işleri ayırın."
+  ],
+  "target": "temizleme",
+  "cta": "Kuru temizleme için örnek takip ekranlarını görün"
+}

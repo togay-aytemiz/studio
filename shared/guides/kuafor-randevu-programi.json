@@ -1,0 +1,49 @@
+{
+  "title": "Kuaför randevu programı seçerken boya işlemi nasıl planlanır?",
+  "description": "İki koltuklu bir salonda boya, kesim ve yıkama saatlerini örnek takvime yerleştirin. Çalışan uygunken koltuğun dolu kaldığı anları bulun.",
+  "intro": "Kuaför randevu programını denerken aynı saate iki farklı işlem ekleyin. Boya beklerken kuaför başka bir müşteriye bakabilir, ancak ilk müşteri hâlâ koltukta oturuyor olabilir. Programın çalışanı, koltuğu ve yıkama yerini ayrı ayrı takip edip edemediğini bu denemeyle görebilirsiniz.",
+  "sections": [
+    {
+      "heading": "Bir boya randevusunu aşamalara ayırın",
+      "paragraphs": [
+        "Kurgusal salonumuzda iki koltuk, bir yıkama yeri ve iki kuaför var. Ece boya yapıyor, Can kesimle ilgileniyor. Aşağıdaki süreler yalnızca takvim denemesi için seçildi. Kendi salonunuzda her aşamaya ayırdığınız süreyi yazın ve hazırlık payını ekleyin."
+      ],
+      "items": [
+        "10.00 ile 10.30 arasında Ece ilk koltukta boya uyguluyor. Can ikinci koltukta bir müşterinin saçını kesiyor.",
+        "10.30 ile 11.00 arasında ilk müşteri boyanın tutmasını koltukta bekliyor. Ece uygun, Can kesime devam ediyor. İki koltuk da dolu.",
+        "11.00 ile 11.15 arasında Ece müşterisini yıkama yerine alıyor. Can ikinci koltuğu yeni müşteriye hazırlıyor.",
+        "11.15 ile 11.45 arasında Ece ilk koltukta fön çekiyor. Yıkama yeri artık boş."
+      ]
+    },
+    {
+      "heading": "Saat 10.30 için yeni bir kesim ekleyin",
+      "paragraphs": [
+        "Programda Ece’yi seçin ve yarım saatlik kesim açmayı deneyin. İki koltuk da dolu olduğu için bu randevuya yer yok. Takvim yalnızca çalışan saatlerine bakıyorsa koltuk çakışmasını sizin fark etmeniz gerekir.",
+        "Salonunuzda boya bekleyenler için ayrı bir oturma alanı varsa örneği yeniden kurun. İlk koltuğun boşaldığı saati ve sonraki müşteriye hazırlanma süresini girin. Ece’nin 11.00’de yıkamaya yetişebilmesi için yeni kesimin kaçta bitmesi gerektiğini kontrol edin."
+      ]
+    },
+    {
+      "heading": "Yıkama gecikirse sıradaki müşteriyi bulun",
+      "paragraphs": [
+        "Can’ın da saat 11.00’de yıkama yerine ihtiyaç duyduğunu varsayın. Tek yıkama yeri dolu olacağından Can’ın müşterisi en erken 11.15’te yıkamaya geçebilir. Can’ın takviminde bu değişikliğin etkilediği bir sonraki randevuyu bulun. Müşteriyi arayacak kişiyi belirleyin.",
+        "Ekibiniz deneme sırasında her işlem için şu satırı doldursun. “Hizmet ___, çalışan ___, koltuk ___, yıkama saati ___, hazırlık süresi ___, sonraki uygun saat ___.”",
+        "Takviminize bu satırları eklerken işlem adına göre varsayılan bir süre tanımlayın. Ardından tek bir randevuyu uzatmayı deneyin. O günkü müşterinin saçı için eklediğiniz süre, sonraki günlerin kesim sürelerini de değiştirmemeli."
+      ]
+    },
+    {
+      "heading": "Randevu talebine saç örneğini ekleyin",
+      "paragraphs": [
+        "Kuaför sitesi örneğinde müşteri beğendiği çalışmayı ve kuaför tercihini talebine ekleyebilir. Saçın uzunluğunu ve önceki işlemi konuşup süreyi belirleyin. Canlı koltuk takibi ve kesin saat onayı için salon programının ayrıca kurulması veya sitenize bağlanması gerekir.",
+        "Örneğin “Fotoğraftaki rengi istiyorum, saçım omuzlarımın altında ve son işlemim iki ay önceydi” mesajı ekibin hangi ayrıntıları sorması gerektiğine karar vermesine yardımcı olabilir."
+      ]
+    }
+  ],
+  "checklist": [
+    "Boya beklerken koltuğun dolu kaldığını görebiliyor muyuz?",
+    "Yıkama yerini iki çalışan aynı anda ayırabiliyor mu?",
+    "Kuaför değiştiğinde koltuk ve yıkama saatlerini yeniden kontrol ediyor muyuz?",
+    "Sonraki müşteri gelmeden hazırlık için yeterli zaman var mı?"
+  ],
+  "target": "kuafor",
+  "cta": "Kuaför web sitesi örneğini inceleyin"
+}

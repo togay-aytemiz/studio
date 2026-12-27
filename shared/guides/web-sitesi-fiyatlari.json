@@ -1,0 +1,46 @@
+{
+  "title": "Web sitesi fiyatları nasıl karşılaştırılır?",
+  "description": "İki örnek teklifte tasarım, içerik, barındırma ve bakım giderlerini ayırın. İlk yıl ne ödeyeceğinizi ve yenileme maliyetini hesaplayın.",
+  "intro": "Bir web sitesi için aldığınız iki tekliften hangisinin daha uygun olduğunu görmek için ilk yıl ödeyeceğiniz toplamı ve ikinci yılın yenileme tutarını yan yana yazın. Tasarım bedelinin yanında metinleri kimin hazırlayacağı, siteyi kimin güncelleyeceği ve hangi hizmetlerin her yıl yenileneceği de hesabı değiştirir.",
+  "sections": [
+    {
+      "heading": "Önce aynı işi fiyatlandırın",
+      "paragraphs": [
+        "Kurgusal bir mobilya atölyesi yaptırdığı mutfakları sergilemek ve ölçü talebi almak istiyor. Atölyenin elinde fotoğraflar var. Usta yeni bir mutfak teslim ettiğinde fotoğrafları kendisi yükleyecek. Teklif isteyen müşteri telefonunu ve ilçesini yazacak. Formu gönderince atölyeye bir e-posta gelecek.",
+        "İki firmaya da bu tarifi gönderin. Biri yalnızca açılış sayfasını, diğeri her mutfak için ayrı bir sayfayı hesaba kattıysa önce sayfa sayısını eşitleyin. Fotoğrafların düzenlenmesiyle ilk yüklemeyi kimin üstleneceğini de sorun."
+      ]
+    },
+    {
+      "heading": "İlk yılın hesabını çıkarın",
+      "paragraphs": [
+        "Aşağıdaki tutarlar hesap yöntemini göstermek için seçilmiş varsayımsal sayılardır. Bu rakamlar piyasa araştırmasına dayanmıyor ve Agens’in teklifini temsil etmiyor. Örnekte tüm tutarların vergiler dahil olduğunu varsayalım."
+      ],
+      "items": [
+        "A firması tasarım ve kurulum için 20.000 TL, içerik girişi için 4.000 TL istiyor. Alan adı ve barındırma yıllık 3.000 TL. İlk yıl toplamı 27.000 TL.",
+        "B firması içerik dahil kurulum için 18.000 TL istiyor. Alan adı, barındırma ve bakım için aylık 1.000 TL alıyor. İlk yıl toplamı 18.000 + 12 × 1.000 = 30.000 TL."
+      ]
+    },
+    {
+      "heading": "Bakımı eşitleyince hangi teklif öne geçer?",
+      "paragraphs": [
+        "B firmasının her ay bir saat içerik desteği verdiğini düşünün. A firması aynı destek için saat başına 500 TL istiyor. Yılda altı saat yardım alırsanız A firmasına da toplam 30.000 TL ödersiniz. On iki saat yardım alırsanız tutar 33.000 TL olur. Kullanmadığınız saatlerin sonraki aya aktarılıp aktarılmadığını öğrenin.",
+        "Ücretler değişmezse ikinci yıl A için destek hariç 3.000 TL, B için destek dahil 12.000 TL ayırırsınız. Yenileme tarihini ve yeni fiyatın nasıl belirleneceğini yazılı isteyin."
+      ]
+    },
+    {
+      "heading": "Teklif tablonuza bir satır daha ekleyin",
+      "paragraphs": [
+        "Atölye ileride müşterilerine üretim aşamalarını göstermek isteyebilir. Müşteri girişi, sipariş kaydı ve durum güncellemesi için ayrı bir fiyat isteyin. Bu işi sonraya bırakacaksanız ilk yıl hesabına eklemeyin. Böylece tanıtım sitesini bugün açmanın bedeli ile gelecekteki yazılım bütçesini ayrı görebilirsiniz.",
+        "Kendi hesabınızı kurarken her teklif için şu satırı doldurun. “Kurulum ___ TL, içerik ___ TL, yıllık giderler ___ TL, aylık ücret ___ TL × 12, ek destek ___ saat × ___ TL.” Bir gider kurulum bedeline dahilse aynı tutarı ikinci kez eklemeyin."
+      ]
+    }
+  ],
+  "checklist": [
+    "Tek seferlik işleri, yıllık yenilemeleri ve aylık ödemeleri ayrı sütunlara yazdım mı?",
+    "Her iki teklifte de vergi ve içerik giderlerini kontrol ettim mi?",
+    "Bakım ücretine hangi işler giriyor, fazladan bir saat kaç lira tutuyor?",
+    "İkinci yıl destek almaktan vazgeçersem site çalışmaya devam edecek mi?"
+  ],
+  "target": "lumiso-crm",
+  "cta": "Özel web yazılımı hizmetini inceleyin"
+}

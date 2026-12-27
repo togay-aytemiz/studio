@@ -1,0 +1,49 @@
+{
+  "title": "WhatsApp otomasyonu nasıl kurulur? Botun duracağı yeri seçin",
+  "description": "Fiyat sorularını, teklif taleplerini ve istisnaları ayırın. WhatsApp chatbot denemesinde müşteriyi hangi noktada ekibe devredeceğinizi belirleyin.",
+  "intro": "WhatsApp otomasyonuna en sık gelen ve yanıtı değişmeyen bir soruyla başlayın. Özel fiyat, indirim veya kesin tarih isteyen bir mesaj geldiğinde asistanın hangi bilgileri toplayacağını ve kimin konuşmayı devralacağını yazın. Müşteri, isterse bu soruları yanıtlamadan da bir çalışana ulaşabilmeli.",
+  "sections": [
+    {
+      "heading": "Önce gelen mesajları üç gruba ayırın",
+      "paragraphs": [
+        "Bir fotoğraf stüdyosunda cumartesi günü gelen mesajları düşünün. Bir kişi stüdyonun adresini, diğeri dış çekim paketini soruyor. Üçüncü müşteri yağmur nedeniyle bugünkü çekimi ertelemek istiyor. Üçüne de aynı paket listesini göndermek son müşterinin sorununu çözmez.",
+        "Geçmiş yazışmalardan kişisel bilgileri çıkardıktan sonra ekibinizle küçük bir örnek kümesi hazırlayın. Her mesajın yanına yanıtın kaynağını ve gerekirse kime gideceğini yazın."
+      ],
+      "items": [
+        "Sabit bilgi sorularında onaylı adresi veya çalışma saatini gösterin. Güncel olmayan bir kaydı önce işletme sorumlusu düzeltsin.",
+        "Teklif talebinde tarih, şehir ve hizmet türünü kontrol edin. Müşterinin zaten yazdığı bilgileri tekrar sormayın.",
+        "Acil değişiklik, şikâyet veya özel indirim talebinde konuşmayı ilgili çalışanın önüne getirin."
+      ]
+    },
+    {
+      "heading": "Örnek bir konuşmada devir anı",
+      "paragraphs": [
+        "Müşteri “12 Temmuz’da İzmir’de düğünümüz var. Çekim ve albüm ne kadar?” diye yazıyor. Asistan “Çekim tek mekânda mı olacak, hazırlık ve tören için iki farklı adrese mi gideceğiz?” diye soruyor.",
+        "Müşteri iki farklı ilçe söyleyince ulaşım maliyeti değişiyor. Asistanın burada fiyat uydurmak yerine ekibe ileteceği kısa not şöyle olabilir. “12 Temmuz, İzmir. Hazırlık ve tören ayrı ilçelerde. Çekim ve albüm istiyor. Yol ücretini ve ekibin uygunluğunu kontrol edin.”",
+        "Agens’in geliştirdiği AskQualy’de çalışan konuşmayı devraldığında önceki mesajları da görür. Takvim bağlantısı bulunmayan bir kurulumda kesin rezervasyon sözü vermeyi ekibe bırakın. Çalışan yanıt yazarken müşteri ek bir soru sorarsa asistan sessiz kalmalı. Denemede aynı konuşmaya iki farklı yanıt gitmediğini de kontrol edin."
+      ]
+    },
+    {
+      "heading": "WhatsApp Business Platform kurallarını hesaba katın",
+      "paragraphs": [
+        "WhatsApp’ın işletme politikasına göre müşterinin son mesajından itibaren 24 saatlik yanıt penceresi bulunur. Bu süre geçince müşteriye yeniden yazmak için onaylı mesaj şablonu gerekir. Otomatik yanıtlarda müşterinin doğrudan destek alabileceği açık bir yol da sunmalısınız.",
+        "Cuma akşamı gelen bir teklife pazartesi dönecekseniz bu örneği özellikle deneyin. Müşteriden yeni mesaj gelmemişse ekibin hangi şablonu kullanacağını önceden belirleyin."
+      ]
+    },
+    {
+      "heading": "Denemeyi nasıl değerlendirebilirsiniz?",
+      "paragraphs": [
+        "Örneğin ekip 20 talebin 15’ini ek soru sormadan fiyatlandırabiliyorsa eksiksiz talep oranı yüzde 75’tir. Kalan beş yazışmaya dönün. Eksik olan hep aynı bilgiyse yalnızca o hizmet için bir soru ekleyin. Ayrıca yanlış fiyat verilen veya çalışan istendiği hâlde bota geri dönen konuşmaları ayrı inceleyin."
+      ]
+    }
+  ],
+  "checklist": [
+    "Müşteri doğrudan bir çalışan istediğinde bot soru sormayı bırakıyor mu?",
+    "Fiyatın bulunmadığı durumda konuşmayı kimin devralacağı belli mi?",
+    "Çalışanın ekranında önceki yanıtlar ve eksik bilgiler görünüyor mu?",
+    "Mesai dışında bekleyen talepleri ertesi iş günü kim kontrol ediyor?"
+  ],
+  "target": "askqualy",
+  "cta": "WhatsApp ve yapay zekâ otomasyonunu inceleyeyim",
+  "sources": [{"label": "WhatsApp Business mesajlaşma politikası, işletme platformu kuralları", "url": "https://business.whatsapp.com/policy"}]
+}

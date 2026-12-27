@@ -1,0 +1,44 @@
+{
+  "title": "Web sitesi yaptırmak için nasıl bir teklif dosyası hazırlanır?",
+  "description": "Kopyalayıp uyarlayabileceğiniz bir teklif metniyle ihtiyacınızı anlatın. Teslim günü formu, yönetim ekranını ve hesap erişimlerini kendiniz sınayın.",
+  "intro": "Web sitesi yaptırmak için ilk görüşmeye giderken bir müşterinin sitede tamamlamasını istediğiniz işi tarif edin. Sonra o işin sizin tarafınızda nasıl sonuçlanacağını yazın. Örneğin bir keşif talebi gönderildiğinde hangi çalışanın haberi olacak ve müşteri ne zaman yanıt bekleyebilir? Bu iki sorunun cevabı, teslim sırasında neyi deneyeceğinizi de belirler.",
+  "sections": [
+    {
+      "heading": "Kendi bilgilerinizi ekleyip gönderebileceğiniz örnek metin",
+      "paragraphs": [
+        "Aşağıdaki kurgusal örnekte bir perde mağazası eve ölçü almaya gitmeden önce müşterinin hangi mahallede oturduğunu ve hangi ürünle ilgilendiğini öğrenmek istiyor. Köşeli ayraç içindeki bölümleri kendi işinize göre değiştirin.",
+        "“[Mağaza adı] olarak [ilçeler] bölgesinde çalışıyoruz. Ziyaretçi [stor veya tül perde] seçip uygulama fotoğraflarını görebilsin. Beğendiği fotoğrafın altından ölçü talebi gönderebilsin. Talep [mağazanın e-posta adresi] hesabına ürün adı ve fotoğraf koduyla gelsin. Müşteriye [aynı iş günü] içinde telefonla döneceğimizi gösterelim.”",
+        "“[Ürün fotoğraflarını ve logoyu] biz sağlayacağız. Sizden [ürün açıklamalarını hazırlamanızı] bekliyoruz. Mağaza sorumlumuz yeni fotoğraf ekleyebilsin. İlk yayında [online satış] olmayacak. İlk örneği ne zaman görebileceğimizi ve yayından önce bizim yapmamız gerekenleri teklifinizde belirtin.”"
+      ]
+    },
+    {
+      "heading": "İlk taslağı mağaza çalışanıyla deneyin",
+      "paragraphs": [
+        "Bir çalışanınıza telefonundan belirli bir perdeyi bulup ölçü talebi göndermesini söyleyin. Hangi düğmeye basacağını tarif etmeyin. Ürün adını formda yeniden yazması gerekiyorsa hangi fotoğraftan geldiğini kaybetmiş olabilirsiniz. Bu sorunu ilk ürün sayfasında yakalarsanız diğer sayfalar hazırlanırken aynı düzeni kullanabilirsiniz."
+      ]
+    },
+    {
+      "heading": "Teslim günü iki deneme talebi gönderin",
+      "paragraphs": [
+        "İlk denemede telefon alanını boş bırakın. Eksik alan gösterildiğinde seçtiğiniz ürün ve yazdığınız mahalle korunuyor mu? Ardından kendi numaranızla formu tamamlayın. E-postayı açıp ürün kodunu sayfadaki fotoğrafla karşılaştırın.",
+        "İkinci denemeyi başka bir üründen başlatın. İlk ürünün kodu hâlâ görünüyorsa sayfa adresini ve ekran görüntüsünü ekibe iletin. Düzeltmeden sonra aynı sırayla iki ürünü tekrar deneyin.",
+        "Bir de müşterinin gördüğü son ekranı okuyun. Mağaza henüz takvimini kontrol etmediyse “Ölçü talebinizi aldık, gün belirlemek için sizi arayacağız” yazması uygun olur. Kesinleşmiş bir ziyaret izlenimi veren ifadeyi yayından önce değiştirin."
+      ]
+    },
+    {
+      "heading": "Hesapları kendi adınıza teslim alın",
+      "paragraphs": [
+        "Alan adını yenileyecek kişi kendi hesabıyla giriş yapıp bir sonraki yenileme tarihini bulsun. Mağaza sorumlusu da bir fotoğraf yüklesin, açıklamasını düzeltsin ve deneme kaydını kaldırsın. Bu adımları kısa bir ekran kaydıyla saklayın. Yeni bir çalışan başladığında aynı kaydı kullanabilirsiniz.",
+        "Mevcut sitenizi yeniliyorsanız eski bir ürün bağlantısını da deneyin. Daha önce müşterilerinize gönderdiğiniz bağlantı yeni sitede aynı ürünü açıyor mu? Ürün artık satılmıyorsa müşterinin hangi sayfaya gideceğini belirleyin."
+      ]
+    }
+  ],
+  "checklist": [
+    "Teklifte sayfa listesi ve ilk yayında dışarıda kalacak işler var mı?",
+    "Talepler doğru kişiye doğru ürün koduyla ulaşıyor mu?",
+    "Alan adı ve barındırma hesaplarının kurtarma adresi işletmeye mi ait?",
+    "Yayından sonra bir hata bulursak kime, hangi kanaldan bildireceğiz?"
+  ],
+  "target": "lumiso-crm",
+  "cta": "Özel web yazılımı sürecini inceleyin"
+}

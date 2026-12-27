@@ -1,0 +1,44 @@
+{
+  "title": "Excel’den iş takip programına ne zaman geçmeli?",
+  "description": "Terzi atölyesi örneğiyle Excel iş takip tablosu kurun. Hazır işleri, kaporayı ve teslim günlerini izleyip programa geçiş kararını bir haftada sınayın.",
+  "intro": "İşleri tek kişi kaydediyor, teslim gününü değiştirince aynı tabloyu güncelliyor ve hazır parçaları kolayca buluyorsanız Excel yeterli olabilir. Tezgâhta verilen sözle atölyedeki tarih sık sık ayrışıyorsa bir iş takip programını deneme zamanı gelmiş olabilir. Kararı bir haftalık kayıtla verebilirsiniz.",
+  "sections": [
+    {
+      "heading": "Her teslim için bir satır açın",
+      "paragraphs": [
+        "Kurgusal bir terzi atölyesinde Deniz Hanım salı günü iki pantolon bırakıyor. Lacivert pantolonu perşembe alacak. Siyah pantolonun cumartesi provası var. İkisini tek satıra yazarsanız perşembe günü ilk pantolonu teslim ettiğinizde ikinci pantolonun durumu belirsiz kalır.",
+        "Aşağıdaki üç satırı başlıkla birlikte kopyalayıp Excel’de A1 hücresine yapıştırın. Veriler tek sütunda görünürse Metni Sütunlara Dönüştür komutunda ayırıcı olarak sekmeyi seçin. Tutarlar yalnızca örnek hesap içindir. Yeni iş eklerken kalan tutar formülünü son satıra kopyalayın ve fiyatı henüz belli olmayan satırlarda bu hücreyi boş bırakın.",
+        "Fiş\tMüşteri\tParça\tİşlem\tSonraki adım\tGün\tAskı\tToplam TL\tAlınan TL\tKalan TL\nT41\tDeniz\tLacivert pantolon\tPaça\tTeslim\t12.03.2026\tA3\t350\t100\t=H2-I2\nT42\tDeniz\tSiyah pantolon\tBel\tProva\t14.03.2026\tB1\t500\t0\t=H3-I3"
+      ]
+    },
+    {
+      "heading": "Sabah ve kapanışta farklı sorular sorun",
+      "paragraphs": [
+        "Sabah tabloyu güne göre sıralayın. Sıralamaya tüm sütunları katın ki pantolonun askı kodu başka satıra kaymasın. Önce tarihi geçenleri, sonra bugün müşterinin geleceği satırları açın. Prova için gelecek biriyle işi bitmiş birini aynı şekilde karşılamayacaksınız.",
+        "Akşam lacivert pantolon hâlâ A3’teyse sonraki adımı ‘Hazır, alınacak’ olarak güncelleyin. Müşteri geldiğinde 250 TL daha öderse alınan toplamı 350 yapın. Kalan sıfıra düşer. Pantolonu verdiğinizde de satırı ‘Teslim edildi’ olarak kapatın. Ödemesini önceden yapan bir müşterinin pantolonu hâlâ askıda olabilir.",
+        "Cumartesi provadan sonra yeni bir teslim günü belirlediğinizde T42 satırındaki adımı ve tarihi birlikte değiştirin. Eski prova saatini saklamanız gerekiyorsa ayrı bir geçmiş sütunu açın."
+      ]
+    },
+    {
+      "heading": "Bir hafta boyunca düzeltmeleri sayın",
+      "paragraphs": [
+        "Tezgâhın yanına bir kâğıt koyun. Bir işi bulmak için ustayı çağırdığınızda, yanlış teslim gününü düzelttiğinizde veya kaporayı doğrulamak için mesaj aradığınızda bir çizik atın. Sorunun nerede çıktığını yanına yazın.",
+        "Çiziklerin çoğu askı yeri boş bırakıldığı için atıldıysa önce askıları numaralayın. Kayıtlar eksiksiz olduğu hâlde biri müşteriye cevap verirken diğeri dosyaya erişemiyorsa aynı örneği telefondan yöneten bir programla deneyin."
+      ]
+    },
+    {
+      "heading": "Geçişte ilk gün hangi kayıtları taşımalı?",
+      "paragraphs": [
+        "Tablonun tarihli bir kopyasını saklayın. Önce açık işleri ve hazır bekleyen parçaları elle kaydedin. Askıdaki parçalarla yeni listedeki fişleri karşılaştırın. İki yerde birden güncelleme yapmamak için geçişten sonra eski tabloyu yalnızca geçmişe bakmak için kullanın.",
+        "Seyrinde’de ölçüyü özel nota yazıp müşteriye açılacak fişi ayrıca görebilirsiniz. Çok sayıda geçmiş kaydı topluca aktarmanız veya ustalara ayrı görevler dağıtmanız gerekiyorsa seçimden önce bu iki işlemi de sağlayıcıya gösterin."
+      ]
+    }
+  ],
+  "checklist": [
+    "Aynı müşterinin iki pantolonundan yalnızca birini teslim edin.",
+    "Provası ertelenen parçayı yeni günde bulun.",
+    "Ödemesi tamamlanmış ama henüz alınmamış parçayı askıdan bulun."
+  ],
+  "target": "terzi",
+  "cta": "Terzinin iş listesini ve müşteri fişini görün"
+}

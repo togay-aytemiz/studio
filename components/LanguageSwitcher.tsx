@@ -7,6 +7,9 @@ const LanguageSwitcher = () => {
     const { pathname, hash } = useLocation();
     const isEnglishRoute = pathname.startsWith('/en');
     const newLang = isEnglishRoute ? 'tr' : 'en';
+    if (pathname.startsWith('/rehberler')) {
+        return <a href="/en/" lang="en" className="text-sm text-slate-300 hover:text-white">English homepage</a>;
+    }
     const nextPath = findPage(pathname)?.[newLang].path ?? (isEnglishRoute
         ? pathname.replace(/^\/en(\/|$)/, '/')
         : `/en${pathname}`);
