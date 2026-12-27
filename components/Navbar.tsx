@@ -110,7 +110,7 @@ const Navbar: React.FC = () => {
         {/* Logo */}
         <a href={homePath} onClick={handleLogoClick} className="flex items-center gap-2 md:gap-3 group">
           <div className="w-6 h-6 md:w-8 md:h-8 flex items-center justify-center transition-transform group-hover:scale-105">
-            <img src="/A.svg" alt="Agens Logo" className="w-full h-full invert" />
+            <img src="/A.svg" width={18} height={20} alt="Agens Logo" className="w-full h-full invert" />
           </div>
           <span className="text-lg md:text-xl font-semibold tracking-[0.4em] text-white font-brand">AGENS</span>
         </a>

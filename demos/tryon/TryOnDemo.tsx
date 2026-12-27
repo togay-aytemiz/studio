@@ -627,7 +627,7 @@ const TryOnDemo: React.FC = () => {
 
                         <div className="relative px-6 py-10 md:px-12 md:py-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
                             <div className="md:max-w-2xl">
-                                <p className="font-['Sora'] text-xs md:text-sm font-bold uppercase tracking-[0.3em] text-emerald-200 mb-2 leading-[0.4]">
+                                <p className="font-brand text-xs md:text-sm font-bold uppercase tracking-[0.3em] text-emerald-200 mb-2 leading-[0.4]">
                                     AGENS
                                 </p>
                                 <h2 className="text-2xl md:text-3xl font-bold text-white leading-tight mb-2 md:whitespace-nowrap">

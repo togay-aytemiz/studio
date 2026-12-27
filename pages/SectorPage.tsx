@@ -46,11 +46,11 @@ function SeyrindeScreens({ id, ticket, en }: { id: string; ticket: string; en: b
   return (
     <figure className="mx-auto w-full max-w-lg text-center">
       <div className="grid justify-items-center gap-8 min-[480px]:grid-cols-2 min-[480px]:gap-6">
-        {screens.map(({ src, label }) => (
+        {screens.map(({ src, label }, index) => (
           <a key={src} href={src} target="_blank" rel="noopener"
             className="group block w-full max-w-xs cursor-zoom-in rounded-2xl text-sm font-semibold text-indigo-200 hover:text-white focus-visible:outline-offset-8">
             <span aria-hidden="true">{label}</span>
-            <img src={src} alt={label} width={780} height={1688}
+            <img fetchPriority={index === 0 ? 'high' : 'auto'} loading={index === 0 ? 'eager' : 'lazy'} src={src} alt={label} width={780} height={1688}
               className="mt-4 h-auto w-full rounded-2xl ring-4 ring-slate-800 group-hover:ring-indigo-400" />
             <span className="sr-only">{en ? ' — Enlarge preview' : ' — Görseli büyüt'}</span>
           </a>
@@ -93,7 +93,7 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
             </div>
             {app ? <SeyrindeScreens id={id} ticket={imageSrc} en={en} /> : <figure className="text-center">
               <a href={url || imageSrc} target="_blank" rel="noopener nofollow" aria-label={url ? preview : enlarge} className="block mx-auto w-fit rounded-3xl">
-                <img src={imageSrc} alt={text.name} width={720} height={1056}
+                <img fetchPriority="high" src={imageSrc} alt={text.name} width={720} height={1056}
                   className="max-h-[29rem] w-auto max-w-full rounded-3xl ring-4 ring-slate-800 shadow-2xl" />
               </a>
               <figcaption className="mt-5 text-sm text-slate-400">

@@ -26,16 +26,10 @@ const Process: React.FC = () => {
     >
       {/* CSS Overrides to defeat aggressive global styles */}
 
-      {/* Background Image - Mobile */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat md:hidden"
-        style={{ backgroundImage: 'url(/proceesbg-mobile.webp)' }}
-      />
-      {/* Background Image - Desktop */}
-      <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat hidden md:block"
-        style={{ backgroundImage: 'url(/proceesbg-desktop.webp)' }}
-      />
+      <picture>
+        <source media="(min-width: 768px)" srcSet="/proceesbg-desktop.webp" />
+        <img loading="lazy" decoding="async" src="/proceesbg-mobile.webp" alt="" className="absolute inset-0 w-full h-full object-cover" />
+      </picture>
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/30" />
       {/* Top gradient fade for smooth transition */}

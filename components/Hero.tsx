@@ -117,22 +117,12 @@ const Hero: React.FC = () => {
   const prefersReducedMotion = useReducedMotion();
   const [isMobile, setIsMobile] = useState(false);
   const isMotionLite = prefersReducedMotion || isMobile;
-  const heroEntryDuration = isMotionLite ? 0.5 : 0.8;
-  const heroEntryDelay = isMotionLite ? 0 : 0.2;
-  const bgTransition = isMotionLite
-    ? { duration: 1.2, ease: [0.22, 1, 0.36, 1], opacity: { duration: 0.9 }, scale: { duration: 1.6 } }
-    : { duration: 1.8, ease: [0.22, 1, 0.36, 1], opacity: { duration: 1.2 }, scale: { duration: 2.2 } };
-
-  // State for background image loading animation
-  const [bgLoaded, setBgLoaded] = useState(false);
-
   // Independent state for each card to allow random-ordered updates
   const [topLeftIndex, setTopLeftIndex] = useState(0);
   const [topRightIndex, setTopRightIndex] = useState(0);
   const [bottomLeftIndex, setBottomLeftIndex] = useState(0);
   const [bottomRightIndex, setBottomRightIndex] = useState(0);
 
-  const yBackground = useTransform(scrollY, [0, 1000], [0, 400]);
   const opacity = useTransform(scrollY, [0, 300], [1, 0]);
 
   useEffect(() => {
@@ -142,17 +132,6 @@ const Hero: React.FC = () => {
     media.addEventListener('change', handleChange);
     return () => media.removeEventListener('change', handleChange);
   }, []);
-
-  // Fallback for mobile - trigger animation after short delay if onLoad doesn't fire
-  useEffect(() => {
-    const delay = isMotionLite ? 150 : 300;
-    const timer = setTimeout(() => {
-      if (!bgLoaded) {
-        setBgLoaded(true);
-      }
-    }, delay);
-    return () => clearTimeout(timer);
-  }, [bgLoaded, isMotionLite]);
 
   // Memoize pools to react to language changes
   const POOL_TOP_LEFT = useMemo(() => [
@@ -239,23 +218,16 @@ const Hero: React.FC = () => {
   return (
     <section className="relative pt-32 pb-24 md:pt-48 md:pb-32 overflow-hidden min-h-screen flex flex-col justify-center">
 
-      {/* Background Image with Gradient Fade - Animated Reveal */}
-      <motion.div
-        className="absolute inset-0 z-0"
-        initial={{ opacity: 0, scale: 1.08 }}
-        animate={bgLoaded ? { opacity: 1, scale: 1 } : {}}
-        transition={bgTransition}
-      >
+      <div className="absolute inset-0 z-0">
         <picture>
           <source media="(max-width: 768px)" srcSet="/herobg-mobile.webp" />
           <img
             src="/herobg.webp"
-            alt="Hero Background"
+            alt=""
             loading="eager"
             decoding="async"
             fetchPriority="high"
             className="w-full h-full object-cover object-center"
-            onLoad={() => setBgLoaded(true)}
           />
         </picture>
         {/* Bottom gradient fade for smooth transition - Lighter/More balanced */}
@@ -265,7 +237,7 @@ const Hero: React.FC = () => {
 
         {/* Strong Bottom Gradient for Section Transition */}
         <div className="absolute bottom-0 left-0 right-0 h-32 md:h-48 bg-gradient-to-t from-slate-50 dark:from-[#020617] to-transparent z-10 pointer-events-none"></div>
-      </motion.div>
+      </div>
 
       <div className="container mx-auto px-6 relative z-10">
         {/* Centered Content - Intercom Style */}
@@ -273,10 +245,7 @@ const Hero: React.FC = () => {
           style={{ opacity }}
           className="max-w-5xl mx-auto text-center flex flex-col items-center relative z-10"
         >
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: heroEntryDuration, delay: heroEntryDelay }}
+          <h1
             className="text-5xl md:text-8xl font-normal tracking-tight text-white mb-8 leading-[1.15] font-serif"
           >
             <Trans
@@ -286,16 +255,13 @@ const Hero: React.FC = () => {
                 span: <span className="text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.5)]" />
               }}
             />
-          </motion.h1>
+          </h1>
 
-          <motion.p
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: heroEntryDuration, delay: isMotionLite ? 0.1 : 0.4 }}
+          <p
             className="text-base md:text-lg text-white/70 mb-12 leading-relaxed max-w-xl"
           >
             {t('hero.subtitle')}
-          </motion.p>
+          </p>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}

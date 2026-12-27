@@ -132,16 +132,10 @@ const Contact: React.FC = () => {
       className="cv-auto md:scroll-mt-[100px] py-12 md:py-24 bg-[#020617] relative overflow-hidden flex flex-col items-center justify-start"
     >
 
-      {/* Background Image - Mobile */}
-      <div
-        className="absolute inset-0 md:hidden bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: 'url(/contactbg-mobile.webp)' }}
-      />
-      {/* Background Image - Desktop */}
-      <div
-        className="absolute inset-0 hidden md:block bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: 'url(/contactbg-desktop.webp)' }}
-      />
+      <picture>
+        <source media="(min-width: 768px)" srcSet="/contactbg-desktop.webp" />
+        <img loading="lazy" decoding="async" src="/contactbg-mobile.webp" alt="" className="absolute inset-0 w-full h-full object-cover" />
+      </picture>
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/50" />
       {/* Top gradient fade for smooth transition */}

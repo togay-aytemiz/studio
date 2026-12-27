@@ -80,26 +80,23 @@ const TechStack: React.FC = () => {
                             >
                                 {tech.darkIcon ? (
                                     <>
-                                        <img
+                                        <img loading="lazy"
                                             src={tech.icon}
                                             alt={tech.name}
-                                            loading="lazy"
                                             decoding="async"
                                             className="h-6 w-6 md:h-10 md:w-10 object-contain dark:hidden group-hover:scale-110 transition-transform duration-300"
                                         />
-                                        <img
+                                        <img loading="lazy"
                                             src={tech.darkIcon}
                                             alt={tech.name}
-                                            loading="lazy"
                                             decoding="async"
                                             className="h-6 w-6 md:h-10 md:w-10 object-contain hidden dark:block group-hover:scale-110 transition-transform duration-300"
                                         />
                                     </>
                                 ) : (
-                                    <img
+                                    <img loading="lazy"
                                         src={tech.icon}
                                         alt={tech.name}
-                                        loading="lazy"
                                         decoding="async"
                                         className={`h-6 w-6 md:h-10 md:w-10 object-contain group-hover:scale-110 transition-transform duration-300 ${tech.invertDark ? 'dark:invert dark:brightness-200' : ''}`}
                                     />

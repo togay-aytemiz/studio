@@ -14,10 +14,9 @@ const FounderMessage: React.FC = () => {
       <div className="absolute inset-0 z-0">
         <picture>
           <source media="(min-width: 768px)" srcSet="/founder-desktop.webp" />
-          <img
+          <img loading="lazy"
             src="/founder-mobile.webp"
             alt=""
-            loading="lazy"
             decoding="async"
             className="w-full h-full object-cover opacity-95"
           />
@@ -47,10 +46,9 @@ const FounderMessage: React.FC = () => {
               >
                 <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl shadow-indigo-500/10 border border-white/10 group">
                   <div className="absolute inset-0 bg-indigo-500/20 mix-blend-overlay z-10 group-hover:bg-transparent transition-all duration-700"></div>
-                  <img
+                  <img loading="lazy"
                     src="/profile.webp"
                     alt={t('founder.name')}
-                    loading="lazy"
                     decoding="async"
                     className="w-full aspect-[4/5] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 scale-100 group-hover:scale-105"
                   />

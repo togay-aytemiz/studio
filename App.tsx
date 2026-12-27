@@ -17,10 +17,11 @@ import { sectors } from './shared/sectors.mjs';
 import SectorPage, { SectorLinks } from './pages/SectorPage';
 import ServicePage from './pages/ServicePage';
 import { services } from './shared/services.mjs';
-import ValidatePage from './pages/ValidatePage';
-import DemoRoute from './demos/DemoRoute';
-import DemoRenderer from './demos/DemoRenderer';
 import { getDemoSlugFromHost } from './demos/host';
+
+const ValidatePage = React.lazy(() => import('./pages/ValidatePage'));
+const DemoRoute = React.lazy(() => import('./demos/DemoRoute'));
+const DemoRenderer = React.lazy(() => import('./demos/DemoRenderer'));
 
 const HashScroller = () => {
   const location = useLocation();
@@ -94,34 +95,36 @@ function App() {
     <BrowserRouter>
       <HashScroller />
       <RouteMeta />
-      <Routes>
-        {isDemoHost && demoSlugFromHost ? (
-          <Route path="*" element={<DemoRenderer slug={demoSlugFromHost} />} />
-        ) : (
-          <>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/en" element={<HomePage />} />
-            <Route path="/validate" element={<ValidatePage />} />
-            <Route path="/en/validate" element={<ValidatePage />} />
-            {sectors.flatMap(sector =>
-              (['tr', 'en'] as const).map(language => (
-                <React.Fragment key={sector[language].path}>
-                  <Route path={sector[language].path} element={<SectorPage sector={sector} language={language} />} />
-                </React.Fragment>
-              ))
-            )}
-            {services.flatMap(service =>
-              (['tr', 'en'] as const).map(language => (
-                <React.Fragment key={service[language].path}>
-                  <Route path={service[language].path} element={<ServicePage service={service} language={language} />} />
-                </React.Fragment>
-              ))
-            )}
-            <Route path="/demos/:slug/*" element={<DemoRoute />} />
-            <Route path="/en/demos/:slug/*" element={<DemoRoute />} />
-          </>
-        )}
-      </Routes>
+      <React.Suspense fallback={null}>
+        <Routes>
+          {isDemoHost && demoSlugFromHost ? (
+            <Route path="*" element={<DemoRenderer slug={demoSlugFromHost} />} />
+          ) : (
+            <>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/en" element={<HomePage />} />
+              <Route path="/validate" element={<ValidatePage />} />
+              <Route path="/en/validate" element={<ValidatePage />} />
+              {sectors.flatMap(sector =>
+                (['tr', 'en'] as const).map(language => (
+                  <React.Fragment key={sector[language].path}>
+                    <Route path={sector[language].path} element={<SectorPage sector={sector} language={language} />} />
+                  </React.Fragment>
+                ))
+              )}
+              {services.flatMap(service =>
+                (['tr', 'en'] as const).map(language => (
+                  <React.Fragment key={service[language].path}>
+                    <Route path={service[language].path} element={<ServicePage service={service} language={language} />} />
+                  </React.Fragment>
+                ))
+              )}
+              <Route path="/demos/:slug/*" element={<DemoRoute />} />
+              <Route path="/en/demos/:slug/*" element={<DemoRoute />} />
+            </>
+          )}
+        </Routes>
+      </React.Suspense>
     </BrowserRouter>
   );
 }

@@ -11,9 +11,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Plus Jakarta Sans', 'sans-serif'],
-        serif: ['Playfair Display', 'serif'],
-        brand: ['Sora', 'sans-serif'],
+        sans: ['Plus Jakarta Sans Variable', 'sans-serif'],
+        serif: ['Playfair Display Variable', 'serif'],
+        brand: ['Sora Variable', 'sans-serif'],
       },
       colors: {
         background: 'var(--bg-primary)',

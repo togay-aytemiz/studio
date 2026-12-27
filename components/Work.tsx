@@ -9,10 +9,10 @@ import { useTranslation, Trans } from 'react-i18next';
 function SeyrindePreview({ english }: { english: boolean }) {
   return (
     <div className="absolute inset-0 overflow-hidden bg-[#ffd60a] motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105">
-      <img src="/sektorler/terzi-isler.webp" width={780} height={1688} loading="lazy" decoding="async"
+      <img loading="lazy" src="/sektorler/terzi-isler.webp" width={780} height={1688} decoding="async"
         alt={english ? 'Seyrinde job list with overdue and upcoming alterations' : 'Seyrinde’de terzinin geciken işleri ve yaklaşan teslimleri'}
         className="absolute left-[7%] top-[8%] z-10 w-[48%] rounded-[10%/5%] border-[3px] border-black shadow-xl" />
-      <img src="/sektorler/terzi.webp" width={780} height={1688} loading="lazy" decoding="async"
+      <img loading="lazy" src="/sektorler/terzi.webp" width={780} height={1688} decoding="async"
         alt={english ? 'Customer ticket showing trousers ready for pickup' : 'Paça kısaltma işinin teslime hazır olduğunu gösteren müşteri fişi'}
         className="absolute right-[8%] top-[19%] w-[34%] rotate-[5deg] rounded-[10%/5%] border-[3px] border-black shadow-lg" />
     </div>
@@ -145,12 +145,11 @@ const Work: React.FC = () => {
                 {project.id === 'seyrinde' ? (
                   <SeyrindePreview english={i18n.language.startsWith('en')} />
                 ) : (
-                  <img
+                  <img loading="lazy"
                     src={project.imageUrl}
                     alt={project.title}
                     decoding="async"
                     className={`object-cover object-top w-full h-full group-hover:scale-105 transition-all duration-700 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${project.inProgress ? 'opacity-40' : 'opacity-90 group-hover:opacity-100'}`}
-                    loading="lazy"
                   />
                 )}
 

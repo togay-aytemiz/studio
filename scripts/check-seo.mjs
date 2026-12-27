@@ -18,6 +18,7 @@ const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]
 assert.equal(urls.length, marketingPages.length * 2);
 assert.equal(new Set(sectors.map(s => s.id)).size, sectors.length);
 const titles = new Set();
+const socialImages = new Map();
 for (const pair of marketingPages) {
   for (const lang of ['tr', 'en']) {
     const { path, name } = pair[lang];
@@ -33,6 +34,8 @@ for (const pair of marketingPages) {
     const type = html.match(/<meta property="og:image:type" content="([^"]+)"/)?.[1];
     assert.ok(image?.startsWith(SITE_URL + '/'), path);
     assert.equal(type, image.endsWith('.jpg') ? 'image/jpeg' : 'image/webp', path + ' OG type');
+    assert.equal(html.match(/<meta name="twitter:image" content="([^"]+)"/)?.[1], image, path);
+    socialImages.set(image, type);
     for (const sector of sectors) {
       assert.ok(footer?.includes(`href="${sector[lang].path}"`), path + ' footer ' + sector.id);
     }
@@ -84,11 +87,28 @@ for (const pair of marketingPages) {
     }
     if (pair === marketingPages[0]) {
       assert.ok(html.includes('id="contact"'));
+      assert.doesNotMatch(html, /<h1[^>]*opacity:\s*0/, path);
+      assert.doesNotMatch(html, /fonts\.googleapis\.com/, path);
       for (const service of marketingPages.filter(page => page.projectId || page.id)) {
         assert.ok(html.includes(`href="${service[lang].path}"`), path);
       }
     }
   }
 }
+// A correct extension alone does not mean a social crawler can fetch the card.
+for (const [url, type] of socialImages) {
+  let bytes;
+  if (live) {
+    const response = await fetch(url, { redirect: 'manual' });
+    assert.equal(response.status, 200, url);
+    assert.equal(response.headers.get('content-type')?.split(';')[0], type, url);
+    bytes = Buffer.from(await response.arrayBuffer());
+  } else {
+    bytes = await readFile('dist' + new URL(url).pathname);
+  }
+  assert.ok(type === 'image/jpeg'
+    ? bytes.readUInt16BE(0) === 0xffd8
+    : bytes.toString('ascii', 8, 12) === 'WEBP', url);
+}
 if (live) assert.equal((await fetch(SITE_URL + '/missing-agens-seo-check/', { redirect: 'manual' })).status, 404);
-console.log('PASS', live ? 'live' : 'build', titles.size, 'pages, sitemap, canonical, languages, schema and contact links');
+console.log('PASS', live ? 'live' : 'build', titles.size, 'pages,', socialImages.size, 'social images, sitemap, canonical, languages, schema and contact links');
