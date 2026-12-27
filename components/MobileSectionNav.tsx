@@ -28,7 +28,6 @@ const fallbackLabels: Record<string, string> = {
 const MobileSectionNav: React.FC = () => {
     const { t } = useTranslation();
     const [activeSection, setActiveSection] = useState<string>('why-agens');
-    const [isSticky, setIsSticky] = useState(false);
     const navRef = useRef<HTMLDivElement>(null);
     const tabRefs = useRef<Map<string, HTMLButtonElement>>(new Map());
     const scrollContainerRef = useRef<HTMLDivElement>(null);
@@ -55,45 +54,25 @@ const MobileSectionNav: React.FC = () => {
         }
     }, [activeSection]);
 
-    // Intersection Observer for active section detection
+    // Pick the section under the sticky bar, including jumps between sections
+    // that are both visible. Intersection callbacks may arrive after the jump.
     useEffect(() => {
-        const observerOptions = {
-            root: null,
-            rootMargin: '-100px 0px -50% 0px',
-            threshold: 0,
+        const nav = navRef.current!;
+        const targets = sections.map(({ id }) => document.getElementById(id)).reverse();
+        const updateSection = () => {
+            if (!nav.offsetHeight) return;
+            const edge = 56 + nav.offsetHeight;
+            const current = targets.find(node => node && node.getBoundingClientRect().top <= edge);
+            if (current) setActiveSection(current.id);
         };
 
-        const observerCallback: IntersectionObserverCallback = (entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    setActiveSection(entry.target.id);
-                }
-            });
+        updateSection();
+        window.addEventListener('scroll', updateSection, { passive: true });
+        window.addEventListener('resize', updateSection);
+        return () => {
+            window.removeEventListener('scroll', updateSection);
+            window.removeEventListener('resize', updateSection);
         };
-
-        const observer = new IntersectionObserver(observerCallback, observerOptions);
-
-        sections.forEach((section) => {
-            const element = document.getElementById(section.id);
-            if (element) {
-                observer.observe(element);
-            }
-        });
-
-        return () => observer.disconnect();
-    }, []);
-
-    // Sticky detection
-    useEffect(() => {
-        const handleScroll = () => {
-            if (navRef.current) {
-                const rect = navRef.current.getBoundingClientRect();
-                setIsSticky(rect.top <= 0);
-            }
-        };
-
-        window.addEventListener('scroll', handleScroll, { passive: true });
-        return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
     // Handle tab click
@@ -130,6 +109,7 @@ const MobileSectionNav: React.FC = () => {
                                 ref={(el) => {
                                     if (el) tabRefs.current.set(section.id, el);
                                 }}
+                                aria-current={isActive ? 'location' : undefined}
                                 onClick={() => handleClick(section.id)}
                                 className={`
                   flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium tracking-wide uppercase whitespace-nowrap transition-all duration-200

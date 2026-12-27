@@ -368,15 +368,20 @@
         }
     },
     "work": {
-        "badge": "PROJELERİMİZ",
-        "title": "Neler Yaptık? <br /> <span>Gerçek Sonuçlar.</span>",
-        "subtitle": "İş ortaklarımızla birlikte hayata geçirdiğimiz projeler.",
-        "impact": "Sonuç",
-        "explore": "{{title}} sitesini incele",
+        "title": "Projelerimiz",
+        "viewAll": "Tümünü gör",
+        "details": "Detaylar",
+        "visit": "Siteyi incele",
+        "close": "Kapat",
+        "technologies": "Teknolojiler",
+        "position": "Gösterilen projeler {{range}}, toplam {{total}}",
+        "restart": "İlk projeden yeniden başlat",
+        "seyrindeLink": "Seyrinde’yi aç",
         "projects": {
             "seyrinde": {
                 "category": "Mobil iş takip uygulaması",
                 "title": "Seyrinde",
+                "summary": "Terziler ve tamir atölyeleri siparişleri, teslim günlerini ve ödemeleri telefondan takip ediyor.",
                 "solution": "Terziler, kuru temizlemeciler ve tamir atölyeleri teslim gününü ve ödemeleri telefondan takip ediyor. Müşteri, işi hazır mı diye bakmak için kendisine gönderilen dijital fişi açıyor.",
                 "bullets": [
                     "Bugün teslim edilecek işler ve geciken siparişler",
@@ -384,12 +389,13 @@
                     "Bağlantı veya QR kodla paylaşılan müşteri fişi",
                     "Telefonun ana ekranına eklenebilen web uygulaması"
                 ],
-                "open": "Seyrinde’yi aç",
-                "example": "Bir terzi, paça ölçüsünü ve teslim gününü telefonda kaydedip müşterisine fiş bağlantısını gönderir. Pantolon hazır olduğunda müşteri aynı bağlantıdan durumu görür. Terzi, Seyrinde’yi ana ekranına ekleyebilir. Müşterinin uygulama yüklemesi gerekmez."
+                "example": "Bir terzi, paça ölçüsünü ve teslim gününü telefonda kaydedip müşterisine fiş bağlantısını gönderir. Pantolon hazır olduğunda müşteri aynı bağlantıdan durumu görür. Terzi, Seyrinde’yi ana ekranına ekleyebilir. Müşterinin uygulama yüklemesi gerekmez.",
+                "open": "Seyrinde’yi aç"
             },
             "biriko": {
                 "category": "Birlikte Yaşam Uygulaması",
                 "title": "Biriko",
+                "summary": "Çiftler ev işlerini paylaşıyor, ortak takvimde plan yapıyor ve bitirdikleri işler için puan topluyor.",
                 "solution": "Çiftlerin ev işlerini ve ortak planlarını birlikte yönettiği iPhone uygulaması. Paylaşılan sorumlulukları görünür kılar; tamamlanan görevleri puanlara ve birlikte seçilen küçük ödüllere dönüştürür.",
                 "bullets": [
                     "Ortak görev listeleri ve dönüşümlü, tekrarlayan planlar",
@@ -402,6 +408,7 @@
             "askqualy": {
                 "category": "AI Müşteri İletişim Platformu",
                 "title": "AskQualy",
+                "summary": "İşletmeler dört kanaldan gelen mesajları tek kutuda topluyor ve yapay zekâ desteğiyle yanıtlıyor.",
                 "solution": "WhatsApp, Instagram, Messenger ve Telegram mesajlarını tek panelde birleştiren AI destekli müşteri iletişim platformu. İşletmenin bilgilerine göre yanıt verir, eksik bilgileri toplar ve konuşmaları müşteri niyetine göre önceliklendirir.",
                 "bullets": [
                     "Dört mesajlaşma kanalı için ortak gelen kutusu",
@@ -414,19 +421,19 @@
             "neverwane": {
                 "category": "Çok Oyunculu Rol Yapma Oyunu",
                 "title": "Neverwane Online",
+                "summary": "Tarayıcıda oynanan çok oyunculu bir macera. Kılıcını döv, Sis Adası’na yelken aç ve arkadaşlarınla zindanları keşfet.",
                 "solution": "Kıyı Köyü’nde başlayan, tarayıcıda oynanan bir macera. Oyuncular kendi silahlarını dövüyor, Sis Adası’na yelken açıyor ve arkadaşlarıyla zindanları keşfediyor.",
                 "bullets": [
                     "Kılıç, yay, asa ve hançerle dört farklı dövüş tarzı",
                     "Alev Topu için üç farklı geliştirme yolu",
                     "Toplanan cevherlerden silah üretimi",
                     "Arkadaşlarla birlikte keşfedilecek altı zindan"
-                ],
-                "open": "Neverwane sitesini incele"
+                ]
             },
             "lumiso-crm": {
-                "open": "Lumiso CRM’i incele",
                 "category": "B2B SaaS Platformu",
                 "title": "Lumiso CRM",
+                "summary": "Fotoğrafçılar çekimleri planlıyor, ödemeleri takip ediyor ve müşterilerine özel galeriler sunuyor.",
                 "solution": "Fotoğrafçılar ve stüdyolar için lead'den galeri teslimine kadar tüm müşteri yolculuğunu tek panelde yöneten SaaS. Seans planlama, proje takibi, ödeme/kapora yönetimi ve müşteri iletişimini uçtan uca birleştirir.",
                 "bullets": [
                     "Çok dilli arayüz (TR/EN) ve mobil uyumlu tasarım",
@@ -439,6 +446,7 @@
             "naapim": {
                 "category": "AI Kişisel Karar Destek Asistanı",
                 "title": "Naapim?",
+                "summary": "Kararsız kaldığın konuyu yaz. Benzer deneyimlerden yola çıkan önerilerle seçeneklerini karşılaştır.",
                 "solution": "Kullanıcının karar anındaki bağlamını anlayıp kişiselleştirilmiş içgörü üreten, anonim bir karar destek deneyimi. LLM tabanlı analiz, semantik eşleştirme ve geri dönüş akışlarıyla karar sürecini yapısal hale getirir.",
                 "bullets": [
                     "LLM entegrasyonu ile soru sınıflandırma ve analiz üretimi",
@@ -451,6 +459,7 @@
             "serviceops-platform": {
                 "category": "AI Destekli Randevu Platformu",
                 "title": "ServiceOps Platform",
+                "summary": "Hizmet işletmeleri için randevu, ödeme ve fatura takibini bir araya getiren mobil uygulama.",
                 "solution": "Hizmet veren profesyoneller için randevu, ödeme ve faturalama süreçlerini tek platformda yöneten, AI destekli operasyon sistemi. Tahsilatı garanti altına alır, no show oranını düşürür ve gelir akışını otomatikleştirir.",
                 "bullets": [
                     "Randevu iptal ve gecikme riskini öngören AI modeli",
@@ -460,11 +469,9 @@
                 ]
             }
         },
-        "inProgressLabel": "Aktif geliştirme aşamasında",
         "inProgressButton": "Devam Ediyor",
         "pauseScroll": "Otomatik kaydırmayı duraklat",
         "resumeScroll": "Otomatik kaydırmayı başlat",
-        "scrollHint": "Kaydırın veya okları kullanın.",
         "previousProject": "Önceki projeler",
         "nextProject": "Sonraki projeler",
         "projectsLabel": "Proje vitrini"

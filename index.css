@@ -103,3 +103,68 @@ body {
 .scrollbar-none::-webkit-scrollbar {
   display: none;
 }
+
+/* Project showcase */
+#work {
+  scroll-margin-top: 100px;
+  padding-block: calc(11px + clamp(18px, 3.3svh, 32px)) 64px;
+}
+
+#work :focus-visible {
+  outline: 2px solid #a5b4fc;
+  outline-offset: 2px;
+}
+
+#work :is(.work-rail, article, .work-actions > *):focus-visible {
+  outline-offset: -2px;
+}
+
+#work .work-rail {
+  margin-top: clamp(14px, 2.5svh, 26px);
+}
+
+#work .work-art {
+  aspect-ratio: 1.58;
+  margin-bottom: clamp(19px, 2.6svh, 26px);
+}
+
+#work .work-summary {
+  min-height: 3lh;
+  font-size: 1rem;
+  font-weight: 440;
+  line-height: 1.56;
+  letter-spacing: -.01em;
+}
+
+#work .work-actions {
+  margin-top: clamp(17px, 2.6svh, 23px);
+}
+
+#work .work-controls {
+  margin-top: clamp(18px, 3.4svh, 32px);
+  padding-top: 17px;
+}
+
+#work :is(button:enabled, a) {
+  cursor: pointer;
+}
+
+html:has(#work dialog[open]) {
+  overflow: hidden;
+}
+
+@media (width < 48rem) and (height <= 740px) {
+  #work { padding-top: 25px; }
+  #work .work-art { aspect-ratio: 1.84; }
+  #work .work-controls { margin-top: 17px; padding-top: 10px; }
+  #work .work-summary { font-size: .9375rem; }
+}
+
+@media (width >= 48rem) {
+  #work {
+    scroll-margin-top: var(--anchor-offset);
+    padding-block: clamp(44px, 7svh, 96px) clamp(72px, 9vw, 144px);
+  }
+  #work .work-rail { margin-top: 36px; }
+  #work .work-art { aspect-ratio: 16 / 9; }
+}

@@ -1,10 +1,10 @@
 import React, { useCallback, useEffect, useId, useRef, useState } from 'react';
+import { useInView, useReducedMotion } from 'framer-motion';
+import { ArrowLeft, ArrowRight, ArrowUpRight, ChevronRight, LayoutGrid, Pause, Play, Plus, RotateCcw, X } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import { lumisoLink } from '../shared/sectors.mjs';
 import { PROJECTS } from '../constants';
-import ScrollReveal from './ScrollReveal';
-import { motion, useInView, useReducedMotion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, ArrowUpRight, ExternalLink, Pause, Play } from 'lucide-react';
-import { useTranslation, Trans } from 'react-i18next';
+import type { ProjectItem } from '../types';
 
 function SeyrindePreview({ english }: { english: boolean }) {
   return (
@@ -19,289 +19,240 @@ function SeyrindePreview({ english }: { english: boolean }) {
   );
 }
 
-const controlClass = 'inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-white transition-colors hover:border-indigo-400 hover:bg-indigo-500/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-white/15 disabled:hover:bg-transparent motion-reduce:transition-none';
+const total = PROJECTS.length;
+const number = (n: number) => String(n).padStart(2, '0');
+const controlClass = 'grid size-11 place-items-center rounded-full border border-white/20 transition-colors enabled:hover:bg-white/10 disabled:opacity-30';
 
-const Work: React.FC = () => {
+function ProjectLink({ project }: { project: ProjectItem }) {
+  const { t, i18n } = useTranslation();
+  const english = i18n.resolvedLanguage === 'en';
+  let href = project.projectUrl;
+  if (!href) return <span className="text-sm text-slate-300">{t('work.inProgressButton')}</span>;
+  if (project.id === 'lumiso-crm' && english) href = lumisoLink('en');
+  if (project.id === 'neverwane') href += english ? '?lang=en' : '?lang=tr';
+
+  const label = t(project.id === 'seyrinde' ? 'work.seyrindeLink' : 'work.visit');
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer"
+      aria-label={project.id === 'seyrinde' ? t('work.projects.seyrinde.open') : `${label} · ${project.title}`}
+      className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#5138f6] px-[22px] text-white transition-colors hover:bg-indigo-600 max-[360px]:px-4">
+      {label} <ArrowUpRight size={18} aria-hidden />
+    </a>
+  );
+}
+
+function ProjectDetails({ project }: { project: ProjectItem }) {
+  const { t } = useTranslation();
+  const key = `work.projects.${project.id}`;
+  const bullets = t(`${key}.bullets`, { returnObjects: true }) as string[];
+  return (
+    <div className="px-5 pb-6 sm:px-7">
+      <p className="mb-3 text-sm font-semibold text-indigo-300">{t(`${key}.category`)}</p>
+      <p className="leading-relaxed text-slate-200">{t(`${key}.solution`)}</p>
+      <ul className="my-5 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-slate-300 marker:text-indigo-400">
+        {bullets.map(bullet => <li key={bullet}>{bullet}</li>)}
+      </ul>
+      <h4 className="border-t border-white/10 pt-5 font-semibold">{t('work.technologies')}</h4>
+      <ul className="mt-3 flex flex-wrap gap-2 text-sm text-slate-200" lang="en">
+        {project.stack.map(tech => <li className="rounded-md bg-white/[.07] px-2.5 py-1" key={tech}>{tech}</li>)}
+      </ul>
+      <div className="mt-6 text-[15px] font-semibold"><ProjectLink project={project} /></div>
+    </div>
+  );
+}
+
+export default function Work() {
   const { t, i18n } = useTranslation();
   const railRef = useRef<HTMLDivElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
   const railId = useId();
-  const hintId = useId();
+  const dialogTitle = useId();
   const reduceMotion = useReducedMotion();
   const inView = useInView(railRef, { amount: 0.3 });
   const [playing, setPlaying] = useState(true);
   const [hovered, setHovered] = useState(false);
-  const [canScroll, setCanScroll] = useState({ previous: false, next: false });
+  const [panel, setPanel] = useState<'all' | ProjectItem | null>(null);
+  const [{ first, last }, setRange] = useState({ first: 0, last: 0 });
+  const atEnd = last === total - 1;
 
   useEffect(() => {
-    const rail = railRef.current;
-    if (!rail) return;
-
-    const updateControls = () => {
-      const end = rail.scrollWidth - rail.clientWidth;
-      setCanScroll({ previous: rail.scrollLeft > 2, next: rail.scrollLeft < end - 2 });
+    const rail = railRef.current!;
+    const [card, next] = Array.from(rail.children) as HTMLElement[];
+    if (!next) return;
+    const update = () => {
+      const step = next.offsetLeft - card.offsetLeft;
+      if (!step) return;
+      const count = Math.max(1, Math.round(rail.clientWidth / step));
+      const start = Math.max(0, Math.min(total - count, Math.round(rail.scrollLeft / step)));
+      const end = start + count - 1;
+      setRange(old => old.first === start && old.last === end ? old : { first: start, last: end });
     };
-    updateControls();
-    rail.addEventListener('scroll', updateControls, { passive: true });
-    const observer = new ResizeObserver(updateControls);
+    update();
+    rail.addEventListener('scroll', update, { passive: true });
+    const observer = new ResizeObserver(update);
     observer.observe(rail);
-    for (const card of rail.children) observer.observe(card);
+    observer.observe(card);
     return () => {
-      rail.removeEventListener('scroll', updateControls);
+      rail.removeEventListener('scroll', update);
       observer.disconnect();
     };
   }, []);
 
-  const scrollProjects = useCallback((direction: 'previous' | 'next') => {
-    const rail = railRef.current;
-    if (!rail) return;
-    const positions = Array.from(rail.children, card => (card as HTMLElement).offsetLeft);
-    const target = direction === 'next'
-      ? positions.find(position => position > rail.scrollLeft + 2) ?? rail.scrollWidth
-      : positions.reverse().find(position => position < rail.scrollLeft - 2) ?? 0;
-    rail.scrollTo({ left: target, behavior: reduceMotion ? 'auto' : 'smooth' });
+  const goTo = useCallback((index: number, instant = false) => {
+    const rail = railRef.current!;
+    const target = rail.children[index] as HTMLElement;
+    if (target) rail.scrollTo({ left: target.offsetLeft, behavior: reduceMotion || instant ? 'auto' : 'smooth' });
   }, [reduceMotion]);
 
   useEffect(() => {
-    if (reduceMotion || !inView || !playing || hovered || !canScroll.next) return;
+    if (!inView || reduceMotion || !playing || hovered || atEnd || panel) return;
     const timer = window.setInterval(() => {
-      if (!document.hidden) scrollProjects('next');
+      if (!document.hidden) goTo(first + 1);
     }, 5000);
     return () => window.clearInterval(timer);
-  }, [reduceMotion, inView, playing, hovered, canScroll.next, scrollProjects]);
+  }, [inView, reduceMotion, playing, hovered, atEnd, panel, first, goTo]);
+
+  useEffect(() => {
+    if (panel) dialogRef.current?.showModal();
+  }, [panel]);
 
   const pause = () => setPlaying(false);
-  const toggleLabel = t(playing ? 'work.pauseScroll' : 'work.resumeScroll');
+  const move = (index: number) => {
+    pause();
+    goTo(index);
+  };
 
   const handleRailKeyDown = (event: React.KeyboardEvent<HTMLDivElement>) => {
     if (event.target !== event.currentTarget) return;
-    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    const destinations: Record<string, number> = {
+      ArrowLeft: first - 1, ArrowRight: first + 1, Home: 0, End: total - 1
+    };
+    if (Object.hasOwn(destinations, event.key)) {
       event.preventDefault();
-      scrollProjects(event.key === 'ArrowLeft' ? 'previous' : 'next');
-    } else if (event.key === 'Home' || event.key === 'End') {
-      event.preventDefault();
-      const rail = railRef.current;
-      rail?.scrollTo({ left: event.key === 'Home' ? 0 : rail.scrollWidth, behavior: reduceMotion ? 'auto' : 'smooth' });
+      move(destinations[event.key]);
     }
   };
 
-  const projectLink = (project: typeof PROJECTS[number]) => {
-    const english = i18n.resolvedLanguage === 'en';
-    if (project.id === 'lumiso-crm' && english) return lumisoLink('en');
-    if (project.id === 'neverwane') return `${project.projectUrl}?lang=${english ? 'en' : 'tr'}`;
-    return project.projectUrl;
+  const selectProject = (index: number) => {
+    dialogRef.current?.close();
+    goTo(index, true);
+    const card = railRef.current!.children[index] as HTMLElement;
+    card.focus({ preventScroll: true });
+    card.closest('section')?.scrollIntoView({ block: 'start' });
   };
 
-  return (
-    <section id="work" className="cv-auto py-8 md:py-40 bg-slate-950 scroll-mt-32 md:scroll-mt-24">
-      <div className="container mx-auto px-6">
-        <ScrollReveal width="100%">
-          <div className="mb-20 max-w-3xl">
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-2.5 h-2.5 bg-indigo-500 rounded-sm"></div>
-              <span className="text-xs font-bold tracking-widest text-slate-500 dark:text-slate-400 uppercase">{t('work.badge')}</span>
-            </div>
-            <div className="w-full h-px bg-slate-200 dark:bg-white/10 mb-8"></div>
-            <h2 className="text-4xl md:text-5xl font-medium text-slate-900 dark:text-white mb-6 tracking-tight leading-[1.1] font-serif">
-              <Trans
-                i18nKey="work.title"
-                components={{
-                  br: <br />,
-                  span: <span className="text-indigo-400" />
-                }}
-              />
-            </h2>
-            <p className="text-sm md:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-              {t('work.subtitle')}
-            </p>
-          </div>
-        </ScrollReveal>
+  const toggleLabel = t(atEnd ? 'work.restart' : playing ? 'work.pauseScroll' : 'work.resumeScroll');
+  const range = first === last ? number(first + 1) : `${number(first + 1)}–${number(last + 1)}`;
 
-        <div className="mb-3 flex items-center justify-between gap-4">
-          <p id={hintId} className="text-sm leading-relaxed text-slate-400">
-            {t('work.scrollHint')}
-          </p>
-          <div className="flex shrink-0 gap-2">
-            {!reduceMotion && (
-              <button
-                type="button"
-                aria-label={toggleLabel}
-                title={toggleLabel}
-                aria-controls={railId}
-                disabled={!canScroll.next}
-                onClick={() => setPlaying(active => !active)}
-                className={controlClass}
-              >
-                {playing ? <Pause size={18} aria-hidden /> : <Play size={18} aria-hidden />}
-              </button>
-            )}
-            <button
-              type="button"
-              aria-label={t('work.previousProject')}
-              aria-controls={railId}
-              disabled={!canScroll.previous}
-              onClick={() => { pause(); scrollProjects('previous'); }}
-              onFocus={pause}
-              className={controlClass}
-            >
-              <ArrowLeft size={20} aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              aria-label={t('work.nextProject')}
-              aria-controls={railId}
-              disabled={!canScroll.next}
-              onClick={() => { pause(); scrollProjects('next'); }}
-              onFocus={pause}
-              className={controlClass}
-            >
-              <ArrowRight size={20} aria-hidden="true" />
-            </button>
-          </div>
+  return (
+    <section id="work" className="cv-auto bg-[#020617] text-slate-50">
+      <div className="container mx-auto px-[21px] md:px-6">
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="font-serif text-[clamp(30px,9vw,37px)] leading-[1.18] font-[520] tracking-[-.04em] md:text-5xl">
+            {t('work.title')}<span className="text-[#938dff]">.</span>
+          </h2>
+          <button type="button" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-[550] text-[#c5c7e5] hover:text-white md:text-base"
+            aria-haspopup="dialog" onClick={() => { pause(); setPanel('all'); }}>
+            <LayoutGrid size={16} aria-hidden /> {t('work.viewAll')}
+          </button>
         </div>
-        <div
-          ref={railRef}
-          id={railId}
-          role="region"
-          aria-label={t('work.projectsLabel')}
-          aria-describedby={hintId}
-          tabIndex={0}
-          onKeyDown={handleRailKeyDown}
-          onFocus={pause}
-          onPointerDown={pause}
-          onMouseEnter={() => setHovered(true)}
-          onMouseLeave={() => setHovered(false)}
+
+        <div ref={railRef} id={railId} role="region" aria-label={t('work.projectsLabel')} tabIndex={0}
+          onKeyDown={handleRailKeyDown} onFocus={pause} onPointerDown={pause}
+          onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}
           onWheel={event => { if (event.deltaX || event.shiftKey) pause(); }}
-          className="relative flex items-stretch gap-6 overflow-x-auto overscroll-x-contain snap-x snap-mandatory py-3 md:gap-8 rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-indigo-400 scrollbar-none"
-        >
-          {PROJECTS.map((project, index) => (
-            <motion.article
-              key={project.id}
-              aria-labelledby={`project-${project.id}-title`}
-              initial={reduceMotion || index >= 3 ? false : { opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: reduceMotion ? 0 : 0.5, delay: reduceMotion ? 0 : index * 0.1 }}
-              className="group flex shrink-0 basis-[85%] snap-start flex-col bg-[#080c16] border border-white/5 rounded-3xl overflow-hidden hover:border-indigo-500/30 transition-all duration-500 hover:shadow-2xl hover:shadow-indigo-500/10 hover:-translate-y-2 md:basis-[calc((100%_-_2rem)/2)] lg:basis-[calc((100%_-_4rem)/3)] motion-reduce:transition-none motion-reduce:transform-none"
-            >
-              {/* Image Section */}
-              <div className="relative aspect-[16/9] overflow-hidden bg-slate-900">
+          className="work-rail scrollbar-none relative flex snap-x snap-mandatory gap-6 overflow-x-auto overscroll-x-contain md:gap-8">
+          {PROJECTS.map(project => (
+            <article key={project.id} aria-labelledby={`project-${project.id}-title`} tabIndex={-1}
+              className="group flex min-w-0 shrink-0 basis-full snap-start flex-col md:basis-[calc((100%_-_2rem)/2)] lg:basis-[calc((100%_-_4rem)/3)]">
+              <div className="work-art relative isolate overflow-hidden rounded-[17px] bg-[#11152b] after:absolute after:inset-0 after:rounded-[inherit] after:inset-ring after:inset-ring-white/10">
                 {project.id === 'seyrinde' ? (
                   <SeyrindePreview english={i18n.language.startsWith('en')} />
                 ) : (
-                  <img loading="lazy"
-                    src={project.imageUrl}
-                    alt={project.title}
-                    decoding="async"
-                    className={`object-cover object-top w-full h-full group-hover:scale-105 transition-all duration-700 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${project.inProgress ? 'opacity-40' : 'opacity-90 group-hover:opacity-100'}`}
-                  />
-                )}
-
-                {/* In Progress Badge */}
-                {project.inProgress && (
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="px-4 py-2 bg-gradient-to-r from-indigo-600/90 to-purple-600/90 backdrop-blur-sm rounded-full border border-white/20 shadow-lg">
-                      <div className="flex items-center gap-2">
-                        <span className="relative flex h-2 w-2">
-                          <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
-                          <span className="relative inline-flex rounded-full h-2 w-2 bg-white"></span>
-                        </span>
-                        <span className="text-xs font-semibold text-white tracking-wide">{t('work.inProgressLabel')}</span>
-                      </div>
-                    </div>
-                  </div>
-                )}
-
-                {/* Top Right Arrow */}
-                <div className="absolute top-4 right-4 w-10 h-10 bg-white/10 backdrop-blur-md rounded-full flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform translate-y-2 group-hover:translate-y-0 motion-reduce:transform-none motion-reduce:transition-none">
-                  <ArrowUpRight size={20} />
-                </div>
-              </div>
-
-              {/* Content Section */}
-              <div className="p-6 md:p-8 flex flex-col flex-grow">
-                {/* Header */}
-                <div className="mb-3 md:mb-4">
-                  <span className="text-[10px] font-bold tracking-widest text-indigo-400 uppercase mb-2 md:mb-3 block border border-indigo-500/20 bg-indigo-500/5 w-fit px-2 py-0.5 rounded">
-                    {t(`work.projects.${project.id}.category`)}
-                  </span>
-                  <h3 id={`project-${project.id}-title`} className="text-base md:text-lg font-bold text-white group-hover:text-indigo-200 transition-colors">
-                    {t(`work.projects.${project.id}.title`)}
-                  </h3>
-                </div>
-
-                {/* Description (Solution) */}
-                <p className="text-slate-400 text-sm leading-relaxed mb-4 md:mb-6">
-                  {t(`work.projects.${project.id}.solution`)}
-                </p>
-
-                {/* Bullet Points - If available */}
-                {(() => {
-                  const bullets = t(`work.projects.${project.id}.bullets`, { returnObjects: true });
-                  if (Array.isArray(bullets) && bullets.length > 0) {
-                    return (
-                      <ul className="space-y-2 mb-6 flex-grow">
-                        {bullets.map((bullet: string, idx: number) => (
-                          <li key={idx} className="flex items-start gap-2.5 text-slate-400 text-sm">
-                            <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 mt-1.5 shrink-0"></span>
-                            <span>{bullet}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    );
-                  }
-                  return <div className="flex-grow" />;
-                })()}
-
-                {/* Tech Stack */}
-                <div className="flex flex-wrap gap-2 pt-4 md:pt-6 border-t border-white/5">
-                  {project.stack.map((tech) => (
-                    <span
-                      key={tech}
-                      lang="en"
-                      className="px-2.5 py-1 bg-slate-900 text-slate-500 text-[10px] font-bold uppercase tracking-wider rounded border border-white/5"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-
-                {/* Explore Button - If projectUrl exists */}
-                {project.projectUrl && (
-                  <div className="mt-6 flex justify-end">
-                    <a
-                      href={projectLink(project)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium rounded-full transition-all shadow-lg shadow-indigo-500/20 hover:shadow-indigo-500/30"
-                    >
-                      <span>{t(`work.projects.${project.id}.open`, { defaultValue: t('work.explore', { title: t(`work.projects.${project.id}.title`) }) })}</span>
-                      <ExternalLink size={16} />
-                    </a>
-                  </div>
-                )}
-
-                {/* In Progress Button - If project is in progress */}
-                {project.inProgress && !project.projectUrl && (
-                  <div className="mt-6 flex justify-end">
-                    <button
-                      disabled
-                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-700/50 text-slate-400 text-sm font-medium rounded-full cursor-not-allowed border border-white/5"
-                    >
-                      <span className="relative flex h-2 w-2">
-                        <span className="animate-ping motion-reduce:animate-none absolute inline-flex h-full w-full rounded-full bg-slate-400 opacity-75"></span>
-                        <span className="relative inline-flex rounded-full h-2 w-2 bg-slate-400"></span>
-                      </span>
-                      <span>{t('work.inProgressButton')}</span>
-                    </button>
-                  </div>
+                  <img loading="lazy" decoding="async" src={project.imageUrl} alt={project.title}
+                    className={`size-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.025] ${project.id === 'neverwane' ? 'object-center' : 'object-top'}`} />
                 )}
               </div>
-            </motion.article>
+              <h3 id={`project-${project.id}-title`} className="mb-[9px] text-[clamp(22px,6.6vw,28px)] leading-[1.22] font-[720] tracking-[-.036em] text-[#fafbfd] md:text-2xl xl:text-[28px]">
+                {t(`work.projects.${project.id}.title`)}
+              </h3>
+              <p className="work-summary grow text-pretty text-[#b7c1d6]">{t(`work.projects.${project.id}.summary`)}</p>
+              <div className="work-actions flex flex-wrap items-center gap-x-6 gap-y-1 text-[15px] font-semibold max-[360px]:gap-x-3">
+                <ProjectLink project={project} />
+                <button type="button" aria-haspopup="dialog" aria-label={`${t('work.details')} · ${project.title}`}
+                  onClick={() => { pause(); setPanel(project); }}
+                  className="inline-flex min-h-12 items-center gap-2 text-[#e5e9ff] hover:text-white">
+                  {t('work.details')} <Plus size={17} className="text-[#b9b5fe]" aria-hidden />
+                </button>
+              </div>
+            </article>
           ))}
         </div>
+
+        <div className="work-controls flex items-center justify-between gap-2 border-t border-[#bbc7f22e]">
+          <div className="flex items-center gap-[9px] text-[15px] font-[560] tracking-[.02em] text-[#9da9c3] tabular-nums">
+            <span className="sr-only" aria-live={playing && !reduceMotion ? 'off' : 'polite'}>{t('work.position', { range, total })}</span>
+            <strong aria-hidden className="text-[#f6f7ff]">{range}</strong>
+            <span aria-hidden className="h-[3px] w-[clamp(40px,16vw,70px)] overflow-hidden rounded-full bg-[#26324c] md:w-28">
+              <span className="block h-full rounded-full bg-[#817aff] motion-safe:transition-[width]" style={{ width: `${(last + 1) / total * 100}%` }} />
+            </span>
+            <span aria-hidden>{number(total)}</span>
+          </div>
+          <div className="flex gap-[9px]">
+            {!reduceMotion && (
+              <button type="button" title={toggleLabel} aria-label={toggleLabel} aria-controls={railId}
+                className="grid size-11 place-items-center rounded-full text-[#ced5ea] hover:bg-white/10"
+                onClick={() => {
+                  if (atEnd) goTo(0, true);
+                  setPlaying(atEnd || !playing);
+                }}>
+                {atEnd ? <RotateCcw size={18} aria-hidden /> : playing ? <Pause size={18} aria-hidden /> : <Play size={18} aria-hidden />}
+              </button>
+            )}
+            <button type="button" aria-label={t('work.previousProject')} aria-controls={railId} disabled={first === 0}
+              onFocus={pause} onClick={() => move(first - 1)} className={controlClass}>
+              <ArrowLeft size={20} aria-hidden />
+            </button>
+            <button type="button" aria-label={t('work.nextProject')} aria-controls={railId} disabled={atEnd}
+              onFocus={pause} onClick={() => move(first + 1)} className={controlClass}>
+              <ArrowRight size={20} aria-hidden />
+            </button>
+          </div>
+        </div>
       </div>
+
+      <dialog ref={dialogRef} aria-labelledby={dialogTitle} onClose={() => setPanel(null)}
+        onClick={event => { if (event.target === event.currentTarget) event.currentTarget.close(); }}
+        className="m-auto max-h-[88dvh] w-[min(32rem,calc(100%-1.5rem))] overscroll-contain rounded-2xl border border-white/15 bg-slate-950 text-slate-50 shadow-xl backdrop:bg-black/70">
+        {panel && (
+          <div>
+            <div className="sticky top-0 z-10 flex items-center justify-between gap-3 bg-slate-950 py-4 pr-3 pl-5 sm:pl-7">
+              <h3 id={dialogTitle} className="text-xl font-bold tracking-tight">
+                {panel === 'all' ? t('work.title') : panel.title}
+              </h3>
+              <button type="button" className={controlClass} aria-label={t('work.close')} onClick={() => dialogRef.current?.close()}>
+                <X size={20} aria-hidden />
+              </button>
+            </div>
+            {panel === 'all' ? (
+              <ul className="divide-y divide-white/10 px-3 pb-3">
+                {PROJECTS.map((project, index) => (
+                  <li key={project.id}>
+                    <button type="button" className="flex w-full items-center gap-3 rounded-lg px-2 py-3 text-left hover:bg-white/5" onClick={() => selectProject(index)}>
+                      <img src={project.imageUrl} alt="" className="h-11 w-[68px] rounded-md object-cover object-top" />
+                      <span className="grow">
+                        <span className="block font-semibold">{project.title}</span>
+                        <span className="block text-sm text-slate-400">{t(`work.projects.${project.id}.category`)}</span>
+                      </span>
+                      <ChevronRight size={18} aria-hidden className="shrink-0 text-indigo-300" />
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : <ProjectDetails project={panel} />}
+          </div>
+        )}
+      </dialog>
     </section>
   );
-};
-
-export default Work;
+}

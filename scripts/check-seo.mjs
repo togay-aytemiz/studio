@@ -52,7 +52,17 @@ for (const pair of marketingPages) {
       assert.ok(main?.includes('href="https://app.seyrinde.com/"'), path);
       if (pair === marketingPages[0]) {
         const projects = [...main.matchAll(/<article[^>]*aria-labelledby="project-(.*?)-title"/g)];
+        const { work } = JSON.parse(await readFile(`src/locales/${lang}/translation.json`, 'utf8'));
+        assert.deepEqual(projects.map(match => match[1]), Object.keys(work.projects), path);
         assert.deepEqual(projects.slice(0, 4).map(match => match[1]), ['seyrinde', 'biriko', 'askqualy', 'neverwane'], path);
+        assert.ok(main.includes(work.viewAll), path);
+        for (const match of projects) {
+          const id = match[1];
+          const card = main.slice(match.index).split('</article>')[0];
+          assert.ok(card.includes(work.projects[id].summary), path + ' summary ' + id);
+          assert.ok(card.includes('aria-haspopup="dialog"') && card.includes(work.details), path + ' details ' + id);
+          assert.equal(card.includes('<a '), id !== 'serviceops-platform', path + ' link ' + id);
+        }
         const neverwane = main.slice(projects[3].index).split('</article>')[0];
         assert.ok(neverwane.includes('src="/Neverwane.webp"') && neverwane.includes('Neverwane Online'), path);
         assert.ok(neverwane.includes(`href="https://neverwane.online/?lang=${lang}"`), path);
