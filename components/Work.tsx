@@ -6,6 +6,19 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowLeft, ArrowRight, ArrowUpRight, ExternalLink } from 'lucide-react';
 import { useTranslation, Trans } from 'react-i18next';
 
+function SeyrindePreview({ english }: { english: boolean }) {
+  return (
+    <div className="absolute inset-0 overflow-hidden bg-[#ffd60a] motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105">
+      <img src="/sektorler/terzi-isler.webp" width={780} height={1688} loading="lazy" decoding="async"
+        alt={english ? 'Seyrinde job list with overdue and upcoming alterations' : 'Seyrinde’de terzinin geciken işleri ve yaklaşan teslimleri'}
+        className="absolute left-[7%] top-[8%] z-10 w-[48%] rounded-[10%/5%] border-[3px] border-black shadow-xl" />
+      <img src="/sektorler/terzi.webp" width={780} height={1688} loading="lazy" decoding="async"
+        alt={english ? 'Customer ticket showing trousers ready for pickup' : 'Paça kısaltma işinin teslime hazır olduğunu gösteren müşteri fişi'}
+        className="absolute right-[8%] top-[19%] w-[34%] rotate-[5deg] rounded-[10%/5%] border-[3px] border-black shadow-lg" />
+    </div>
+  );
+}
+
 const Work: React.FC = () => {
   const { t, i18n } = useTranslation();
   const railRef = useRef<HTMLDivElement>(null);
@@ -129,13 +142,17 @@ const Work: React.FC = () => {
             >
               {/* Image Section */}
               <div className="relative aspect-[16/9] overflow-hidden bg-slate-900">
-                <img
-                  src={project.imageUrl}
-                  alt={project.title}
-                  decoding="async"
-                  className={`${project.id === 'seyrinde' ? 'object-contain bg-[#ffd60a]' : 'object-cover object-top'} w-full h-full group-hover:scale-105 transition-all duration-700 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${project.inProgress ? 'opacity-40' : 'opacity-90 group-hover:opacity-100'}`}
-                  loading="lazy"
-                />
+                {project.id === 'seyrinde' ? (
+                  <SeyrindePreview english={i18n.language.startsWith('en')} />
+                ) : (
+                  <img
+                    src={project.imageUrl}
+                    alt={project.title}
+                    decoding="async"
+                    className={`object-cover object-top w-full h-full group-hover:scale-105 transition-all duration-700 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${project.inProgress ? 'opacity-40' : 'opacity-90 group-hover:opacity-100'}`}
+                    loading="lazy"
+                  />
+                )}
 
                 {/* In Progress Badge */}
                 {project.inProgress && (

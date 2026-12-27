@@ -41,7 +41,12 @@ for (const pair of marketingPages) {
     if (pair.id === 'fotograf') assert.ok(html.includes('id="lumiso"'), path);
     if (pair === marketingPages[0] || pair.tr.path === '/mobil-uygulama-gelistirme/') {
       const main = html.match(/<main[^>]*>.*?<\/main>/s)?.[0];
-      assert.ok(main?.includes('src="/Seyrinde.jpg"') && main.includes('href="https://app.seyrinde.com/"'), path);
+      assert.ok(main?.includes('href="https://app.seyrinde.com/"'), path);
+      if (pair === marketingPages[0]) {
+        assert.match(main, /src="\/sektorler\/terzi-isler\.webp".*?src="\/sektorler\/terzi\.webp"/s, path);
+      } else {
+        assert.ok(main.includes('src="/Seyrinde.jpg"'), path);
+      }
     }
     assert.ok(urls.includes(SITE_URL + path), path);
     assert.ok(html.includes(`<html lang="${lang}"`), path);
