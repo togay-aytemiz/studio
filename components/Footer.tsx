@@ -52,7 +52,7 @@ const Footer: React.FC = () => {
       { label: t('footer.services.ourProcess'), href: '#process' },
       { label: t('nav.expertise'), href: '#services' },
       { label: t('footer.services.contact'), href: '#contact' },
-      ...(!isEnglishRoute ? [{ label: 'Rehberler', href: '/rehberler/' }, { label: 'Araçlar', href: '/araclar/' }] : []),
+      ...(!isEnglishRoute ? [{ label: 'Proje hikâyeleri', href: '/projeler/' }, { label: 'Rehberler', href: '/rehberler/' }, { label: 'Araçlar', href: '/araclar/' }] : []),
       { label: 'Seyrinde', href: 'https://app.seyrinde.com/' },
       { label: 'Lumiso CRM', href: lumisoLink(lang) },
     ],
@@ -82,7 +82,7 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 md:gap-12 lg:gap-8 mb-10 md:mb-16">
 
           {/* Brand Column */}
-          <div className="lg:col-span-5 flex flex-col gap-4 md:gap-6">
+          <div className="lg:col-span-4 flex flex-col gap-4 md:gap-6">
             <div className="flex items-center gap-2 md:gap-3 mb-1 md:mb-2">
               <div className="w-6 h-6 md:w-8 md:h-8 flex items-center justify-center">
                 <img src="/A.svg" width={18} height={20} alt="Agens Logo" className="w-full h-full invert" />
@@ -109,7 +109,7 @@ const Footer: React.FC = () => {
           </div>
 
           {/* Links Column 1 */}
-          <div className="lg:col-span-2 lg:col-start-7">
+          <div className="lg:col-span-2">
             <h4 className="text-white font-bold mb-4 md:mb-6 text-sm md:text-base">{t('footer.explore')}</h4>
             <ul className="space-y-3 md:space-y-4">
               {footerLinks.company.map((link) => (
@@ -128,9 +128,9 @@ const Footer: React.FC = () => {
           </div>
 
           {/* Links Column 2 */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-4">
             <h4 className="text-white font-bold mb-4 md:mb-6 text-sm md:text-base">{t('footer.expertise')}</h4>
-            <ul className="space-y-3 md:space-y-4">
+            <ul className="grid grid-cols-2 gap-x-5 gap-y-3 md:gap-y-4">
               {footerLinks.services.map((link) => (
                 <li key={link.label}>
                   <a

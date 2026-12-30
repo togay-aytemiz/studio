@@ -88,7 +88,7 @@ const Expertise: React.FC = () => {
                         </p>
                     </div>
                 </ScrollReveal>
-                <div className="mt-7 flex flex-wrap gap-x-8 gap-y-4">
+                <div className="mt-7 grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
                     {services.map(service => (
                         <a key={service[language].path} href={service[language].path}
                            className="inline-flex items-center gap-1 font-medium text-indigo-300 hover:text-white">

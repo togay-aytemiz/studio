@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { ArrowUpRight, ArrowRight, PanelsTopLeft, Smartphone, Blocks, Timer, Sheet, ListChecks } from 'lucide-react';
+import { ArrowUpRight, PanelsTopLeft, Smartphone, Blocks, Timer, Sheet, ListChecks } from 'lucide-react';
+import RelatedLinks, { serviceLink, storyLinks } from '../components/RelatedLinks';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FooterCta from '../components/FooterCta';
@@ -17,6 +18,15 @@ const hub = {
   title: 'İşletmeler için ücretsiz araçlar',
   description: 'Proje bütçenizi hesaplayın, sitenizde hangi özelliklere ihtiyaç duyduğunuzu belirleyin veya işlerinizi Excel’de takip edin. Üyelik gerekmez.'
 };
+const examples = {
+  [toolSlugs.web]: ['lumiso-crm', '/kurumsal-web-sitesi/'],
+  [toolSlugs.mobile]: ['biriko', '/mobil-uygulama-gelistirme/'],
+  [toolSlugs.software]: ['lumiso-crm', '/musteri-portali/'],
+  [toolSlugs.roi]: ['askqualy', '/is-surecleri-otomasyonu/'],
+  [toolSlugs.excel]: ['seyrinde', '/yazilim-modernizasyonu/'],
+  [toolSlugs.needs]: ['askqualy', '/kurumsal-web-sitesi/']
+};
+
 const tools = [
   {
     slug: toolSlugs.web, icon: PanelsTopLeft, title: toolTitles[toolSlugs.web],
@@ -59,6 +69,7 @@ const tools = [
 export default function Tools() {
   const slug = useLocation().pathname.split('/')[2];
   const tool = tools.find(item => item.slug === slug);
+  const [project, service] = examples[slug] ?? [];
   const meta = tool || hub;
   const path = tool ? toolRoot + tool.slug + '/' : toolRoot;
   const guide = Object.keys(toolByGuide).find(key => toolByGuide[key] === tool?.slug);
@@ -77,7 +88,9 @@ export default function Tools() {
         <section className="mt-12 max-w-3xl">
           <h2 className="font-serif text-3xl">Uygulama örneği</h2>
           <p className="my-4 text-lg leading-relaxed text-slate-300">{tool.tip}</p>
-          <a href={guidePath(guide)} className="inline-flex items-center gap-2 text-indigo-200 hover:underline">{tool.link} <ArrowRight size={18} aria-hidden /></a>
+          <RelatedLinks label="Rehber, proje ve hizmet" links={[
+            [guidePath(guide), tool.link], storyLinks[project], serviceLink(service)
+          ]} />
         </section>
         <h2 className="mt-16 font-serif text-3xl">Diğer ücretsiz araçlar</h2>
       </div>}

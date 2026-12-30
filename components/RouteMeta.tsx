@@ -1,3 +1,5 @@
+import { storyImage } from '../constants';
+import { stories, storyHub } from '../shared/stories.mjs';
 import { findPage } from '../shared/routes.mjs';
 import { getDemoSlugFromHost } from '../demos/host';
 import { SITE_URL, CONTACT_EMAIL } from '../shared/site.mjs';
@@ -97,6 +99,9 @@ const siteData = [
 
 function setHead(meta: MetaConfig, canonical: string, type: 'article' | 'website') {
     upsertMetaTag('property', 'og:type', type);
+    if (canonical.startsWith(SITE_URL + storyHub.path)) {
+      document.head.querySelectorAll('meta[property="og:image:width"], meta[property="og:image:height"]').forEach(tag => tag.remove());
+    }
     document.title = meta.title;
     upsertMetaTag('name', 'description', meta.description);
     upsertMetaTag('property', 'og:title', meta.ogTitle);
@@ -119,17 +124,17 @@ function setSchema(graph: object[]) {
     document.head.appendChild(schema);
 }
 
-export function setResourceHead(path: string, title: string, description: string, type: 'Article' | 'CollectionPage' | 'WebPage', category?: string) {
+export function setResourceHead(path: string, title: string, description: string, type: 'Article' | 'CollectionPage' | 'WebPage', category?: string, image?: string) {
   document.head.querySelectorAll('link[rel="alternate"][hreflang], #agens-schema, link[rel="preload"][href^="/herobg"]').forEach(tag => tag.remove());
   const canonical = SITE_URL + path;
-  const meta = { ...META_BY_LANG.tr.home, title: title + ' | Agens', description, ogTitle: title, ogDescription: description };
+  const meta = { ...META_BY_LANG.tr.home, ogImage: image ? SITE_URL + image : META_BY_LANG.tr.home.ogImage, title: title + ' | Agens', description, ogTitle: title, ogDescription: description };
   setHead(meta, canonical, type === 'Article' ? 'article' : 'website');
   const graph: object[] = [...siteData];
   if (type === 'Article') {
     graph.push({
       '@type': 'Article', headline: title, description, url: canonical, mainEntityOfPage: canonical,
       author: organization, publisher: organization, image: meta.ogImage, articleSection: category,
-      inLanguage: 'tr', datePublished: '2026-12-27'
+      inLanguage: 'tr', datePublished: path.startsWith(storyHub.path) ? '2026-12-30' : '2026-12-27'
     });
   } else {
     graph.push({
@@ -157,6 +162,17 @@ const RouteMeta = () => {
   useEffect(() => {
     if (/^\/(rehberler|araclar)(\/|$)/.test(pathname)) return;
     document.head.querySelectorAll('link[rel="alternate"][hreflang], #agens-schema').forEach(tag => tag.remove());
+    const path = pathname.replace(/\/+$/, '') + '/';
+    if (path === storyHub.path) {
+      setResourceHead(path, storyHub.title, storyHub.description, 'CollectionPage');
+      return;
+    }
+    const story = stories.find(item => item.path === path);
+    if (story) {
+      const image = storyImage(story.projectId);
+      setResourceHead(path, story.title, story.description, 'Article', 'Proje hikâyeleri', image);
+      return;
+    }
     if (!page) return;
 
     // Prerender serializes this head before the browser loads the published page.

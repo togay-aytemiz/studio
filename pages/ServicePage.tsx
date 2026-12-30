@@ -1,5 +1,7 @@
 import React from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import RelatedLinks, { serviceLink, storyLinks, toolLink } from '../components/RelatedLinks';
+import { toolSlugs } from '../shared/toolIndex.mjs';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FooterCta from '../components/FooterCta';
@@ -10,6 +12,22 @@ import type { services } from '../shared/services.mjs';
 import footerCopy from './footerCta.txt?raw';
 
 const footerTitles = JSON.parse(footerCopy);
+
+// Pair each offer with the next planning decision, using localized service URLs.
+const nextSteps: Record<string, [service: string, tool: string]> = {
+  '/ozel-web-yazilimi/': ['/musteri-portali/', toolSlugs.software],
+  '/mobil-uygulama-gelistirme/': ['/webden-mobil-uygulamaya/', toolSlugs.mobile],
+  '/yapay-zeka-otomasyonu/': ['/yapay-zeka-chatbot/', toolSlugs.roi],
+  '/kurumsal-web-sitesi/': ['/ozel-web-yazilimi/', toolSlugs.web],
+  '/mvp-gelistirme/': ['/saas-yazilim-gelistirme/', toolSlugs.software],
+  '/saas-yazilim-gelistirme/': ['/mvp-gelistirme/', toolSlugs.software],
+  '/musteri-portali/': ['/is-surecleri-otomasyonu/', toolSlugs.software],
+  '/yapay-zeka-chatbot/': ['/whatsapp-bot/', toolSlugs.roi],
+  '/whatsapp-bot/': ['/yapay-zeka-otomasyonu/', toolSlugs.roi],
+  '/is-surecleri-otomasyonu/': ['/yazilim-modernizasyonu/', toolSlugs.roi],
+  '/yazilim-modernizasyonu/': ['/ozel-web-yazilimi/', toolSlugs.software],
+  '/webden-mobil-uygulamaya/': ['/mobil-uygulama-gelistirme/', toolSlugs.mobile]
+};
 
 type ServicePageProps = {
   service: typeof services[number];
@@ -24,6 +42,9 @@ export default function ServicePage({ service, language }: ServicePageProps) {
   const text = service[language];
   const project = PROJECTS.find(item => item.id === service.projectId);
   const english = language === 'en';
+  const next = nextSteps[service.tr.path];
+  const story = !english && storyLinks[service.projectId];
+  const exampleUrl = story ? story[0] : project?.id === 'lumiso-crm' && english ? lumisoLink('en') : project?.projectUrl;
   const home = english ? '/en/' : '/';
   const contact = home + '#contact';
 
@@ -46,9 +67,9 @@ export default function ServicePage({ service, language }: ServicePageProps) {
             <figure>
               <img className="aspect-video w-full rounded-2xl bg-slate-900 object-contain" src={project.imageUrl} alt={project.title} />
               <figcaption className="mt-5">
-                <a className="inline-flex items-center gap-2 font-semibold hover:text-indigo-300" href={project.id === 'lumiso-crm' && english ? lumisoLink('en') : project.projectUrl}>
-                  {project.title} <ArrowUpRight size={16} aria-hidden />
-                </a>
+                {exampleUrl ? <a className="inline-flex items-center gap-2 font-semibold hover:text-indigo-300" href={exampleUrl}>
+                  {project.title}{story && ' projesini inceleyin'} <ArrowUpRight size={16} aria-hidden />
+                </a> : <strong>{project.title}</strong>}
                 <p className="mt-2 text-sm leading-relaxed text-slate-400">{text.example}</p>
               </figcaption>
             </figure>
@@ -65,12 +86,18 @@ export default function ServicePage({ service, language }: ServicePageProps) {
               <a className="mt-5 inline-flex items-center gap-2 font-semibold text-indigo-300 hover:text-white" href={seyrinde.projectUrl}>
                 {t('work.projects.seyrinde.open')} <ArrowUpRight size={16} aria-hidden />
               </a>
+              {!english && <RelatedLinks label="Seyrinde projesi" links={[storyLinks.seyrinde]} />}
             </div>
           </section>
         )}
         <section className="grid gap-8 border-t border-white/10 py-12 md:grid-cols-2 md:gap-16 md:py-20">
           <h2 className="font-serif text-3xl leading-tight text-balance md:text-4xl">{text.heading}</h2>
-          <p className="text-lg leading-relaxed text-slate-300">{text.scope}</p>
+          <div>
+            <p className="text-lg leading-relaxed text-slate-300">{text.scope}</p>
+            {next && <RelatedLinks label={english ? 'Related service' : 'İlgili hizmet ve araç'} links={[
+              serviceLink(next[0], language), ...(english ? [] : [toolLink(next[1])])
+            ]} />}
+          </div>
         </section>
         <section className="border-t border-white/10 pt-12">
           <h2 className="mb-8 font-serif text-3xl">{english ? 'Frequently asked questions' : 'Sık sorulan sorular'}</h2>

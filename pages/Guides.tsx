@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, CalendarDays, ClipboardList, Smartphone } from 'lucide-react';
+import RelatedLinks, { extraTools, serviceLink, storyLinks } from '../components/RelatedLinks';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FooterCta from '../components/FooterCta';
@@ -112,6 +113,10 @@ function QuoteComparison({ mobile }: { mobile: boolean }) {
 function Article({ guide, category, slug }: { guide: Guide; category: typeof categories[number]; slug: string }) {
   const sector = sectors.find(item => item.id === guide.target);
   const target = sector ?? services.find(item => item.projectId === guide.target)!;
+  const tool = toolByGuide[slug] ?? extraTools[slug];
+  const relatedLink = sector
+    ? sector.app ? storyLinks.seyrinde : serviceLink('/kurumsal-web-sitesi/')
+    : storyLinks[guide.target];
   const adjacent = category.slugs.indexOf(slug) + 1;
   const related = [...category.slugs.slice(adjacent), ...category.slugs.slice(0, adjacent - 1)].slice(0, 2);
   return <article key={slug}>
@@ -126,8 +131,8 @@ function Article({ guide, category, slug }: { guide: Guide; category: typeof cat
     </header>
     <div className="mt-10 grid items-start gap-12 border-t border-white/15 pt-10 lg:grid-cols-[minmax(0,1fr)_18rem] lg:gap-20">
       <div className="min-w-0 max-w-[68ch] text-lg leading-[1.8] text-slate-300">
-        {toolByGuide[slug] && <a href={toolRoot + toolByGuide[slug] + '/'} className="mb-9 inline-flex items-center gap-2 text-base font-semibold text-indigo-200 hover:underline">
-          {toolTitles[toolByGuide[slug]]} <ArrowRight size={18} aria-hidden />
+        {tool && <a href={toolRoot + tool + '/'} className="mb-9 inline-flex items-center gap-2 text-base font-semibold text-indigo-200 hover:underline">
+          {toolTitles[tool]} <ArrowRight size={18} aria-hidden />
         </a>}
         {guide.sections.map(section => <section key={section.heading} className="mb-12">
           <h2 className={heading}>{section.heading}</h2>
@@ -159,6 +164,7 @@ function Article({ guide, category, slug }: { guide: Guide; category: typeof cat
         <a className="flex items-center justify-between gap-3 rounded-2xl bg-indigo-100 p-5 font-semibold text-slate-950 hover:bg-white" href={target.tr.path}>
           {guide.cta}<ArrowRight className="shrink-0" size={20} aria-hidden />
         </a>
+        <RelatedLinks label="İlgili proje veya hizmet" links={[relatedLink]} />
       </aside>
     </div>
     <section className="mt-16 max-w-3xl border-t border-white/15 pt-10">

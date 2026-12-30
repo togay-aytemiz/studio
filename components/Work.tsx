@@ -3,6 +3,7 @@ import { useInView, useReducedMotion } from 'framer-motion';
 import { ArrowLeft, ArrowRight, ArrowUpRight, ChevronRight, LayoutGrid, Pause, Play, Plus, RotateCcw, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { lumisoLink } from '../shared/sectors.mjs';
+import { stories } from '../shared/stories.mjs';
 import { PROJECTS } from '../constants';
 import type { ProjectItem } from '../types';
 
@@ -157,36 +158,45 @@ export default function Work() {
           </button>
         </div>
 
+        {!i18n.language.startsWith('en') && (
+          <a className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-indigo-300 hover:text-white" href="/projeler/">
+            Proje hikâyelerini oku <ArrowRight size={16} aria-hidden />
+          </a>
+        )}
         <div ref={railRef} id={railId} role="region" aria-label={t('work.projectsLabel')} tabIndex={0}
           onKeyDown={handleRailKeyDown} onFocus={pause} onPointerDown={pause}
           onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}
           onWheel={event => { if (event.deltaX || event.shiftKey) pause(); }}
           className="work-rail scrollbar-none relative flex snap-x snap-mandatory gap-6 overflow-x-auto overscroll-x-contain md:gap-8">
-          {PROJECTS.map(project => (
-            <article key={project.id} aria-labelledby={`project-${project.id}-title`} tabIndex={-1}
-              className="group flex min-w-0 shrink-0 basis-full snap-start flex-col md:basis-[calc((100%_-_2rem)/2)] lg:basis-[calc((100%_-_4rem)/3)]">
-              <div className="work-art relative isolate overflow-hidden rounded-[17px] bg-[#11152b] after:absolute after:inset-0 after:rounded-[inherit] after:inset-ring after:inset-ring-white/10">
-                {project.id === 'seyrinde' ? (
-                  <SeyrindePreview english={i18n.language.startsWith('en')} />
-                ) : (
-                  <img loading="lazy" decoding="async" src={project.imageUrl} alt={project.title}
-                    className={`size-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.025] ${project.id === 'neverwane' ? 'object-center' : 'object-top'}`} />
-                )}
-              </div>
-              <h3 id={`project-${project.id}-title`} className="mb-[9px] text-[clamp(22px,6.6vw,28px)] leading-[1.22] font-[720] tracking-[-.036em] text-[#fafbfd] md:text-2xl xl:text-[28px]">
-                {t(`work.projects.${project.id}.title`)}
-              </h3>
-              <p className="work-summary grow text-pretty text-[#b7c1d6]">{t(`work.projects.${project.id}.summary`)}</p>
-              <div className="work-actions flex flex-wrap items-center gap-x-6 gap-y-1 text-[15px] font-semibold max-[360px]:gap-x-3">
-                <ProjectLink project={project} />
-                <button type="button" aria-haspopup="dialog" aria-label={`${t('work.details')} · ${project.title}`}
-                  onClick={() => { pause(); setPanel(project); }}
-                  className="inline-flex min-h-12 items-center gap-2 text-[#e5e9ff] hover:text-white">
-                  {t('work.details')} <Plus size={17} className="text-[#b9b5fe]" aria-hidden />
-                </button>
-              </div>
-            </article>
-          ))}
+          {PROJECTS.map(project => {
+            const title = t(`work.projects.${project.id}.title`);
+            const story = !i18n.language.startsWith('en') && stories.find(item => item.projectId === project.id);
+            return (
+              <article key={project.id} aria-labelledby={`project-${project.id}-title`} tabIndex={-1}
+                className="group flex min-w-0 shrink-0 basis-full snap-start flex-col md:basis-[calc((100%_-_2rem)/2)] lg:basis-[calc((100%_-_4rem)/3)]">
+                <div className="work-art relative isolate overflow-hidden rounded-[17px] bg-[#11152b] after:absolute after:inset-0 after:rounded-[inherit] after:inset-ring after:inset-ring-white/10">
+                  {project.id === 'seyrinde' ? (
+                    <SeyrindePreview english={i18n.language.startsWith('en')} />
+                  ) : (
+                    <img loading="lazy" decoding="async" src={project.imageUrl} alt={project.title}
+                      className={`size-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.025] ${project.id === 'neverwane' ? 'object-center' : 'object-top'}`} />
+                  )}
+                </div>
+                <h3 id={`project-${project.id}-title`} className="mb-[9px] text-[clamp(22px,6.6vw,28px)] leading-[1.22] font-[720] tracking-[-.036em] text-[#fafbfd] md:text-2xl xl:text-[28px]">
+                  {story ? <a className="hover:text-indigo-300" href={story.path}>{title}</a> : title}
+                </h3>
+                <p className="work-summary grow text-pretty text-[#b7c1d6]">{t(`work.projects.${project.id}.summary`)}</p>
+                <div className="work-actions flex flex-wrap items-center gap-x-6 gap-y-1 text-[15px] font-semibold max-[360px]:gap-x-3">
+                  <ProjectLink project={project} />
+                  <button type="button" aria-haspopup="dialog" aria-label={`${t('work.details')} · ${project.title}`}
+                    onClick={() => { pause(); setPanel(project); }}
+                    className="inline-flex min-h-12 items-center gap-2 text-[#e5e9ff] hover:text-white">
+                    {t('work.details')} <Plus size={17} className="text-[#b9b5fe]" aria-hidden />
+                  </button>
+                </div>
+              </article>
+            );
+          })}
         </div>
 
         <div className="work-controls flex items-center justify-between gap-2 border-t border-[#bbc7f22e]">

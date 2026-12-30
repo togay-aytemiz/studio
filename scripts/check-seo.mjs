@@ -4,6 +4,7 @@ import { sectors, lumisoLink } from '../shared/sectors.mjs';
 import { marketingPages } from '../shared/routes.mjs';
 import { SITE_URL } from '../shared/site.mjs';
 
+import { storyPaths } from '../shared/stories.mjs';
 import { toolPaths, toolRoot, toolByGuide } from '../shared/toolIndex.mjs';
 import { guidePaths, guideRoot } from '../shared/guideIndex.mjs';
 import { services } from '../shared/services.mjs';
@@ -19,7 +20,7 @@ async function read(path) {
 
 const sitemap = await read('/sitemap.xml');
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-assert.equal(urls.length, marketingPages.length * 2 + guidePaths.length + toolPaths.length);
+assert.equal(urls.length, marketingPages.length * 2 + guidePaths.length + toolPaths.length + storyPaths.length);
 assert.equal(new Set(urls).size, urls.length);
 assert.equal(new Set(sectors.map(s => s.id)).size, sectors.length);
 const titles = new Set();
@@ -117,7 +118,7 @@ for (const pair of marketingPages) {
     }
   }
 }
-for (const path of [...guidePaths, ...toolPaths]) {
+for (const path of [...guidePaths, ...toolPaths, ...storyPaths]) {
   const html = await read(path);
   const title = html.match(/<title>(.+?)<\/title>/)?.[1];
   assert.ok(title && !titles.has(title), path);
@@ -133,7 +134,16 @@ for (const path of [...guidePaths, ...toolPaths]) {
   socialImages.set(image, html.match(/<meta property="og:image:type" content="([^"]+)"/)?.[1]);
   const graph = JSON.parse(html.match(/<script[^>]*id="agens-schema"[^>]*>(.*?)<\/script>/s)[1])['@graph'];
   assert.equal(graph.at(-1).url, SITE_URL + path);
-  if (path === toolRoot) {
+  if (path === '/projeler/') {
+    assert.equal(graph.at(-1)['@type'], 'CollectionPage');
+    for (const url of storyPaths.slice(1)) assert.ok(html.includes(`href="${url}"`), url);
+  } else if (storyPaths.includes(path)) {
+    assert.equal(graph.at(-1)['@type'], 'Article');
+    assert.equal(graph.at(-1).image, image);
+    const main = html.match(/<main\b.*?<\/main>/s)?.[0];
+    assert.ok(services.some(item => main?.includes(`href="${item.tr.path}"`)), path + ' related service');
+    assert.ok(html.includes('#contact"'), path);
+  } else if (path === toolRoot) {
     assert.equal(graph.at(-1)['@type'], 'CollectionPage');
     for (const url of toolPaths.slice(1)) assert.ok(html.includes(`href="${url}"`), url);
   } else if (path.startsWith(toolRoot)) {

@@ -1,9 +1,11 @@
 import React from 'react';
 import { ArrowUpRight, ArrowRight } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
+import RelatedLinks, { serviceLink, storyLinks, toolLink } from '../components/RelatedLinks';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import FooterCta from '../components/FooterCta';
+import { toolSlugs } from '../shared/toolIndex.mjs';
 import { sectors, sectorGroups } from '../shared/sectors.mjs';
 import footerCopy from './footerCta.txt?raw';
 
@@ -67,6 +69,7 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
   const en = language === 'en';
   const text = sector[language];
   const { app, url, id, image } = sector;
+  const service = serviceLink(app ? '/is-surecleri-otomasyonu/' : '/kurumsal-web-sitesi/', language);
   const home = en ? '/en/' : '/';
   const contact = home + '?sector=' + id + '#contact';
   const preview = app ? (en ? 'Open Seyrinde in Turkish' : 'Seyrinde’yi aç') : (en ? 'View live demo in Turkish' : 'Canlı demoyu incele');
@@ -114,6 +117,11 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
                 </li>
               ))}
             </ol>
+            <RelatedLinks label={en ? 'Related service' : 'İlgili hizmet ve örnekler'} links={
+              en ? [service] : app
+                ? [storyLinks.seyrinde, service]
+                : [toolLink(toolSlugs.needs), service]
+            } />
             {id === 'fotograf' && (
               <div id="lumiso" className="mt-14 grid scroll-mt-28 items-center gap-8 border-t border-white/15 pt-12 md:grid-cols-2">
                 <img src="/Lumiso.webp" alt="Lumiso CRM" className="rounded-xl" loading="lazy" />
@@ -126,6 +134,7 @@ export default function SectorPage({ sector, language }: { sector: Sector; langu
                   <a href={home + '?sector=fotograf&product=lumiso#contact'} className={primary}>
                     {en ? 'Ask about Lumiso' : 'Lumiso hakkında bilgi al'}<ArrowRight size={17} aria-hidden />
                   </a>
+                  {!en && <RelatedLinks label="Lumiso projesi" links={[storyLinks['lumiso-crm']]} />}
                 </div>
               </div>
             )}

@@ -145,3 +145,8 @@ export const PROJECTS: ProjectItem[] = [
     keyMetrics: []
   },
 ];
+
+export function storyImage(projectId: string) {
+  if (projectId === 'omnoo') return '/Omnoo.webp';
+  return PROJECTS.find(project => project.id === projectId)!.imageUrl;
+}
